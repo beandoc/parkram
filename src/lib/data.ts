@@ -324,7 +324,7 @@ export const modules: Module[] = [
         { id: 'lesson-23-15', title: 'Thomas Splint', type: 'text', duration: 20 },
         { id: 'lesson-23-16', title: 'Injuries to Joints', type: 'text', duration: 10 },
         { id: 'lesson-23-17', title: 'Injury to Muscles', type: 'text', duration: 10 },
-        { id: 'lesson-23-18', title: 'Sprains and Strains', type: 'text', duration: 10 },
+        { id: 'lesson-23-18', title: 'Sprains and Strains', type: 'text', duration: 15 },
         { id: 'lesson-23-19', title: 'Dislocations', type: 'text', duration: 10 },
         { id: 'lesson-23-20', title: 'Spinal Injury', type: 'text', duration: 15 },
         { id: 'lesson-23-21', title: 'Flail Chest', type: 'text', duration: 10 },

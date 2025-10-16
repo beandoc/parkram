@@ -2,6 +2,57 @@
 {
   "default": {
     "lessonId": "lesson-25-1",
-    "questions": []
+    "questions": [
+      {
+        "question": "Who is referred to as the first visiting nurse for dedicating her life to nursing?",
+        "options": [
+          "Florence Nightingale",
+          "Louise de Marilliac",
+          "Phoebe of Cenchraea",
+          "Clora of Assisi"
+        ],
+        "correctAnswer": "Phoebe of Cenchraea"
+      },
+      {
+        "question": "The period when nursing had no proper training and was largely disorganized is known as:",
+        "options": [
+          "The Renaissance Period",
+          "The Dark Age of Nursing",
+          "The Juedeo-Christian Era",
+          "The Medieval Period"
+        ],
+        "correctAnswer": "The Dark Age of Nursing"
+      },
+      {
+        "question": "Who founded the Deaconess Institute of Kaiserwerth, Germany, which became a model for nursing training?",
+        "options": [
+          "St. Vincent de Paul",
+          "Louis Pasteur",
+          "Theodor Fliedner",
+          "Elizabeth Fry"
+        ],
+        "correctAnswer": "Theodor Fliedner"
+      },
+      {
+        "question": "Which influential figure established a nursing school that later influenced Florence Nightingale?",
+        "options": [
+          "Phoebe of Cenchraea",
+          "Elizabeth Fry",
+          "Louise de Marilliac",
+          "Mother Elizabeth Seton"
+        ],
+        "correctAnswer": "Elizabeth Fry"
+      },
+      {
+        "question": "In 1633, the Sisters of Charity was founded by whom?",
+        "options": [
+          "Florence Nightingale",
+          "Elizabeth Fry",
+          "Louise de Marilliac",
+          "Theodor Fliedner"
+        ],
+        "correctAnswer": "Louise de Marilliac"
+      }
+    ]
   }
 }

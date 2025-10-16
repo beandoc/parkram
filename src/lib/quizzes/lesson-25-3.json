@@ -2,6 +2,57 @@
 {
   "default": {
     "lessonId": "lesson-25-3",
-    "questions": []
+    "questions": [
+      {
+        "question": "Who is known as the 'father of modern antisepsis' for his work with carbolic acid in surgery?",
+        "options": [
+          "Louis Pasteur",
+          "Robert Koch",
+          "Joseph Lister",
+          "Theodor Fliedner"
+        ],
+        "correctAnswer": "Joseph Lister"
+      },
+      {
+        "question": "Which scientist disproved the theory of spontaneous generation using swan-necked flasks?",
+        "options": [
+          "Robert Koch",
+          "Louis Pasteur",
+          "Joseph Lister",
+          "Florence Nightingale"
+        ],
+        "correctAnswer": "Louis Pasteur"
+      },
+      {
+        "question": "Robert Koch developed a sequence of experimental steps to relate a specific microbe to a specific disease. What are these steps called?",
+        "options": [
+          "The Germ Theory",
+          "Koch's Postulates",
+          "The Miasma Theory",
+          "The Principles of Antisepsis"
+        ],
+        "correctAnswer": "Koch's Postulates"
+      },
+      {
+        "question": "Nurses working in settlements in the late 19th century were the first to demonstrate autonomy because they:",
+        "options": [
+          "Were part of religious orders",
+          "Only worked in hospitals",
+          "Frequently encountered situations requiring quick, innovative problem-solving without physician supervision",
+          "Had advanced academic degrees"
+        ],
+        "correctAnswer": "Frequently encountered situations requiring quick, innovative problem-solving without physician supervision"
+      },
+      {
+        "question": "Which of these diseases was NOT one for which Robert Koch was able to isolate the causative bacterium?",
+        "options": [
+          "Anthrax",
+          "Tuberculosis",
+          "Cholera",
+          "Smallpox"
+        ],
+        "correctAnswer": "Smallpox"
+      }
+    ]
   }
 }

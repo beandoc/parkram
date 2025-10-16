@@ -2,6 +2,57 @@
 {
   "default": {
     "lessonId": "lesson-25-2",
-    "questions": []
+    "questions": [
+      {
+        "question": "What is Florence Nightingale's famous nickname?",
+        "options": [
+          "The Angel of Mercy",
+          "The Lady with the Lamp",
+          "The Mother of Nursing",
+          "The Crimean Hero"
+        ],
+        "correctAnswer": "The Lady with the Lamp"
+      },
+      {
+        "question": "During which war did Florence Nightingale and her volunteers make significant contributions to nursing care?",
+        "options": [
+          "World War I",
+          "The American Civil War",
+          "The Crimean War",
+          "The Napoleonic Wars"
+        ],
+        "correctAnswer": "The Crimean War"
+      },
+      {
+        "question": "What was the name of the first nursing training school started by Florence Nightingale?",
+        "options": [
+          "St. Stephens Hospital School",
+          "Kaiserwerth Deaconess Institute",
+          "The Nightingale Training School for Nurses",
+          "The Royal London Nursing School"
+        ],
+        "correctAnswer": "The Nightingale Training School for Nurses"
+      },
+      {
+        "question": "By how much did Florence Nightingale's team reduce the death rate at the Barrack Hospital in Scutari?",
+        "options": [
+          "From 60% to 30%",
+          "From 100% to 50%",
+          "From 40% to 10%",
+          "From 60% to 1%"
+        ],
+        "correctAnswer": "From 60% to 1%"
+      },
+      {
+        "question": "Which publication by Florence Nightingale is considered the first nursing philosophy based on health maintenance and restoration?",
+        "options": [
+          "Notes on Hospitals",
+          "The Art of Nursing",
+          "Notes on Nursing: What It Is And What It Is Not",
+          "A Guide to Sanitary Conditions"
+        ],
+        "correctAnswer": "Notes on Nursing: What It Is And What It Is Not"
+      }
+    ]
   }
 }

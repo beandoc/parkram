@@ -1,5 +1,61 @@
 
 {
-  "en": [],
-  "hi": []
+  "en": [
+    { "type": "h2", "text": "DEFINITION, ETHICS AND PRINCIPLES OF NURSING" },
+    { "type": "p", "text": "42. Ethics of Nursing: - Ethics in nursing are the ideal ways in which a nurse should behave in his/her relationship with others. It is not a strict set of rules. It is only a set of guidelines. Members of the profession are expected to be able to decide what is right or wrong in each situation. International Council of Nurses in 1973 has formulated 14 points in the code of ethics in nursing." },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "(a) The fundamental responsibility of a nurse is three fold. To conserve life, to alleviate suffering and promote health." },
+        { "type": "li", "text": "(b) The nurse must maintain at all times the highest standard of nursing care and of professional conduct." },
+        { "type": "li", "text": "(c) The nurse must not only be well prepared to practice, but also must maintain her knowledge & skill at a constantly high level." },
+        { "type": "li", "text": "(d) The religious belief of a patient must be respected." },
+        { "type": "li", "text": "(e) Nurses should keep in confidence all information entrusted to them." },
+        { "type": "li", "text": "(f) A nurse must recognize not only her responsibilities, but also the limitations of her/his professional functions." },
+        { "type": "li", "text": "(g) Nurse is under an obligation to carry out physician’s orders intelligently and with loyally and to refuse to participate in unethical practices or follow unethical orders." },
+        { "type": "li", "text": "(h) Nurse must sustain confidence in physician and other members of health team; any incompetency or unethical conduct of associates should be exposed, but only to the proper authority." },
+        { "type": "li", "text": "(j) Nurse is entitled to get the remuneration as the contract provides but should not accept any other compensation as gift." },
+        { "type": "li", "text": "(k) Nurses should not permit their names to be used in connection with any form of advertisement." },
+        { "type": "li", "text": "(m) Nurse co-operates and maintains harmonious relationship with members of other with other citizens and other health professions in promoting efforts to meet profession and his/her profession." },
+        { "type": "li", "text": "(n) Nurse in private life adheres to the standard of personal ethics, which reflect credit upon the profession." },
+        { "type": "li", "text": "(o) In personal conduct nurses should not knowingly disregard the accepted pattern of behaviour of the community in which they work." },
+        { "type": "li", "text": "(p) A nurse should participate and share responsibility the health needs of people." }
+    ]},
+    { "type": "p", "text": "43. Meaning of Nursing: -The word is derived from the Latin term “Nutritious’ which means to nourish, to protect, to support, etc. Nursing is an art, a science and a profession. It is an art and skill, which is required for giving care to the patients. It is also a science, which involves many scientific principles like anatomy, physiology, microbiology, psychology etc. It is a profession governed by code of conduct and professional ethics, devoted to the human and social well being." },
+    { "type": "p", "text": "44. Definition:- The International Council of Nurses (ICN) accepted the following definition of nursing. “Nursing is the unique function of the nurse that is to assist the individual (Sick or Well) in the performance of those activities contributing to health or its recovery (or to a peaceful death) that she would perform unaided if had necessary strength, will or knowledge." },
+    { "type": "p", "text": "45. The objectives of learning nursing are:- (a) To understand the meaning of good nursing and the different contributory factors towards it, so it could be practiced and taught to others. (b) To understand the principles underlying nursing procedures so that a nurse can work effectively in any situation." },
+    { "type": "p", "text": "46. Aims of Nursing: -The aims of nursing are: - (a) To attain and maintain health of individuals. (b) To alleviate suffering. (c) Cure of disease. (d) Early correction of disability. (e) Health promotion and health education. (f) Prevention of disease." },
+    { "type": "p", "text": "47. Principles in Nursing:- (a) Safety: - It means prevention of mechanical, thermal, chemical and bacteriological injuries to the patient and workers. (b) Comfort: - To provide comfort and give satisfactory nursing care to the patient. (c) Therapeutic effectiveness: - It is to achieve the purpose for which a procedure is done. (d) Economy: - It implies right use of material, time and energy. (e) Good Workmanship: - It is the art of doing the procedure well. (f) Individuality: - It is to consider the needs and problems of a particular patient when a procedure is being performed." },
+    { "type": "p", "text": "48. Scientific Principles (a) Anatomy & physiology. (b) Nutrition. (c) Microbiology. (d) Pharmacology. (e) Physics. (f) Chemistry. (g) Psychology. (h) Sociology." },
+    { "type": "p", "text": "49. Meaning of the word-Nurse N- NOBILITIY, KNOWLEDGE U- USEFULNESS, UNDERSTANDING R- RIGHTEOUSNESS, RESPONSIBILITY S- SIMPLICITY, SYMPATHY E- EFFICIENCY, EQUANIMITY" },
+    { "type": "p", "text": "50. Functions of a Nurse :-" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig-25-5-1/600/400", "alt": "Functions of a nurse", "width": 600, "height": 400, "hint": "nurse functions" }
+  ],
+  "hi": [
+    { "type": "h2", "text": "नर्सिंग की परिभाषा, नैतिकता और सिद्धांत" },
+    { "type": "p", "text": "42. नर्सिंग की नैतिकता: - नर्सिंग में नैतिकता वे आदर्श तरीके हैं जिनसे एक नर्स को दूसरों के साथ अपने संबंधों में व्यवहार करना चाहिए। यह नियमों का एक सख्त सेट नहीं है। यह केवल दिशानिर्देशों का एक सेट है। पेशे के सदस्यों से यह उम्मीद की जाती है कि वे प्रत्येक स्थिति में क्या सही है या क्या गलत है, यह तय करने में सक्षम होंगे। 1973 में नर्सों की अंतर्राष्ट्रीय परिषद ने नर्सिंग में नैतिकता के कोड में 14 बिंदु तैयार किए हैं।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "(क) एक नर्स की मौलिक जिम्मेदारी तीन गुना है। जीवन का संरक्षण, पीड़ा को कम करना और स्वास्थ्य को बढ़ावा देना।" },
+        { "type": "li", "text": "(ख) नर्स को हर समय नर्सिंग देखभाल और पेशेवर आचरण के उच्चतम मानक को बनाए रखना चाहिए।" },
+        { "type": "li", "text": "(ग) नर्स को न केवल अभ्यास के लिए अच्छी तरह से तैयार होना चाहिए, बल्कि उसे अपने ज्ञान और कौशल को लगातार उच्च स्तर पर बनाए रखना चाहिए।" },
+        { "type": "li", "text": "(घ) एक रोगी की धार्मिक आस्था का सम्मान किया जाना चाहिए।" },
+        { "type": "li", "text": "(ङ) नर्सों को उन्हें सौंपी गई सभी जानकारी को गोपनीय रखना चाहिए।" },
+        { "type": "li", "text": "(च) एक नर्स को न केवल अपनी जिम्मेदारियों को पहचानना चाहिए, बल्कि अपने पेशेवर कार्यों की सीमाओं को भी पहचानना चाहिए।" },
+        { "type": "li", "text": "(छ) नर्स चिकित्सक के आदेशों को बुद्धिमानी से और निष्ठा के साथ पूरा करने और अनैतिक प्रथाओं में भाग लेने या अनैतिक आदेशों का पालन करने से इनकार करने के लिए बाध्य है।" },
+        { "type": "li", "text": "(ज) नर्स को चिकित्सक और स्वास्थ्य टीम के अन्य सदस्यों में विश्वास बनाए रखना चाहिए; सहयोगियों की किसी भी अक्षमता या अनैतिक आचरण को उजागर किया जाना चाहिए, लेकिन केवल उचित प्राधिकारी को।" },
+        { "type": "li", "text": "(झ) नर्स अनुबंध के अनुसार पारिश्रमिक पाने की हकदार है लेकिन उपहार के रूप में कोई अन्य मुआवजा स्वीकार नहीं करना चाहिए।" },
+        { "type": "li", "text": "(ट) नर्सों को किसी भी प्रकार के विज्ञापन के संबंध में अपने नाम का उपयोग करने की अनुमति नहीं देनी चाहिए।" },
+        { "type": "li", "text": "(ठ) नर्स पेशे और अपने पेशे को पूरा करने के प्रयासों को बढ़ावा देने में अन्य नागरिकों और अन्य स्वास्थ्य व्यवसायों के साथ सहयोग करती है और सामंजस्यपूर्ण संबंध बनाए रखती है।" },
+        { "type": "li", "text": "(ड) निजी जीवन में नर्स व्यक्तिगत नैतिकता के मानक का पालन करती है, जो पेशे पर श्रेय दर्शाती है।" },
+        { "type": "li", "text": "(ढ) व्यक्तिगत आचरण में नर्सों को जानबूझकर उस समुदाय के व्यवहार के स्वीकृत पैटर्न की अवहेलना नहीं करनी चाहिए जिसमें वे काम करती हैं।" },
+        { "type": "li", "text": "(ण) एक नर्स को लोगों की स्वास्थ्य आवश्यकताओं में भाग लेना और जिम्मेदारी साझा करनी चाहिए।" }
+    ]},
+    { "type": "p", "text": "43. नर्सिंग का अर्थ: - यह शब्द लैटिन शब्द “पोषक” से लिया गया है जिसका अर्थ है पोषण करना, रक्षा करना, समर्थन करना, आदि। नर्सिंग एक कला, एक विज्ञान और एक पेशा है। यह एक कला और कौशल है, जो रोगियों की देखभाल करने के लिए आवश्यक है। यह एक विज्ञान भी है, जिसमें शरीर रचना विज्ञान, शरीर विज्ञान, सूक्ष्म जीव विज्ञान, मनोविज्ञान आदि जैसे कई वैज्ञानिक सिद्धांत शामिल हैं। यह आचार संहिता और पेशेवर नैतिकता द्वारा शासित एक पेशा है, जो मानव और सामाजिक कल्याण के लिए समर्पित है।" },
+    { "type": "p", "text": "44. परिभाषा: - नर्सों की अंतर्राष्ट्रीय परिषद (आईसीएन) ने नर्सिंग की निम्नलिखित परिभाषा स्वीकार की। “नर्सिंग नर्स का अनूठा कार्य है जो व्यक्ति (बीमार या स्वस्थ) को उन गतिविधियों के प्रदर्शन में सहायता करना है जो स्वास्थ्य या उसकी वसूली (या एक शांतिपूर्ण मृत्यु) में योगदान करते हैं जो वह बिना सहायता के करती अगर उसके पास आवश्यक शक्ति, इच्छा या ज्ञान होता।" },
+    { "type": "p", "text": "45. नर्सिंग सीखने के उद्देश्य हैं: - (क) अच्छी नर्सिंग के अर्थ और इसके प्रति विभिन्न योगदान कारकों को समझना, ताकि इसका अभ्यास किया जा सके और दूसरों को सिखाया जा सके। (ख) नर्सिंग प्रक्रियाओं के अंतर्निहित सिद्धांतों को समझना ताकि एक नर्स किसी भी स्थिति में प्रभावी ढंग से काम कर सके।" },
+    { "type": "p", "text": "46. नर्सिंग के उद्देश्य: - नर्सिंग के उद्देश्य हैं: - (क) व्यक्तियों के स्वास्थ्य को प्राप्त करना और बनाए रखना। (ख) पीड़ा को कम करना। (ग) बीमारी का इलाज। (घ) विकलांगता का शीघ्र सुधार। (ङ) स्वास्थ्य संवर्धन और स्वास्थ्य शिक्षा। (च) रोग की रोकथाम।" },
+    { "type": "p", "text": "47. नर्सिंग में सिद्धांत: - (क) सुरक्षा: - इसका अर्थ है रोगी और श्रमिकों को यांत्रिक, तापीय, रासायनिक और जीवाणु संबंधी चोटों से बचाना। (ख) आराम: - रोगी को आराम प्रदान करना और संतोषजनक नर्सिंग देखभाल देना। (ग) चिकित्सीय प्रभावशीलता: - यह उस उद्देश्य को प्राप्त करना है जिसके लिए एक प्रक्रिया की जाती है। (घ) अर्थव्यवस्था: - इसका तात्पर्य सामग्री, समय और ऊर्जा के सही उपयोग से है। (ङ) अच्छी कारीगरी: - यह प्रक्रिया को अच्छी तरह से करने की कला है। (च) व्यक्तित्व: - यह एक विशेष रोगी की जरूरतों और समस्याओं पर विचार करना है जब एक प्रक्रिया की जा रही है।" },
+    { "type": "p", "text": "48. वैज्ञानिक सिद्धांत (क) शरीर रचना और शरीर क्रिया विज्ञान। (ख) पोषण। (ग) सूक्ष्म जीव विज्ञान। (घ) औषध विज्ञान। (ङ) भौतिकी। (च) रसायन विज्ञान। (छ) मनोविज्ञान। (ज) समाजशास्त्र।" },
+    { "type": "p", "text": "49. नर्स शब्द का अर्थ एन- महानता, ज्ञान यू- उपयोगिता, समझ आर- धार्मिकता, जिम्मेदारी एस- सादगी, सहानुभूति ई- दक्षता, समभाव" },
+    { "type": "p", "text": "50. एक नर्स के कार्य: -" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig-25-5-1/600/400", "alt": "Functions of a nurse", "width": 600, "height": 400, "hint": "nurse functions" }
+  ]
 }

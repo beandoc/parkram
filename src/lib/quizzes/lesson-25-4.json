@@ -2,6 +2,57 @@
 {
   "default": {
     "lessonId": "lesson-25-4",
-    "questions": []
+    "questions": [
+      {
+        "question": "When was the Trained Nurses Association of India (TNAI) established?",
+        "options": [
+          "1888",
+          "1908",
+          "1926",
+          "1947"
+        ],
+        "correctAnswer": "1908"
+      },
+      {
+        "question": "The first School of Nursing in India was started in 1871 in which city?",
+        "options": [
+          "Delhi",
+          "Bombay (Mumbai)",
+          "Calcutta (Kolkata)",
+          "Madras (Chennai)"
+        ],
+        "correctAnswer": "Madras (Chennai)"
+      },
+      {
+        "question": "What is the duration of the General Nursing & Midwifery (GNM) diploma programme in India?",
+        "options": [
+          "18 months",
+          "2 years",
+          "3 ½ years",
+          "4 years"
+        ],
+        "correctAnswer": "3 ½ years"
+      },
+      {
+        "question": "Which of these is NOT a position in nursing education mentioned in the text?",
+        "options": [
+          "Clinical Instructor",
+          "Lecturer",
+          "Dean of Nursing",
+          "Professor in nursing"
+        ],
+        "correctAnswer": "Dean of Nursing"
+      },
+      {
+        "question": "The Indian Nursing Council was established as per an Act of Parliament passed in which year?",
+        "options": [
+          "1927",
+          "1946",
+          "1947",
+          "1949"
+        ],
+        "correctAnswer": "1947"
+      }
+    ]
   }
 }

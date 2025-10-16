@@ -2,6 +2,57 @@
 {
   "default": {
     "lessonId": "lesson-25-5",
-    "questions": []
+    "questions": [
+      {
+        "question": "According to the ICN, what is the three-fold fundamental responsibility of a nurse?",
+        "options": [
+          "To diagnose, treat, and cure",
+          "To conserve life, alleviate suffering, and promote health",
+          "To follow orders, maintain records, and administer medication",
+          "To educate, support, and advocate"
+        ],
+        "correctAnswer": "To conserve life, alleviate suffering, and promote health"
+      },
+      {
+        "question": "Which scientific principle is NOT listed as being involved in nursing?",
+        "options": [
+          "Anatomy & physiology",
+          "Microbiology",
+          "Astrophysics",
+          "Psychology"
+        ],
+        "correctAnswer": "Astrophysics"
+      },
+      {
+        "question": "What does the 'S' in the acronym NURSE stand for?",
+        "options": [
+          "Skill, Strength",
+          "Science, Safety",
+          "Simplicity, Sympathy",
+          "Service, Sincerity"
+        ],
+        "correctAnswer": "Simplicity, Sympathy"
+      },
+      {
+        "question": "Which principle in nursing implies the right use of material, time, and energy?",
+        "options": [
+          "Safety",
+          "Comfort",
+          "Economy",
+          "Individuality"
+        ],
+        "correctAnswer": "Economy"
+      },
+      {
+        "question": "What is the unique function of a nurse as defined by the International Council of Nurses (ICN)?",
+        "options": [
+          "To diagnose diseases and prescribe medication",
+          "To assist the individual (sick or well) in activities contributing to health or recovery",
+          "To manage the hospital ward and supervise junior staff",
+          "To perform surgical procedures under a doctor's supervision"
+        ],
+        "correctAnswer": "To assist the individual (sick or well) in activities contributing to health or recovery"
+      }
+    ]
   }
 }
