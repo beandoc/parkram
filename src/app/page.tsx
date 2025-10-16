@@ -59,7 +59,7 @@ export default function DashboardPage() {
   return (
     <>
       <div className="mb-6">
-        <h1 className="text-3xl font-bold font-headline">Welcome back, {user.name.split(' ')[1]}</h1>
+        <h1 className="text-3xl font-bold font-headline">welcome back, User</h1>
         <p className="text-muted-foreground mt-1">Let's continue your learning journey.</p>
       </div>
 
