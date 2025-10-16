@@ -11,7 +11,16 @@
           "1926",
           "1947"
         ],
-        "correctAnswer": "1908"
+        "correctAnswer": "1908",
+        "rationale": {
+          "correct": "The TNAI was established in 1908, serving as a national organization for nurses in India, long before the Indian Nursing Council was formed.",
+          "incorrect": {
+            "1888": "In 1888, the first batch of British Trained Nurses arrived in India, marking the foundation of the Indian Army Nursing Service.",
+            "1926": "In 1926, Madras State formed the first nursing registration council.",
+            "1947": "In 1947, the act to establish the Indian Nursing Council was passed."
+          },
+          "pearl": "Professional organizations like the TNAI play a crucial role in advocating for the profession, setting standards, and providing a unified voice for nurses."
+        }
       },
       {
         "question": "The first School of Nursing in India was started in 1871 in which city?",
@@ -21,7 +30,16 @@
           "Calcutta (Kolkata)",
           "Madras (Chennai)"
         ],
-        "correctAnswer": "Madras (Chennai)"
+        "correctAnswer": "Madras (Chennai)",
+        "rationale": {
+          "correct": "The text explicitly states that the first School of Nursing was started in Government General Hospital, Madras, in 1871.",
+          "incorrect": {
+            "Delhi": "St. Stephens Hospital in Delhi began training Indian girls in 1867, but the first formal 'school' is cited as being in Madras.",
+            "Bombay (Mumbai)": "Bombay was the arrival point for the first British nurses in 1888, but not the site of the first school in 1871.",
+            "Calcutta (Kolkata)": "Calcutta later became a site for a health center, but not the first nursing school."
+          },
+          "pearl": "The establishment of formal nursing schools was a critical step in professionalizing nursing in India, moving beyond informal or military-only training."
+        }
       },
       {
         "question": "What is the duration of the General Nursing & Midwifery (GNM) diploma programme in India?",
@@ -31,7 +49,16 @@
           "3 ½ years",
           "4 years"
         ],
-        "correctAnswer": "3 ½ years"
+        "correctAnswer": "3 ½ years",
+        "rationale": {
+          "correct": "The GNM diploma is a 3.5-year course offered by Schools of Nursing, which has been a foundational qualification for many nurses in India.",
+          "incorrect": {
+            "18 months": "This is the duration for the Auxiliary Nurse & Midwife (ANM) course.",
+            "2 years": "This is the duration for the Post-Basic B.Sc. Nursing program.",
+            "4 years": "This is the duration for the basic Bachelor's Degree in Nursing program."
+          },
+          "pearl": "Understanding the different levels and durations of nursing education is important for recognizing the qualifications and scope of practice of different nursing personnel."
+        }
       },
       {
         "question": "Which of these is NOT a position in nursing education mentioned in the text?",
@@ -41,7 +68,16 @@
           "Dean of Nursing",
           "Professor in nursing"
         ],
-        "correctAnswer": "Dean of Nursing"
+        "correctAnswer": "Dean of Nursing",
+        "rationale": {
+          "correct": "While 'Dean' is a common academic title, the text specifically lists Clinical Instructor, Tutor, Lecturer, Associate Professor, Reader, and Professor as the positions in nursing education.",
+          "incorrect": {
+            "Clinical Instructor": "This is listed as a position in nursing education.",
+            "Lecturer": "This is listed as a position in nursing education.",
+            "Professor in nursing": "This is listed as a position in nursing education."
+          },
+          "pearl": "The hierarchy in nursing education reflects a progression of academic and clinical expertise, similar to other academic disciplines."
+        }
       },
       {
         "question": "The Indian Nursing Council was established as per an Act of Parliament passed in which year?",
@@ -51,8 +87,19 @@
           "1947",
           "1949"
         ],
-        "correctAnswer": "1947"
+        "correctAnswer": "1947",
+        "rationale": {
+          "correct": "The Indian Nursing Council Act was passed by parliament in 1947, which was a landmark year for India's independence and for the regulation of its nursing profession.",
+          "incorrect": {
+            "1927": "In 1927, the Military Nursing Service in India was formed.",
+            "1946": "In 1946, the Bhore Committee was formed and the first Bachelor's Degree programs were established.",
+            "1949": "The Indian Nursing Council was officially constituted and established in 1949, but the act enabling it was passed in 1947."
+          },
+          "pearl": "The Indian Nursing Council (INC) is the national regulatory body for nurses and nurse education in India. Its establishment was a crucial step in ensuring uniform standards across the country."
+        }
       }
     ]
   }
 }
+
+  

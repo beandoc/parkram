@@ -11,7 +11,16 @@
           "To provide only liquid foods",
           "To act as a subsistence diet for late admissions"
         ],
-        "correctAnswer": "To provide a high-energy, high-protein diet for tissue growth and repair"
+        "correctAnswer": "To provide a high-energy, high-protein diet for tissue growth and repair",
+        "rationale": {
+          "correct": "The text defines the Convalescent diet as a high-energy, high-protein diet specifically for patients who require tissue growth and building, such as post-operative or burn patients.",
+          "incorrect": {
+            "To restrict salt intake": "This would be a specific therapeutic diet, not the purpose of a C diet.",
+            "To provide only liquid foods": "This describes a Fluid diet (F diet).",
+            "To act as a subsistence diet for late admissions": "This describes a Subsistence diet (S diet)."
+          },
+          "pearl": "During recovery from surgery or major illness, the body is in a catabolic state and requires extra protein and calories to rebuild tissues and support the immune system. This is the clinical basis for a convalescent diet."
+        }
       },
       {
         "question": "Which diet is given to patients who are unable to take solid food?",
@@ -21,7 +30,16 @@
           "Convalescent diet (C diet)",
           "Fluid diet (F diet)"
         ],
-        "correctAnswer": "Fluid diet (F diet)"
+        "correctAnswer": "Fluid diet (F diet)",
+        "rationale": {
+          "correct": "The F diet, or Fluid diet, is explicitly for patients who cannot manage solid foods, providing nutrition through liquids like soups, juices, and purees.",
+          "incorrect": {
+            "Ordinary diet (O diet)": "This is a standard diet for patients without restrictions.",
+            "Subsistence diet (S diet)": "This is a reduced-scale diet for patients admitted late in the day.",
+            "Convalescent diet (C diet)": "This is a high-protein, high-energy diet for recovery."
+          },
+          "pearl": "Fluid diets can be further classified as 'clear fluid' or 'full fluid'. A clear fluid diet (e.g., broth, clear juice) is often used immediately post-op, while a full fluid diet includes opaque liquids like milk and cream soups."
+        }
       },
       {
         "question": "An 'N diet' with extras would typically be given to which type of patient?",
@@ -31,7 +49,16 @@
           "A patient admitted late at night (after 10 pm)",
           "A patient needing to restrict sodium"
         ],
-        "correctAnswer": "A patient admitted late at night (after 10 pm)"
+        "correctAnswer": "A patient admitted late at night (after 10 pm)",
+        "rationale": {
+          "correct": "The text states the 'N diet' (No diet) with extras is given to patients admitted after 10 pm until 6 am, providing items like biscuits and cheese instead of a full meal.",
+          "incorrect": {
+            "A routine patient with no dietary restrictions": "This patient would receive an 'O diet'.",
+            "A patient recovering from a major illness": "This patient would likely receive a 'C diet'.",
+            "A patient needing to restrict sodium": "This patient would receive a specific therapeutic diet."
+          },
+          "pearl": "The 'N diet' is a practical solution in hospital logistics to provide some nourishment to patients who arrive after the main meal service has concluded."
+        }
       },
       {
         "question": "What is the main difference between an Ordinary diet (O diet) and a Subsistence diet (S diet)?",
@@ -41,7 +68,16 @@
           "The O diet is for children and the S diet is for adults.",
           "The S diet is high-protein and the O diet is low-fat."
         ],
-        "correctAnswer": "The S diet has a lower scale of items than the O diet."
+        "correctAnswer": "The S diet has a lower scale of items than the O diet.",
+        "rationale": {
+          "correct": "The text explains that the S diet is like the O diet but 'the scales of items are less,' making it a reduced version for patients admitted after the main lunch service.",
+          "incorrect": {
+            "The O diet is liquid and the S diet is solid.": "Both are typically solid food diets.",
+            "The O diet is for children and the S diet is for adults.": "The diets are based on admission time, not age.",
+            "The S diet is high-protein and the O diet is low-fat.": "The primary difference is quantity, not macronutrient focus."
+          },
+          "pearl": "Hospital diet codes (O, S, C, F, N) are a form of clinical shorthand that allows staff to quickly and efficiently provide the correct type of meal based on a patient's status and needs."
+        }
       },
       {
         "question": "Therapeutic diets are primarily formulated to:",
@@ -51,8 +87,19 @@
           "Optimize nutritional needs to treat specific diseases or disorders",
           "Provide food only for patients admitted between 6 AM and 12 noon"
         ],
-        "correctAnswer": "Optimize nutritional needs to treat specific diseases or disorders"
+        "correctAnswer": "Optimize nutritional needs to treat specific diseases or disorders",
+        "rationale": {
+          "correct": "The text defines therapeutic diets as those specifically formulated to treat diseases by modifying nutrient intake, such as a salt-restricted diet.",
+          "incorrect": {
+            "Be the cheapest option available": "Cost is a factor, but the primary goal is therapeutic effect.",
+            "Be the same for every patient": "Therapeutic diets are highly individualized to the patient's specific condition.",
+            "Provide food only for patients admitted between 6 AM and 12 noon": "This describes the timing for an 'O diet', not the purpose of a therapeutic diet."
+          },
+          "pearl": "Medical Nutrition Therapy (MNT), which includes therapeutic diets, is a critical component in managing many chronic diseases like diabetes, kidney disease, and heart disease."
+        }
       }
     ]
   }
 }
+
+  

@@ -11,7 +11,16 @@
           "To purchase the most expensive equipment",
           "To repair equipment only when it breaks down"
         ],
-        "correctAnswer": "To ensure optimum availability for patient care and prolong its life"
+        "correctAnswer": "To ensure optimum availability for patient care and prolong its life",
+        "rationale": {
+          "correct": "The text lists ensuring the equipment's life is prolonged and assuring optimum availability for patient care as the primary aims of equipment management.",
+          "incorrect": {
+            "To use the equipment as much as possible": "The goal is appropriate and effective use, not just maximum use, which could lead to unnecessary wear.",
+            "To purchase the most expensive equipment": "The aim is proper utilization of funds, which means purchasing appropriate and cost-effective equipment, not necessarily the most expensive.",
+            "To repair equipment only when it breaks down": "This describes corrective maintenance only and ignores the crucial role of planned and preventive maintenance."
+          },
+          "pearl": "Effective equipment management is a cornerstone of both patient safety and hospital financial health. A single equipment failure can delay critical procedures and lead to poor patient outcomes."
+        }
       },
       {
         "question": "Which type of maintenance is carried out at pre-determined intervals to reduce the chances of breakdown?",
@@ -21,7 +30,16 @@
           "Preventive maintenance",
           "Running maintenance"
         ],
-        "correctAnswer": "Preventive maintenance"
+        "correctAnswer": "Preventive maintenance",
+        "rationale": {
+          "correct": "Preventive maintenance is defined as maintenance carried out at pre-determined intervals to reduce the chances of a breakdown, such as under an Annual Maintenance Contract.",
+          "incorrect": {
+            "Emergency maintenance": "This is carried out immediately to avoid serious consequences from an existing problem.",
+            "Corrective maintenance": "This is undertaken to repair equipment that has already broken down.",
+            "Running maintenance": "This is maintenance that can be done while the item is in service."
+          },
+          "pearl": "Just like changing the oil in a car to prevent engine failure, preventive maintenance on medical equipment (like calibration and parts replacement) is crucial for preventing unexpected and dangerous failures during patient care."
+        }
       },
       {
         "question": "Who is responsible for the 'First level' of equipment maintenance?",
@@ -31,7 +49,16 @@
           "The in-house hospital engineering staff",
           "The operator of the equipment"
         ],
-        "correctAnswer": "The operator of the equipment"
+        "correctAnswer": "The operator of the equipment",
+        "rationale": {
+          "correct": "First-level maintenance is described as day-to-day maintenance carried out by the operator of the equipment, such as cleaning and basic checks.",
+          "incorrect": {
+            "The manufacturer": "The manufacturer is typically involved in third-level (major) repairs.",
+            "A professional bio-medical repairer": "This would be second or third-level maintenance.",
+            "The in-house hospital engineering staff": "This constitutes second-level maintenance."
+          },
+          "pearl": "The user/operator is the first line of defense in equipment management. By performing daily checks and cleaning, they can identify small problems before they become major failures."
+        }
       },
       {
         "question": "In the Armed Forces Medical Services, which body has the overall repair responsibility for most electro-medical equipment?",
@@ -41,7 +68,16 @@
           "AFMSD, Pune",
           "The original equipment manufacturer"
         ],
-        "correctAnswer": "AFMSD, Pune"
+        "correctAnswer": "AFMSD, Pune",
+        "rationale": {
+          "correct": "The text states that the stocking and overall repair responsibility for electro-medical equipment lies with the Armed Forces Medical Stores Depot (AFMSD), Pune.",
+          "incorrect": {
+            "Command Repair Cells (CRCs)": "CRCs carry out repairs for specific, large hospitals but the overall responsibility is with AFMSD.",
+            "The unit's EME workshop": "These workshops typically handle non-electro-medical equipment.",
+            "The original equipment manufacturer": "The OEM is usually involved for sophisticated imported equipment under an AMC, not all electro-medical equipment."
+          },
+          "pearl": "Centralized depots like AFMSD allow for specialized expertise and parts inventory to be concentrated in one place, providing more efficient repair services for a wide range of equipment."
+        }
       },
       {
         "question": "What does 'BER' stand for in the context of equipment repair?",
@@ -51,8 +87,19 @@
           "Beyond Economic Repair",
           "Breakdown Expense Report"
         ],
-        "correctAnswer": "Beyond Economic Repair"
+        "correctAnswer": "Beyond Economic Repair",
+        "rationale": {
+          "correct": "BER is the designation given to equipment when the cost of repairing it would be more than the economic value of doing so. The equipment is then sentenced for disposal.",
+          "incorrect": {
+            "Beyond Emergency Repair": "This is not a standard term in equipment management.",
+            "Basic Equipment Requirement": "This relates to procurement, not repair status.",
+            "Breakdown Expense Report": "This is a financial document, not a classification for the equipment itself."
+          },
+          "pearl": "Declaring an item BER is an important financial decision. It prevents wasting resources on repairing obsolete or extensively damaged equipment and triggers the process for its replacement."
+        }
       }
     ]
   }
 }
+
+  

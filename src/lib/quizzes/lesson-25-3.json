@@ -11,7 +11,16 @@
           "Joseph Lister",
           "Theodor Fliedner"
         ],
-        "correctAnswer": "Joseph Lister"
+        "correctAnswer": "Joseph Lister",
+        "rationale": {
+          "correct": "Joseph Lister applied Pasteur's germ theory to surgery, using carbolic acid to sterilize instruments and clean wounds, which dramatically reduced post-operative infections.",
+          "incorrect": {
+            "Louis Pasteur": "Pasteur developed germ theory, which inspired Lister, but he did not apply it to surgery himself.",
+            "Robert Koch": "Koch is famous for his postulates for identifying the causative agent of a disease.",
+            "Theodor Fliedner": "Fliedner was a pioneer in nursing education."
+          },
+          "pearl": "Lister's work transformed surgery from a practice with incredibly high mortality rates due to infection into a much safer procedure, paving the way for modern surgical practice."
+        }
       },
       {
         "question": "Which scientist disproved the theory of spontaneous generation using swan-necked flasks?",
@@ -21,7 +30,16 @@
           "Joseph Lister",
           "Florence Nightingale"
         ],
-        "correctAnswer": "Louis Pasteur"
+        "correctAnswer": "Louis Pasteur",
+        "rationale": {
+          "correct": "Louis Pasteur's elegant swan-necked flask experiments conclusively demonstrated that microbes in the air, not 'spontaneous generation,' were responsible for contaminating sterile broths.",
+          "incorrect": {
+            "Robert Koch": "Koch focused on isolating specific microbes for specific diseases.",
+            "Joseph Lister": "Lister applied germ theory to surgery but did not conduct the experiments that disproved spontaneous generation.",
+            "Florence Nightingale": "Nightingale was a nursing pioneer who focused on sanitation and patient care."
+          },
+          "pearl": "Disproving spontaneous generation was a critical scientific step, as it established that microorganisms cause disease and decay, which is the foundation of modern microbiology and infection control."
+        }
       },
       {
         "question": "Robert Koch developed a sequence of experimental steps to relate a specific microbe to a specific disease. What are these steps called?",
@@ -31,7 +49,16 @@
           "The Miasma Theory",
           "The Principles of Antisepsis"
         ],
-        "correctAnswer": "Koch's Postulates"
+        "correctAnswer": "Koch's Postulates",
+        "rationale": {
+          "correct": "Koch's Postulates are a series of four criteria designed to establish a causal relationship between a microorganism and a disease. This was a revolutionary concept in medical science.",
+          "incorrect": {
+            "The Germ Theory": "The Germ Theory is the broader idea that microorganisms cause disease, which Pasteur and others developed. Koch's Postulates provided a method to prove it for specific diseases.",
+            "The Miasma Theory": "This was an older, incorrect theory that diseases were caused by 'bad air'.",
+            "The Principles of Antisepsis": "These are associated with Joseph Lister's work on preventing infection in surgery."
+          },
+          "pearl": "Koch's Postulates are a foundational element of medical microbiology and are still used in principle today when identifying new pathogenic agents."
+        }
       },
       {
         "question": "Nurses working in settlements in the late 19th century were the first to demonstrate autonomy because they:",
@@ -41,7 +68,16 @@
           "Frequently encountered situations requiring quick, innovative problem-solving without physician supervision",
           "Had advanced academic degrees"
         ],
-        "correctAnswer": "Frequently encountered situations requiring quick, innovative problem-solving without physician supervision"
+        "correctAnswer": "Frequently encountered situations requiring quick, innovative problem-solving without physician supervision",
+        "rationale": {
+          "correct": "The text explains that these community-based nurses had to be independent thinkers and practitioners because they often worked alone in poor communities, facing health crises that demanded immediate and creative solutions.",
+          "incorrect": {
+            "Were part of religious orders": "While early nursing had religious roots, this was a move towards more secular, community-based practice.",
+            "Only worked in hospitals": "This is the opposite of their role; they worked in the community.",
+            "Had advanced academic degrees": "Formal advanced degrees were not a feature of nursing at that time; their autonomy came from necessity and practical experience."
+          },
+          "pearl": "This demonstrates the early roots of public health and community nursing, where nurses function as autonomous practitioners, health educators, and patient advocates."
+        }
       },
       {
         "question": "Which of these diseases was NOT one for which Robert Koch was able to isolate the causative bacterium?",
@@ -51,8 +87,19 @@
           "Cholera",
           "Smallpox"
         ],
-        "correctAnswer": "Smallpox"
+        "correctAnswer": "Smallpox",
+        "rationale": {
+          "correct": "Smallpox is caused by a virus, not a bacterium. Koch's work focused on bacteria, and he successfully isolated the causative agents for anthrax, tuberculosis, and cholera.",
+          "incorrect": {
+            "Anthrax": "Koch famously isolated Bacillus anthracis.",
+            "Tuberculosis": "Koch isolated Mycobacterium tuberculosis, a major breakthrough.",
+            "Cholera": "Koch isolated Vibrio cholerae."
+          },
+          "pearl": "The distinction between bacteria and viruses was crucial. Viruses could not be seen with the microscopes of the time and could not be grown on the agar plates Koch invented, presenting a different set of scientific challenges."
+        }
       }
     ]
   }
 }
+
+  

@@ -11,7 +11,16 @@
           "Scurvy",
           "Beriberi"
         ],
-        "correctAnswer": "Scurvy"
+        "correctAnswer": "Scurvy",
+        "rationale": {
+          "correct": "Scurvy is the classic disease of Vitamin C deficiency, characterized by symptoms like bleeding gums and slow wound healing.",
+          "incorrect": {
+            "Rickets": "Rickets is caused by a deficiency of Vitamin D.",
+            "Pellagra": "Pellagra is caused by a deficiency of Niacin (Vitamin B3).",
+            "Beriberi": "Beriberi is caused by a deficiency of Thiamine (Vitamin B1)."
+          },
+          "pearl": "Historically, scurvy was a major problem for sailors on long voyages until it was discovered that citrus fruits could prevent it. (Mnemonic: Vitamin C for Citrus)."
+        }
       },
       {
         "question": "Kwashiorkor, a form of protein-energy malnutrition, is often characterized by the presence of:",
@@ -21,7 +30,16 @@
           "Oedema",
           "Monkey-like face"
         ],
-        "correctAnswer": "Oedema"
+        "correctAnswer": "Oedema",
+        "rationale": {
+          "correct": "Oedema (swelling, especially in the abdomen and feet) is a hallmark sign of Kwashiorkor, resulting from a lack of protein to maintain fluid balance in the blood.",
+          "incorrect": {
+            "Good appetite": "A poor appetite is characteristic of Kwashiorkor.",
+            "Absence of subcutaneous fat": "This is more characteristic of Marasmus; fat is often preserved in Kwashiorkor.",
+            "Monkey-like face": "This 'drawn-in' facial appearance is characteristic of Marasmus."
+          },
+          "pearl": "A key way to differentiate Kwashiorkor from Marasmus is the presence of edema in Kwashiorkor. While Marasmus is overall calorie deficiency (starvation), Kwashiorkor is primarily a protein deficiency."
+        }
       },
       {
         "question": "A deficiency in which vitamin leads to night blindness and Bitot's spots?",
@@ -31,7 +49,16 @@
           "Vitamin C",
           "Vitamin D"
         ],
-        "correctAnswer": "Vitamin A"
+        "correctAnswer": "Vitamin A",
+        "rationale": {
+          "correct": "Vitamin A (Retinol) is essential for vision, particularly in low light. Its deficiency leads to a series of eye conditions starting with night blindness and progressing to Bitot's spots and potentially irreversible blindness.",
+          "incorrect": {
+            "Vitamin B12": "Deficiency leads to pernicious anemia and neurological problems.",
+            "Vitamin C": "Deficiency leads to scurvy.",
+            "Vitamin D": "Deficiency leads to rickets and osteomalacia."
+          },
+          "pearl": "Bitot's spots (triangular, foamy spots on the conjunctiva) are a specific clinical sign that a healthcare provider can look for to diagnose Vitamin A deficiency."
+        }
       },
       {
         "question": "Rickets in children and osteomalacia in adults are caused by a deficiency of:",
@@ -41,7 +68,16 @@
           "Vitamin C",
           "Vitamin D"
         ],
-        "correctAnswer": "Vitamin D"
+        "correctAnswer": "Vitamin D",
+        "rationale": {
+          "correct": "Vitamin D is crucial for calcium absorption and bone mineralization. Its deficiency leads to soft, weak bones, causing rickets in growing children and osteomalacia in adults.",
+          "incorrect": {
+            "Iron": "Iron deficiency causes anemia.",
+            "Calcium": "While calcium is the mineral that makes bones hard, Vitamin D is required for the body to absorb and use it properly. Therefore, Vitamin D deficiency is the direct cause of the disease.",
+            "Vitamin C": "Vitamin C deficiency causes scurvy."
+          },
+          "pearl": "Rickets is often identified by characteristic bone deformities like bowed legs, as the soft bones cannot support the body's weight."
+        }
       },
       {
         "question": "Pellagra, characterized by diarrhoea, dermatitis, and dementia, is caused by a severe deficiency of which vitamin?",
@@ -51,8 +87,19 @@
           "Niacin (Vitamin B3)",
           "Folic Acid"
         ],
-        "correctAnswer": "Niacin (Vitamin B3)"
+        "correctAnswer": "Niacin (Vitamin B3)",
+        "rationale": {
+          "correct": "Pellagra is the classic deficiency disease of Niacin (Vitamin B3). Its symptoms are often remembered as the 'three Ds': Diarrhoea, Dermatitis, and Dementia.",
+          "incorrect": {
+            "Thiamine (Vitamin B1)": "Deficiency causes Beriberi.",
+            "Riboflavin (Vitamin B2)": "Deficiency causes lesions like angular stomatitis and glossitis.",
+            "Folic Acid": "Deficiency can cause megaloblastic anemia."
+          },
+          "pearl": "Pellagra was common in populations that relied heavily on a corn-based diet, as the niacin in corn is not easily absorbed by the body unless treated with an alkali solution."
+        }
       }
     ]
   }
 }
+
+  

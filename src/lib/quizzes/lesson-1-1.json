@@ -1,3 +1,4 @@
+
 {
   "default": {
     "lessonId": "lesson-1-1",
@@ -5,28 +6,75 @@
       {
         "question": "What is the science that deals with the gross structure of the body?",
         "options": ["Physiology", "Anatomy", "Biology", "Histology"],
-        "correctAnswer": "Anatomy"
+        "correctAnswer": "Anatomy",
+        "rationale": {
+          "correct": "Anatomy is the science that deals with the structure of the body and the relationship of its parts.",
+          "incorrect": {
+            "Physiology": "Physiology is the study of the function of the body parts.",
+            "Biology": "Biology is the broader study of all living organisms.",
+            "Histology": "Histology is the microscopic study of tissues."
+          },
+          "pearl": "A helpful way to remember is 'Anatomy is the what and where, Physiology is the how and why'."
+        }
       },
       {
         "question": "Which term means 'towards the head or upper part of a structure'?",
         "options": ["Inferior", "Superior", "Anterior", "Posterior"],
-        "correctAnswer": "Superior"
+        "correctAnswer": "Superior",
+        "rationale": {
+          "correct": "Superior (or cranial) refers to a structure being closer to the head or higher than another structure in the body.",
+          "incorrect": {
+            "Inferior": "Inferior (or caudal) means away from the head or towards the lower part of a structure.",
+            "Anterior": "Anterior (or ventral) means in front of, or towards the front of the body.",
+            "Posterior": "Posterior (or dorsal) means behind, or towards the back of the body."
+          },
+          "pearl": "In clinical practice, using precise anatomical terms prevents ambiguity when describing patient conditions or locations of pain."
+        }
       },
       {
         "question": "What percentage of the body weight is composed of liquids in an average young adult male?",
         "options": ["40%", "50%", "60%", "70%"],
-        "correctAnswer": "60%"
+        "correctAnswer": "60%",
+        "rationale": {
+          "correct": "According to the text, liquids comprise about 60% of the body weight in an average young adult male, which is crucial for all physiological processes.",
+          "incorrect": {
+            "40%": "40% represents the proportion of solids in the body, not liquids.",
+            "50%": "This is an incorrect value, lower than the actual average.",
+            "70%": "This value is too high; while infants have a higher water percentage, it's not the average for a young adult male."
+          },
+          "pearl": "Maintaining this fluid balance is critical. Dehydration can quickly lead to serious medical issues, including shock and organ failure."
+        }
       },
       {
         "question": "The imaginary vertical line that divides the body into two equal halves is called:",
         "options": ["Coronal Plane", "Transverse Plane", "Saggital Plane", "Midline"],
-        "correctAnswer": "Midline"
+        "correctAnswer": "Midline",
+        "rationale": {
+          "correct": "The Midline is the specific imaginary vertical line that divides the body into equal right and left halves.",
+          "incorrect": {
+            "Coronal Plane": "The Coronal (or frontal) plane divides the body into anterior (front) and posterior (back) portions.",
+            "Transverse Plane": "The Transverse (or horizontal) plane divides the body into superior (upper) and inferior (lower) portions.",
+            "Saggital Plane": "A saggital plane divides the body into right and left parts, but only a midsagittal plane divides it into equal halves. Midline is the more direct answer from the text."
+          },
+          "pearl": "Understanding these planes is fundamental for interpreting medical imaging like CT scans and MRIs, which present 'slices' of the body along these planes."
+        }
       },
       {
         "question": "Which of the following is NOT a system of the human body mentioned in the text?",
         "options": ["Nervous System", "Immune System", "Digestive System", "Skeletal System"],
-        "correctAnswer": "Immune System"
+        "correctAnswer": "Immune System",
+        "rationale": {
+          "correct": "The Immune System, while a critical physiological system, was not explicitly listed in the introductory list of body systems in this specific lesson text.",
+          "incorrect": {
+            "Nervous System": "The Nervous System is listed as the system that controls all body functions.",
+            "Digestive System": "The Digestive System is listed as the system that makes food fit for absorption.",
+            "Skeletal System": "The Skeletal System is listed as consisting of bones and joints."
+          },
+          "pearl": "While not listed here, the lymphatic system, which is mentioned in the text, plays a central role in the body's immune response."
+        }
       }
     ]
   }
 }
+
+  

@@ -11,7 +11,16 @@
           "Phoebe of Cenchraea",
           "Clora of Assisi"
         ],
-        "correctAnswer": "Phoebe of Cenchraea"
+        "correctAnswer": "Phoebe of Cenchraea",
+        "rationale": {
+          "correct": "Phoebe of Cenchraea is mentioned in the text as a rich person in the Juedeo-Christian era who dedicated her life to nursing and was called the first visiting nurse.",
+          "incorrect": {
+            "Florence Nightingale": "Florence Nightingale is the founder of modern nursing, but she came much later.",
+            "Louise de Marilliac": "Louise de Marilliac founded the Sisters of Charity in 1633.",
+            "Clora of Assisi": "Clora of Assisi founded 'The Poor Clares' during the Medieval Period."
+          },
+          "pearl": "Recognizing early figures like Phoebe highlights that the roots of community and home-based care are as old as nursing itself."
+        }
       },
       {
         "question": "The period when nursing had no proper training and was largely disorganized is known as:",
@@ -21,7 +30,16 @@
           "The Juedeo-Christian Era",
           "The Medieval Period"
         ],
-        "correctAnswer": "The Dark Age of Nursing"
+        "correctAnswer": "The Dark Age of Nursing",
+        "rationale": {
+          "correct": "The text explicitly states that after many religious nursing orders were disbanded, the subsequent period of disorganization and lack of training was known as the 'Dark Age of Nursing'.",
+          "incorrect": {
+            "The Renaissance Period": "This period (1450-1800) was characterized by despair and indifference, but 'Dark Age of Nursing' is the specific term used.",
+            "The Juedeo-Christian Era": "This was an early period where nursing was an ethical duty but not yet a formal, organized service that could fall into a 'dark age'.",
+            "The Medieval Period": "During this period (500-1500 A.D.), nursing became an organized service through religious orders."
+          },
+          "pearl": "The 'Dark Age of Nursing' set the stage for later reformers like Florence Nightingale, who saw the dire need for structure, training, and professionalism."
+        }
       },
       {
         "question": "Who founded the Deaconess Institute of Kaiserwerth, Germany, which became a model for nursing training?",
@@ -31,7 +49,16 @@
           "Theodor Fliedner",
           "Elizabeth Fry"
         ],
-        "correctAnswer": "Theodor Fliedner"
+        "correctAnswer": "Theodor Fliedner",
+        "rationale": {
+          "correct": "Theodor Fliedner, a Protestant minister, founded the Deaconess Institute of Kaiserwerth in 1836, which became a pivotal training center for nurses, including Florence Nightingale.",
+          "incorrect": {
+            "St. Vincent de Paul": "He founded the Daughters of Charity but not the Deaconess Institute.",
+            "Louis Pasteur": "He was a scientist known for pasteurization and his work on germ theory, not nursing schools.",
+            "Elizabeth Fry": "She was a prison reformer who also established a nursing school, but not the one at Kaiserwerth."
+          },
+          "pearl": "The Kaiserwerth model was crucial because it combined professional training with a spiritual community, giving a new, respectable image to the work of nursing."
+        }
       },
       {
         "question": "Which influential figure established a nursing school that later influenced Florence Nightingale?",
@@ -41,7 +68,16 @@
           "Louise de Marilliac",
           "Mother Elizabeth Seton"
         ],
-        "correctAnswer": "Elizabeth Fry"
+        "correctAnswer": "Elizabeth Fry",
+        "rationale": {
+          "correct": "The text states that Elizabeth Fry, known for her prison reform work, also established a nursing school that influenced her distant relative, Florence Nightingale.",
+          "incorrect": {
+            "Phoebe of Cenchraea": "She was the first visiting nurse in an earlier era.",
+            "Louise de Marilliac": "She founded the Sisters of Charity.",
+            "Mother Elizabeth Seton": "She introduced the Sisters of Charity to America."
+          },
+          "pearl": "This connection shows that the drive for social reform in areas like prisons and healthcare were often linked and pursued by the same pioneering individuals."
+        }
       },
       {
         "question": "In 1633, the Sisters of Charity was founded by whom?",
@@ -51,8 +87,19 @@
           "Louise de Marilliac",
           "Theodor Fliedner"
         ],
-        "correctAnswer": "Louise de Marilliac"
+        "correctAnswer": "Louise de Marilliac",
+        "rationale": {
+          "correct": "Louise de Marilliac, with the assistance of St. Vincent de Paul, founded the Sisters of Charity in 1633.",
+          "incorrect": {
+            "Florence Nightingale": "Florence Nightingale is from a later period, the mid-19th century.",
+            "Elizabeth Fry": "She was a Quaker reformer from England.",
+            "Theodor Fliedner": "He founded the Deaconess Institute in Germany."
+          },
+          "pearl": "The Sisters of Charity was a significant order that professionalized the care of the poor and sick, moving it from simple charity to an organized service."
+        }
       }
     ]
   }
 }
+
+  

@@ -11,7 +11,16 @@
           "Maintaining body temperature, vital activity, work, and growth",
           "Only for maintaining body temperature"
         ],
-        "correctAnswer": "Maintaining body temperature, vital activity, work, and growth"
+        "correctAnswer": "Maintaining body temperature, vital activity, work, and growth",
+        "rationale": {
+          "correct": "The text states that energy is required for a combination of essential functions, including maintaining body temperature, the vital activity of organs, mechanical work, and growth.",
+          "incorrect": {
+            "Only for growth": "This is too narrow; energy is needed for many other functions.",
+            "Only for mechanical work": "This ignores basal metabolism and other vital functions.",
+            "Only for maintaining body temperature": "This is only one of several key uses of energy."
+          },
+          "pearl": "Understanding that energy is used for more than just physical activity helps explain why even a patient on complete bed rest still has significant caloric needs to support their basal metabolic rate (BMR)."
+        }
       },
       {
         "question": "What does BMR (Basal Metabolic Rate) measure?",
@@ -21,7 +30,16 @@
           "Energy metabolism at complete physical and mental rest",
           "The total calories in food"
         ],
-        "correctAnswer": "Energy metabolism at complete physical and mental rest"
+        "correctAnswer": "Energy metabolism at complete physical and mental rest",
+        "rationale": {
+          "correct": "BMR is defined as the energy required for the activity of internal organs and to maintain body temperature when an individual is at complete physical and mental rest, 12 hours after the last meal.",
+          "incorrect": {
+            "Energy used during heavy exercise": "This would be the total energy expenditure, which is much higher than BMR.",
+            "Energy required for digestion": "This is known as the thermogenic effect of food, which is separate from BMR.",
+            "The total calories in food": "This is the energy potential of food, not the rate at which the body uses energy."
+          },
+          "pearl": "A patient's BMR is the baseline energy expenditure. Any illness, fever, or activity increases their caloric needs above this baseline."
+        }
       },
       {
         "question": "Which of the following factors INCREASES the Basal Metabolic Rate (BMR)?",
@@ -31,7 +49,16 @@
           "Fever",
           "Under nutrition"
         ],
-        "correctAnswer": "Fever"
+        "correctAnswer": "Fever",
+        "rationale": {
+          "correct": "The text explicitly states that for each 1°F rise in temperature, the BMR increases by 7%. Fever increases the body's metabolic activity.",
+          "incorrect": {
+            "Sleep": "BMR is lower during sleep.",
+            "Older age": "BMR is higher in children and decreases with age.",
+            "Under nutrition": "Prolonged undernutrition or starvation causes a reduction in BMR as the body tries to conserve energy."
+          },
+          "pearl": "This is clinically significant because a febrile patient has increased energy and nutrient demands, which must be met to prevent catabolism (the breakdown of body tissues)."
+        }
       },
       {
         "question": "What is the internationally accepted unit of energy?",
@@ -41,7 +68,16 @@
           "Joule (J)",
           "Watt (W)"
         ],
-        "correctAnswer": "Joule (J)"
+        "correctAnswer": "Joule (J)",
+        "rationale": {
+          "correct": "The text identifies the Joule (J) as the accepted international unit of energy, even though the Kilocalorie (Kcal) is still widely used in nutrition.",
+          "incorrect": {
+            "Kilocalorie (Kcal)": "This is the older, traditional unit for energy in nutrition.",
+            "Newton (N)": "A Newton is a unit of force.",
+            "Watt (W)": "A Watt is a unit of power (energy per unit time)."
+          },
+          "pearl": "While clinicians and dietitians often still speak in 'calories' (Kcal), most scientific literature and international standards use Joules (J) or kilojoules (kJ). It's important to be able to convert between them (1 Kcal ≈ 4.184 kJ)."
+        }
       },
       {
         "question": "The thermogenic effect of food refers to:",
@@ -51,8 +87,19 @@
           "The energy required to store food",
           "The calories burned during sleep"
         ],
-        "correctAnswer": "The increase in heat production after food intake"
+        "correctAnswer": "The increase in heat production after food intake",
+        "rationale": {
+          "correct": "The text defines the thermogenic effect of food as the increase in heat production over the basal level that occurs after eating.",
+          "incorrect": {
+            "The cooling effect of certain foods": "This is not the scientific definition of the thermogenic effect.",
+            "The energy required to store food": "This is part of the process, but the overall effect is an increase in heat production.",
+            "The calories burned during sleep": "This relates to the basal metabolic rate, not the effect of food intake."
+          },
+          "pearl": "Although the thermogenic effect of food only accounts for a small portion of daily energy expenditure (5-10%), it's a reminder that the body expends energy even to process the food that provides it with energy."
+        }
       }
     ]
   }
 }
+
+  

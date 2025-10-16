@@ -11,7 +11,16 @@
           "To follow orders, maintain records, and administer medication",
           "To educate, support, and advocate"
         ],
-        "correctAnswer": "To conserve life, alleviate suffering, and promote health"
+        "correctAnswer": "To conserve life, alleviate suffering, and promote health",
+        "rationale": {
+          "correct": "The text explicitly states this three-fold responsibility as the fundamental duty of a nurse, encompassing the core of nursing care.",
+          "incorrect": {
+            "To diagnose, treat, and cure": "Diagnosing and prescribing cures are primarily the physician's role.",
+            "To follow orders, maintain records, and administer medication": "These are tasks a nurse performs, but they are not the fundamental, overarching responsibilities.",
+            "To educate, support, and advocate": "These are important nursing functions but are components of the broader responsibilities listed in the correct answer."
+          },
+          "pearl": "This three-fold responsibility provides a strong ethical foundation for all nursing actions, guiding decision-making in complex clinical situations."
+        }
       },
       {
         "question": "Which scientific principle is NOT listed as being involved in nursing?",
@@ -21,7 +30,16 @@
           "Astrophysics",
           "Psychology"
         ],
-        "correctAnswer": "Astrophysics"
+        "correctAnswer": "Astrophysics",
+        "rationale": {
+          "correct": "Astrophysics, the study of celestial objects, has no direct application to the scientific principles of nursing care.",
+          "incorrect": {
+            "Anatomy & physiology": "Understanding body structure and function is fundamental to nursing.",
+            "Microbiology": "Knowledge of microorganisms is crucial for infection control.",
+            "Psychology": "Understanding human behavior is essential for providing holistic and empathetic patient care."
+          },
+          "pearl": "Nursing is a profession firmly rooted in the sciences. A strong understanding of principles from biology, chemistry, and psychology is essential for safe and effective practice."
+        }
       },
       {
         "question": "What does the 'S' in the acronym NURSE stand for?",
@@ -31,7 +49,16 @@
           "Simplicity, Sympathy",
           "Service, Sincerity"
         ],
-        "correctAnswer": "Simplicity, Sympathy"
+        "correctAnswer": "Simplicity, Sympathy",
+        "rationale": {
+          "correct": "The text provides the mnemonic where 'S' stands for Simplicity and Sympathy, highlighting key personal qualities of a nurse.",
+          "incorrect": {
+            "Skill, Strength": "While important, these are not the words used in the mnemonic.",
+            "Science, Safety": "While important, these are not the words used in the mnemonic.",
+            "Service, Sincerity": "While important, these are not the words used in the mnemonic."
+          },
+          "pearl": "Mnemonics like this are useful memory aids, but the qualities themselves—like sympathy—are central to the therapeutic nurse-patient relationship."
+        }
       },
       {
         "question": "Which principle in nursing implies the right use of material, time, and energy?",
@@ -41,7 +68,16 @@
           "Economy",
           "Individuality"
         ],
-        "correctAnswer": "Economy"
+        "correctAnswer": "Economy",
+        "rationale": {
+          "correct": "The principle of Economy focuses on the efficient and mindful use of resources to avoid waste while still providing effective care.",
+          "incorrect": {
+            "Safety": "Safety focuses on preventing harm to the patient and staff.",
+            "Comfort": "Comfort focuses on the patient's physical and psychological well-being.",
+            "Individuality": "Individuality focuses on tailoring care to the specific needs of each patient."
+          },
+          "pearl": "In modern healthcare, the principle of economy is critical. Nurses play a key role in resource management, ensuring that supplies are used effectively to control costs without compromising patient safety."
+        }
       },
       {
         "question": "What is the unique function of a nurse as defined by the International Council of Nurses (ICN)?",
@@ -51,8 +87,19 @@
           "To manage the hospital ward and supervise junior staff",
           "To perform surgical procedures under a doctor's supervision"
         ],
-        "correctAnswer": "To assist the individual (sick or well) in activities contributing to health or recovery"
+        "correctAnswer": "To assist the individual (sick or well) in activities contributing to health or recovery",
+        "rationale": {
+          "correct": "The ICN definition emphasizes the assistive and empowering role of the nurse, helping the patient do what they would do for themselves if they had the strength, will, or knowledge.",
+          "incorrect": {
+            "To diagnose diseases and prescribe medication": "This is the primary role of a physician.",
+            "To manage the hospital ward and supervise junior staff": "This describes a managerial role, not the unique function of all nursing.",
+            "To perform surgical procedures under a doctor's supervision": "This describes the role of a surgical assistant or scrub nurse, not the core function of nursing itself."
+          },
+          "pearl": "This definition is powerful because it highlights the nurse's role in promoting patient independence and autonomy, rather than simply performing tasks for them."
+        }
       }
     ]
   }
 }
+
+  

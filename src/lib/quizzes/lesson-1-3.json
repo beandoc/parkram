@@ -1,3 +1,4 @@
+
 {
   "default": {
     "lessonId": "lesson-1-3",
@@ -5,28 +6,75 @@
       {
         "question": "A group of cells having the same structure and function is called:",
         "options": ["Organ", "System", "Tissue", "Organism"],
-        "correctAnswer": "Tissue"
+        "correctAnswer": "Tissue",
+        "rationale": {
+          "correct": "Tissues are the second level of organization in the body, formed by groups of similar cells working together for a specific function.",
+          "incorrect": {
+            "Organ": "An organ is a more complex structure made of two or more different types of tissues.",
+            "System": "A system is a group of organs working together.",
+            "Organism": "An organism is a complete living being."
+          },
+          "pearl": "Understanding tissues is the basis of histology. Biopsies, a common diagnostic procedure, involve taking a small sample of tissue to be examined for signs of disease."
+        }
       },
       {
         "question": "Which of the following is NOT one of the four main types of tissues?",
         "options": ["Epithelial Tissue", "Connective Tissue", "Skeletal Tissue", "Muscular Tissue"],
-        "correctAnswer": "Skeletal Tissue"
+        "correctAnswer": "Skeletal Tissue",
+        "rationale": {
+          "correct": "Skeletal tissue (bone) is a type of connective tissue, not one of the four primary tissue categories. The four main types are Epithelial, Connective, Muscular, and Nervous tissue.",
+          "incorrect": {
+            "Epithelial Tissue": "Epithelial tissue covers body surfaces and lines hollow organs.",
+            "Connective Tissue": "Connective tissue supports, protects, and binds other tissues together. Bone is a specialized form of it.",
+            "Muscular Tissue": "Muscular tissue is responsible for movement."
+          },
+          "pearl": "Remember the four main tissue types as 'CMEN': Connective, Muscular, Epithelial, Nervous."
+        }
       },
       {
         "question": "Which type of connective tissue attaches muscle to bone?",
         "options": ["Ligament", "Tendon", "Fascia", "Cartilage"],
-        "correctAnswer": "Tendon"
+        "correctAnswer": "Tendon",
+        "rationale": {
+          "correct": "Tendons are tough, flexible bands of fibrous connective tissue that connect muscle to bone, enabling movement.",
+          "incorrect": {
+            "Ligament": "Ligaments are also fibrous connective tissue, but they connect bone to bone, providing joint stability.",
+            "Fascia": "Fascia is a sheet of connective tissue that surrounds muscles, organs, and other structures.",
+            "Cartilage": "Cartilage is a flexible connective tissue that provides cushioning and support in joints, the nose, and ears."
+          },
+          "pearl": "An injury to a tendon is called a 'strain,' while an injury to a ligament is called a 'sprain.' Both are common musculoskeletal injuries."
+        }
       },
       {
         "question": "Which muscle type is found only in the heart?",
         "options": ["Voluntary Muscle", "Smooth Muscle", "Skeletal Muscle", "Cardiac Muscle"],
-        "correctAnswer": "Cardiac Muscle"
+        "correctAnswer": "Cardiac Muscle",
+        "rationale": {
+          "correct": "Cardiac muscle is a specialized type of muscle found exclusively in the walls of the heart. It is striated but involuntary.",
+          "incorrect": {
+            "Voluntary Muscle": "This is another name for skeletal muscle, which is under conscious control.",
+            "Smooth Muscle": "Smooth muscle is found in the walls of internal organs like the stomach and intestines and is involuntary.",
+            "Skeletal Muscle": "Skeletal muscle is attached to the skeleton and is under voluntary control."
+          },
+          "pearl": "Unlike skeletal muscle, cardiac muscle cells are interconnected in a way that allows them to contract in a coordinated, wave-like fashion, which is essential for pumping blood effectively."
+        }
       },
       {
         "question": "What are the supporting cells present in the nervous system called?",
         "options": ["Neurons", "Axons", "Dendrites", "Neuroglia"],
-        "correctAnswer": "Neuroglia"
+        "correctAnswer": "Neuroglia",
+        "rationale": {
+          "correct": "Neuroglia, or glial cells, are the non-neuronal cells in the nervous system that provide physical and metabolic support to neurons.",
+          "incorrect": {
+            "Neurons": "Neurons are the primary nerve cells that transmit electrical impulses.",
+            "Axons": "An axon is the long process of a neuron that carries impulses away from the cell body.",
+            "Dendrites": "Dendrites are the branched processes of a neuron that convey stimuli to the cell body."
+          },
+          "pearl": "For a long time, neuroglia were considered just 'glue' for the nervous system. We now know they play active and critical roles in brain function, including neurotransmitter regulation and immune response."
+        }
       }
     ]
   }
 }
+
+  

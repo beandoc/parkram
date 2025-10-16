@@ -11,7 +11,16 @@
           "To monitor heart rate",
           "To provide steam for facial cleaning"
         ],
-        "correctAnswer": "To administer medicine in the form of an aerosol for inhalation"
+        "correctAnswer": "To administer medicine in the form of an aerosol for inhalation",
+        "rationale": {
+          "correct": "A nebulizer turns liquid medicine into a fine mist (aerosol) that can be easily inhaled deep into the lungs, making it effective for treating respiratory conditions.",
+          "incorrect": {
+            "To measure blood oxygen levels": "This is the function of a pulse oximeter.",
+            "To monitor heart rate": "This is the function of an ECG or cardiac monitor.",
+            "To provide steam for facial cleaning": "While it produces a mist, its purpose is medical, not cosmetic. A steam inhaler is different."
+          },
+          "pearl": "Nebulizers are particularly useful for patients who have difficulty using a standard inhaler, such as young children, the elderly, or those with severe respiratory distress."
+        }
       },
       {
         "question": "For which condition is a nebulizer commonly indicated?",
@@ -21,7 +30,16 @@
           "Bronchial asthma",
           "Stomach ache"
         ],
-        "correctAnswer": "Bronchial asthma"
+        "correctAnswer": "Bronchial asthma",
+        "rationale": {
+          "correct": "The text lists bronchial asthma as a main indication, as nebulizers are used to deliver bronchodilator medications to relieve bronchospasm and open the airways.",
+          "incorrect": {
+            "Broken bones": "This is an orthopedic condition requiring different treatment.",
+            "Skin rashes": "This is a dermatological condition treated topically or systemically, not via inhalation.",
+            "Stomach ache": "This is a gastrointestinal issue."
+          },
+          "pearl": "During an acute asthma attack, a nebulizer can deliver a higher dose of medication more effectively than a standard inhaler, providing faster relief."
+        }
       },
       {
         "question": "What is a key safety precaution when using a nebulizer?",
@@ -31,7 +49,16 @@
           "Do not touch the device with wet hands",
           "Leave the unit plugged in when not in use"
         ],
-        "correctAnswer": "Do not touch the device with wet hands"
+        "correctAnswer": "Do not touch the device with wet hands",
+        "rationale": {
+          "correct": "Since it is an electrical device, touching it with wet hands poses a significant risk of electric shock.",
+          "incorrect": {
+            "Place the device on an unstable surface": "The text specifically warns to place it on a stable, horizontal surface to prevent it from falling.",
+            "Block the air openings for better concentration": "The text warns against this, as it obstructs motor ventilation and can cause overheating.",
+            "Leave the unit plugged in when not in use": "The text advises to unplug the device when not in use."
+          },
+          "pearl": "Patient safety with any electrical medical device starts with basic electrical safety rules: keep away from water, ensure proper grounding, and handle with dry hands."
+        }
       },
       {
         "question": "How should the nebulizer and its accessories be cleaned after each treatment?",
@@ -41,7 +68,16 @@
           "Cleaned with a dry cloth only",
           "They do not need to be cleaned"
         ],
-        "correctAnswer": "Washed under warm water and disinfected with a cold disinfectant"
+        "correctAnswer": "Washed under warm water and disinfected with a cold disinfectant",
+        "rationale": {
+          "correct": "The text specifies washing with warm water and then disinfecting with a cold liquid disinfectant (like hypochlorite solution). Boiling is explicitly contraindicated.",
+          "incorrect": {
+            "Boiled in water": "The text warns not to boil or autoclave the nebulizer and accessories, as this can damage the plastic components.",
+            "Cleaned with a dry cloth only": "This is insufficient to remove medication residue and microorganisms.",
+            "They do not need to be cleaned": "Failing to clean the device can lead to bacterial growth and cause respiratory infections."
+          },
+          "pearl": "Proper cleaning of nebulizer parts is critical to prevent it from becoming a source of infection. Bacteria can grow in the residual medication, and inhaling this contaminated mist can cause a lung infection."
+        }
       },
       {
         "question": "What should you do if the nebulizer overheats?",
@@ -51,8 +87,19 @@
           "Switch it off and let it rest for at least 30 minutes",
           "Immediately open the device to check the motor"
         ],
-        "correctAnswer": "Switch it off and let it rest for at least 30 minutes"
+        "correctAnswer": "Switch it off and let it rest for at least 30 minutes",
+        "rationale": {
+          "correct": "The device has a thermal protection feature. The correct procedure is to turn it off, let it cool down for at least 30 minutes, and identify the cause (e.g., blocked air vents).",
+          "incorrect": {
+            "Continue using it": "This is dangerous and could damage the motor or cause a fire.",
+            "Pour cold water on it": "This can damage the electrical components and create an electric shock hazard.",
+            "Immediately open the device to check the motor": "The text warns against opening the device as there are no user-serviceable parts."
+          },
+          "pearl": "Overheating is a sign that the motor is being strained, often due to blocked ventilation. Always ensure there is clear space around the device during operation."
+        }
       }
     ]
   }
 }
+
+  

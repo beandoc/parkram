@@ -11,7 +11,16 @@
           "Measuring Oxygen Saturation (SpO2) in tissues",
           "Measuring body temperature"
         ],
-        "correctAnswer": "Measuring Oxygen Saturation (SpO2) in tissues"
+        "correctAnswer": "Measuring Oxygen Saturation (SpO2) in tissues",
+        "rationale": {
+          "correct": "A pulse oximeter is a non-invasive device used to measure the saturation of oxygen in a person's blood, providing a critical indicator of respiratory and circulatory function.",
+          "incorrect": {
+            "Measuring blood pressure": "This is measured with a sphygmomanometer.",
+            "Measuring heart rate": "While pulse oximeters also display pulse rate, their primary and unique function is measuring SpO2.",
+            "Measuring body temperature": "This is measured with a thermometer."
+          },
+          "pearl": "A normal SpO2 reading is typically between 95% and 100%. A reading below 90% is considered low (hypoxemia) and requires medical attention."
+        }
       },
       {
         "question": "What does SpO2 represent?",
@@ -21,7 +30,16 @@
           "The ratio of oxygenated hemoglobin to deoxygenated hemoglobin",
           "The pressure of oxygen in the arteries"
         ],
-        "correctAnswer": "The ratio of oxygenated hemoglobin to deoxygenated hemoglobin"
+        "correctAnswer": "The ratio of oxygenated hemoglobin to deoxygenated hemoglobin",
+        "rationale": {
+          "correct": "The text provides the formula SpO2 (%) = O2Hb / (O2Hb+HHb) X 100, which represents the percentage of hemoglobin molecules that are carrying oxygen (oxygenated hemoglobin) relative to the total hemoglobin.",
+          "incorrect": {
+            "The ratio of deoxygenated hemoglobin to total hemoglobin": "This would be an inverse measure of saturation.",
+            "The total amount of oxygen in the blood": "This is a different measurement, often requiring a blood gas analysis.",
+            "The pressure of oxygen in the arteries": "This is the PaO2, measured via an arterial blood gas test, not by a pulse oximeter."
+          },
+          "pearl": "Pulse oximetry works by passing red and infrared light through a pulsating capillary bed. The difference in light absorption between oxygenated and deoxygenated hemoglobin allows the device to calculate the saturation percentage."
+        }
       },
       {
         "question": "Which of these is an indication for using a Pulse Oximeter?",
@@ -31,7 +49,16 @@
           "Respiratory Failure",
           "A broken bone"
         ],
-        "correctAnswer": "Respiratory Failure"
+        "correctAnswer": "Respiratory Failure",
+        "rationale": {
+          "correct": "Respiratory failure is a primary indication for monitoring SpO2, as it directly impacts the body's ability to oxygenate the blood. Other listed indications include shock, asthma, and ARDS.",
+          "incorrect": {
+            "A simple headache": "Unless the headache is a symptom of a more serious condition affecting oxygenation, this is not a primary indication.",
+            "A skin rash": "This is unrelated to oxygen saturation.",
+            "A broken bone": "While a trauma patient with a broken bone would be monitored, the fracture itself is not the indication for oximetry; the overall trauma and potential for shock is."
+          },
+          "pearl": "Pulse oximetry is considered the 'fifth vital sign' in many clinical settings due to its importance in rapidly assessing a patient's respiratory status."
+        }
       },
       {
         "question": "On the front panel of the pulse oximeter described, what does the 'Pulse Trak Light Bar' indicate?",
@@ -41,7 +68,16 @@
           "The variation in pulse and signal strength",
           "The alarm volume"
         ],
-        "correctAnswer": "The variation in pulse and signal strength"
+        "correctAnswer": "The variation in pulse and signal strength",
+        "rationale": {
+          "correct": "The text states that the height of the bar varies with the pulse and signal strength, giving a visual cue to the quality of the reading.",
+          "incorrect": {
+            "The remaining battery life": "Battery status is typically indicated by a separate icon or light.",
+            "The patient's body temperature": "This is not measured by a pulse oximeter.",
+            "The alarm volume": "This would be adjusted in a settings menu."
+          },
+          "pearl": "A strong, consistent light bar indicates a reliable signal. A weak or erratic bar might suggest poor perfusion, patient movement, or incorrect sensor placement, and the reading should be interpreted with caution."
+        }
       },
       {
         "question": "What is the function of the 'Cancel Control' button?",
@@ -51,8 +87,19 @@
           "To return the System Status to normal mode and silence the alarm for 1 minute",
           "To change the display brightness"
         ],
-        "correctAnswer": "To return the System Status to normal mode and silence the alarm for 1 minute"
+        "correctAnswer": "To return the System Status to normal mode and silence the alarm for 1 minute",
+        "rationale": {
+          "correct": "The description clearly states the 'Cancel Control' silences the alarm temporarily (for 1 minute) and returns the system to its normal monitoring mode.",
+          "incorrect": {
+            "To turn the device off": "This is the function of the POWER/STANDBY control.",
+            "To print the current readings": "This is the function of the Print Control.",
+            "To change the display brightness": "This would likely be in an options or settings menu."
+          },
+          "pearl": "An alarm silence button is crucial in a clinical setting. It allows the clinician to temporarily quiet an alarm while they address the cause, without permanently disabling the safety alert."
+        }
       }
     ]
   }
 }
+
+  

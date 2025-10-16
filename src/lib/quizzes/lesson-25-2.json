@@ -11,7 +11,16 @@
           "The Mother of Nursing",
           "The Crimean Hero"
         ],
-        "correctAnswer": "The Lady with the Lamp"
+        "correctAnswer": "The Lady with the Lamp",
+        "rationale": {
+          "correct": "This nickname was given to her by the wounded soldiers she cared for during the Crimean War, who would see her making rounds at night with her lamp.",
+          "incorrect": {
+            "The Angel of Mercy": "While descriptive of her work, this is not her most famous nickname.",
+            "The Mother of Nursing": "She is considered the founder of modern nursing, but 'The Lady with the Lamp' is her specific, historical nickname.",
+            "The Crimean Hero": "She was a hero of the Crimean War, but this is a description, not her specific nickname."
+          },
+          "pearl": "The image of 'The Lady with the Lamp' symbolizes the constant vigilance, compassion, and dedication that are hallmarks of the nursing profession."
+        }
       },
       {
         "question": "During which war did Florence Nightingale and her volunteers make significant contributions to nursing care?",
@@ -21,7 +30,16 @@
           "The Crimean War",
           "The Napoleonic Wars"
         ],
-        "correctAnswer": "The Crimean War"
+        "correctAnswer": "The Crimean War",
+        "rationale": {
+          "correct": "Florence Nightingale's pivotal work in reforming nursing and sanitation standards occurred when she was sent to manage the care of wounded soldiers during the Crimean War (1853-1856).",
+          "incorrect": {
+            "World War I": "This war took place much later (1914-1918).",
+            "The American Civil War": "This war (1861-1865) happened after the Crimean War and had its own nursing heroes like Clara Barton.",
+            "The Napoleonic Wars": "These wars concluded before Nightingale's major contributions."
+          },
+          "pearl": "The high death rate from disease, rather than from battle wounds, in the Crimean War highlighted the critical importance of sanitation, a principle Nightingale championed."
+        }
       },
       {
         "question": "What was the name of the first nursing training school started by Florence Nightingale?",
@@ -31,7 +49,16 @@
           "The Nightingale Training School for Nurses",
           "The Royal London Nursing School"
         ],
-        "correctAnswer": "The Nightingale Training School for Nurses"
+        "correctAnswer": "The Nightingale Training School for Nurses",
+        "rationale": {
+          "correct": "Using funds donated in appreciation for her work, she established The Nightingale Training School for Nurses at St. Thomas Hospital in England, which became a model for secular nursing education.",
+          "incorrect": {
+            "St. Stephens Hospital School": "This was the first school to train Indian girls in India, not founded by Nightingale.",
+            "Kaiserwerth Deaconess Institute": "This is where Nightingale herself received some of her training, founded by Theodor Fliedner.",
+            "The Royal London Nursing School": "This is a plausible but incorrect name."
+          },
+          "pearl": "The establishment of a formal, secular training school was a radical step that professionalized nursing and moved it away from being solely a religious calling or a job for untrained women."
+        }
       },
       {
         "question": "By how much did Florence Nightingale's team reduce the death rate at the Barrack Hospital in Scutari?",
@@ -41,7 +68,16 @@
           "From 40% to 10%",
           "From 60% to 1%"
         ],
-        "correctAnswer": "From 60% to 1%"
+        "correctAnswer": "From 60% to 1%",
+        "rationale": {
+          "correct": "The text states that through her supervision and contributions, including major improvements in sanitation, the daily death rate dramatically fell from 60% to 1%.",
+          "incorrect": {
+            "From 60% to 30%": "This would have been a significant improvement, but the actual reduction was far more dramatic.",
+            "From 100% to 50%": "These figures are incorrect.",
+            "From 40% to 10%": "While a 75% reduction is good, the actual reported reduction was much greater."
+          },
+          "pearl": "This statistic is one of the most powerful testaments to the impact of sanitation and organized nursing care on patient outcomes. It proved that simple hygiene could save more lives than many medical treatments of the era."
+        }
       },
       {
         "question": "Which publication by Florence Nightingale is considered the first nursing philosophy based on health maintenance and restoration?",
@@ -51,8 +87,19 @@
           "Notes on Nursing: What It Is And What It Is Not",
           "A Guide to Sanitary Conditions"
         ],
-        "correctAnswer": "Notes on Nursing: What It Is And What It Is Not"
+        "correctAnswer": "Notes on Nursing: What It Is And What It Is Not",
+        "rationale": {
+          "correct": "This book, published in 1859, laid out her foundational principles, emphasizing the importance of the environment in patient care and establishing nursing as a distinct profession.",
+          "incorrect": {
+            "Notes on Hospitals": "While she did write extensively on hospital design, 'Notes on Nursing' is her seminal work on nursing philosophy.",
+            "The Art of Nursing": "This is a descriptive but incorrect title.",
+            "A Guide to Sanitary Conditions": "This describes the topic of her work but is not the title of the famous book."
+          },
+          "pearl": "'Notes on Nursing' is still relevant today, as it established the core idea that a nurse's role is to put the patient in the best possible condition for nature to act upon them."
+        }
       }
     ]
   }
 }
+
+  

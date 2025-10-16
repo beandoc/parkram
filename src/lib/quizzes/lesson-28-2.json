@@ -11,7 +11,16 @@
           "Method of cooking",
           "Time of day it is eaten"
         ],
-        "correctAnswer": "Time of day it is eaten"
+        "correctAnswer": "Time of day it is eaten",
+        "rationale": {
+          "correct": "The time of day food is consumed does not change its intrinsic caloric value. A 100-calorie apple has 100 calories whether it's eaten in the morning or at night.",
+          "incorrect": {
+            "Fat content": "Fats, proteins, and carbohydrates are the energy-yielding components of food, so their presence directly determines caloric value.",
+            "Protein content": "Fats, proteins, and carbohydrates are the energy-yielding components of food, so their presence directly determines caloric value.",
+            "Method of cooking": "Cooking can change the composition and caloric availability of food (e.g., frying adds fat and calories)."
+          },
+          "pearl": "While timing of meals can influence metabolism and weight management for some individuals, the caloric content of the food itself remains constant."
+        }
       },
       {
         "question": "The daily dietary energy allowance for the 'Indian Reference Man' engaged in moderate activity is approximately:",
@@ -21,7 +30,16 @@
           "3500 Kcal",
           "4200 Kcal"
         ],
-        "correctAnswer": "2875 Kcal"
+        "correctAnswer": "2875 Kcal",
+        "rationale": {
+          "correct": "The text specifies that the calculated daily dietary allowance for the Indian Reference Man (60 kg, moderate activity) is 11.70 MJ, which is equivalent to 2875 Kcal.",
+          "incorrect": {
+            "2225 Kcal": "This is the approximate requirement for the Indian Reference Woman.",
+            "3500 Kcal": "This value is higher than the standard reference for moderate activity.",
+            "4200 Kcal": "This is the minimum provided by a field service or training ration, which is higher than the normal daily allowance."
+          },
+          "pearl": "Reference values like these are essential starting points for dietitians when creating personalized meal plans, which are then adjusted for individual differences."
+        }
       },
       {
         "question": "The daily dietary energy allowance for the 'Indian Reference Woman' engaged in moderate activity is approximately:",
@@ -31,7 +49,16 @@
           "3500 Kcal",
           "4200 Kcal"
         ],
-        "correctAnswer": "2225 Kcal"
+        "correctAnswer": "2225 Kcal",
+        "rationale": {
+          "correct": "The text specifies that the calculated daily dietary allowance for the Indian Reference Woman (50 kg, moderate activity) is 9.20 MJ, which is equivalent to 2225 Kcal.",
+          "incorrect": {
+            "2875 Kcal": "This is the approximate requirement for the Indian Reference Man.",
+            "3500 Kcal": "This value is significantly higher than the standard reference.",
+            "4200 Kcal": "This is the minimum for service personnel on a field ration, not the reference woman."
+          },
+          "pearl": "The lower caloric requirement for the reference woman compared to the man is due to differences in average body weight and composition (e.g., lean body mass)."
+        }
       },
       {
         "question": "For service personnel in training, why is a surplus consumption of calories considered essential?",
@@ -41,7 +68,16 @@
           "To improve the taste of food",
           "To reduce the need for water"
         ],
-        "correctAnswer": "To build nutritional reserves for future strain"
+        "correctAnswer": "To build nutritional reserves for future strain",
+        "rationale": {
+          "correct": "The text states that a surplus is essential to equip the soldier with enough nutritional reserves (e.g., fat) to handle the strain of the battlefield or arduous training.",
+          "incorrect": {
+            "To increase body temperature": "While energy metabolism generates heat, the primary goal of the surplus is to build reserves, not just raise temperature.",
+            "To improve the taste of food": "Taste is unrelated to the physiological need for a caloric surplus.",
+            "To reduce the need for water": "Higher caloric intake and activity actually increase the need for water, not reduce it."
+          },
+          "pearl": "This concept is similar to 'carbohydrate loading' used by endurance athletes. Building energy stores before a period of intense exertion is a key strategy for maintaining performance."
+        }
       },
       {
         "question": "The field service or training ration scale for service personnel provides a minimum of how many kilocalories (Kcal)?",
@@ -51,8 +87,19 @@
           "3500 Kcal",
           "4200 Kcal"
         ],
-        "correctAnswer": "4200 Kcal"
+        "correctAnswer": "4200 Kcal",
+        "rationale": {
+          "correct": "The text specifies that the field service or training ration scale provides a minimum of 17.57 MJ, which is equivalent to 4200 Kcal, to meet the demands of arduous training.",
+          "incorrect": {
+            "2225 Kcal": "This is the allowance for the reference woman.",
+            "2875 Kcal": "This is the allowance for the reference man.",
+            "3500 Kcal": "This value is lower than the minimum specified for the training ration."
+          },
+          "pearl": "Military rations are calorie-dense and shelf-stable to provide maximum energy in a portable form for soldiers operating in demanding field conditions."
+        }
       }
     ]
   }
 }
+
+  

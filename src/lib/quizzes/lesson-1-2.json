@@ -1,3 +1,4 @@
+
 {
   "default": {
     "lessonId": "lesson-1-2",
@@ -5,28 +6,75 @@
       {
         "question": "What is the basic constructive unit of the human body?",
         "options": ["Tissue", "Organ", "Cell", "System"],
-        "correctAnswer": "Cell"
+        "correctAnswer": "Cell",
+        "rationale": {
+          "correct": "The cell is the most basic structural and functional unit of all known living organisms.",
+          "incorrect": {
+            "Tissue": "Tissues are groups of similar cells that work together.",
+            "Organ": "Organs are structures made of different tissues that work together to perform a specific function.",
+            "System": "Systems are groups of organs that work together to perform major functions in the body."
+          },
+          "pearl": "Understanding cellular function is the key to understanding all physiology. Many diseases, like cancer, begin with a malfunction at the cellular level."
+        }
       },
       {
         "question": "Which organelle is known as the 'powerhouse of the cell'?",
         "options": ["Nucleus", "Ribosome", "Mitochondria", "Golgi bodies"],
-        "correctAnswer": "Mitochondria"
+        "correctAnswer": "Mitochondria",
+        "rationale": {
+          "correct": "Mitochondria are responsible for aerobic respiration, the process that generates most of the cell's supply of adenosine triphosphate (ATP), used as a source of chemical energy.",
+          "incorrect": {
+            "Nucleus": "The Nucleus is the control center, containing the cell's genetic material.",
+            "Ribosome": "Ribosomes are responsible for protein synthesis.",
+            "Golgi bodies": "Golgi bodies process and package proteins and lipids."
+          },
+          "pearl": "Mitochondrial dysfunction is implicated in many chronic diseases, including heart disease, diabetes, and neurodegenerative disorders."
+        }
       },
       {
         "question": "What is the primary function of Ribosomes?",
         "options": ["Energy production", "Protein synthesis", "Waste disposal", "Cell division"],
-        "correctAnswer": "Protein synthesis"
+        "correctAnswer": "Protein synthesis",
+        "rationale": {
+          "correct": "Ribosomes are the cellular machinery responsible for reading messenger RNA (mRNA) and assembling amino acids into proteins.",
+          "incorrect": {
+            "Energy production": "This is the primary function of the Mitochondria.",
+            "Waste disposal": "This is a key function of Lysosomes.",
+            "Cell division": "The Centrosome plays a critical role in cell division."
+          },
+          "pearl": "Many antibiotics, such as tetracyclines and macrolides, work by targeting and inhibiting bacterial ribosomes, thereby stopping protein synthesis and killing the bacteria."
+        }
       },
       {
         "question": "The ability of a cell to detect and respond to changes in its environment is called:",
         "options": ["Nutrition", "Respiration", "Irritability", "Excretion"],
-        "correctAnswer": "Irritability"
+        "correctAnswer": "Irritability",
+        "rationale": {
+          "correct": "Irritability, also known as responsiveness or excitability, is a fundamental characteristic of life, allowing organisms to react to stimuli.",
+          "incorrect": {
+            "Nutrition": "Nutrition refers to the process of absorbing substances for growth and energy.",
+            "Respiration": "Respiration is the process of using oxygen to oxidize nutrients for energy.",
+            "Excretion": "Excretion is the process of discharging waste materials."
+          },
+          "pearl": "In nerve and muscle cells, irritability is a highly specialized property that allows for the conduction of electrical impulses, which is essential for all body activities."
+        }
       },
        {
         "question": "Which part of the cell contains the genetic information (DNA)?",
         "options": ["Cytoplasm", "Cell Membrane", "Mitochondria", "Nucleus"],
-        "correctAnswer": "Nucleus"
+        "correctAnswer": "Nucleus",
+        "rationale": {
+          "correct": "The nucleus houses the cell's chromosomes, which contain the DNA that provides the genetic blueprint for all cellular activities.",
+          "incorrect": {
+            "Cytoplasm": "The cytoplasm is the jelly-like substance filling the cell, surrounding the nucleus.",
+            "Cell Membrane": "The cell membrane is the outer boundary of the cell.",
+            "Mitochondria": "Mitochondria are responsible for energy production."
+          },
+          "pearl": "The integrity of the nucleus and its DNA is paramount. Damage to DNA can lead to mutations that may cause cancer or other genetic diseases."
+        }
       }
     ]
   }
 }
+
+  

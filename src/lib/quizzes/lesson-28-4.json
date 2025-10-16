@@ -11,7 +11,16 @@
           "To regulate the amount of food and assist body organs to regain normal function",
           "To include as many food groups as possible without restriction"
         ],
-        "correctAnswer": "To regulate the amount of food and assist body organs to regain normal function"
+        "correctAnswer": "To regulate the amount of food and assist body organs to regain normal function",
+        "rationale": {
+          "correct": "The text lists several purposes, including regulating food amount and helping organs function normally. This answer best encapsulates the therapeutic goals.",
+          "incorrect": {
+            "To provide the most expensive food available": "Cost is not the goal; therapeutic value is.",
+            "To increase body weight regardless of the condition": "Some therapeutic diets aim to decrease body weight.",
+            "To include as many food groups as possible without restriction": "Therapeutic diets are often defined by their restrictions (e.g., low sodium, low carbohydrate)."
+          },
+          "pearl": "Therapeutic diets are a form of medical treatment, prescribed by a physician and planned by a dietitian to manage a specific medical condition."
+        }
       },
       {
         "question": "A low-sodium diet would likely be recommended for a person who has difficulty getting rid of excess:",
@@ -21,7 +30,16 @@
           "Sodium and fluids",
           "Protein and calories"
         ],
-        "correctAnswer": "Sodium and fluids"
+        "correctAnswer": "Sodium and fluids",
+        "rationale": {
+          "correct": "The text states a low-sodium diet is recommended for people who have a difficult time getting rid of excess sodium and fluids, such as in renal or heart disease, where fluid retention (edema) is a problem.",
+          "incorrect": {
+            "Sugar and carbohydrates": "This would be managed with a low-carbohydrate or diabetic diet.",
+            "Fat and cholesterol": "This would be managed with a low-fat, low-cholesterol diet.",
+            "Protein and calories": "This would be managed with a low-protein or low-calorie diet, depending on the condition."
+          },
+          "pearl": "Sodium causes the body to retain water. In conditions like congestive heart failure or kidney disease, reducing sodium intake is a critical step to reduce fluid overload and lower blood pressure."
+        }
       },
       {
         "question": "For a patient with diabetes, what is the main goal of a 'Carbohydrate Counting Diet'?",
@@ -31,7 +49,16 @@
           "To increase protein intake",
           "To reduce fluid intake"
         ],
-        "correctAnswer": "To help control blood sugar levels"
+        "correctAnswer": "To help control blood sugar levels",
+        "rationale": {
+          "correct": "The text clearly states that tracking and limiting carbohydrates at each meal can help control blood sugar, which is the primary goal of diabetes management.",
+          "incorrect": {
+            "To eliminate all carbohydrates from the diet": "This is incorrect and unhealthy. The goal is to control the amount, not eliminate it entirely.",
+            "To increase protein intake": "While protein is important, the focus of this specific diet is on carbohydrates.",
+            "To reduce fluid intake": "Fluid intake is generally not restricted in this diet unless there are other comorbidities."
+          },
+          "pearl": "Carbohydrate counting allows patients with diabetes, especially those on insulin, to match their insulin dose to their food intake, providing flexibility while maintaining glycemic control."
+        }
       },
       {
         "question": "A 'Bland diet' is a type of therapeutic diet. What does this likely imply?",
@@ -41,7 +68,16 @@
           "A diet that is soft, low in fiber, and not irritating to the digestive tract",
           "A diet with no restrictions"
         ],
-        "correctAnswer": "A diet that is soft, low in fiber, and not irritating to the digestive tract"
+        "correctAnswer": "A diet that is soft, low in fiber, and not irritating to the digestive tract",
+        "rationale": {
+          "correct": "The term 'bland' in a medical context refers to foods that are non-irritating to the gastrointestinal system. It's often used for patients recovering from stomach issues or surgery.",
+          "incorrect": {
+            "A diet high in spices and flavor": "This is the opposite of a bland diet.",
+            "A diet consisting only of liquids": "This describes a liquid diet, which is different.",
+            "A diet with no restrictions": "A bland diet is by definition a restrictive diet."
+          },
+          "pearl": "A bland diet typically avoids spicy, fatty, or fried foods, as well as strong-flavored foods, raw vegetables, and highly acidic fruits to allow the digestive system to rest and heal."
+        }
       },
       {
         "question": "Why are salt substitutes often discouraged on a low-sodium diet?",
@@ -51,8 +87,19 @@
           "They can interfere with medication.",
           "They do not contain any sodium."
         ],
-        "correctAnswer": "They can interfere with medication."
+        "correctAnswer": "They can interfere with medication.",
+        "rationale": {
+          "correct": "The text states that salt substitutes are discouraged because they can interfere with medication. This is because many salt substitutes replace sodium with potassium, which can be dangerous for patients with kidney problems or those on certain heart medications.",
+          "incorrect": {
+            "They are too expensive.": "Cost is not the primary clinical reason for discouraging their use.",
+            "They have a bad taste.": "Taste is subjective and not the medical reason.",
+            "They do not contain any sodium.": "This is true, but it's the presence of other minerals (like potassium) that causes the problem."
+          },
+          "pearl": "A patient with renal failure on a low-sodium diet who uses a potassium-based salt substitute could develop life-threatening hyperkalemia (high blood potassium)."
+        }
       }
     ]
   }
 }
+
+  
