@@ -8,8 +8,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { Lightbulb, Target, BookCheck } from "lucide-react";
-import { Separator } from "./ui/separator";
+import { Target, BookCheck } from "lucide-react";
 
 type Recommendation = {
   moduleId: string;

@@ -47,6 +47,10 @@ export default function DashboardPage() {
     quizScores.length > 0
       ? Math.round(quizScores.reduce((a, b) => a + b, 0) / quizScores.length)
       : 0;
+      
+  const lastCompletedLesson = modules.flatMap(m => m.lessons).find(l => userProgress.completion[l.id]);
+  const nextLesson = lastCompletedLesson ? modules.flatMap(m => m.lessons)[modules.flatMap(m => m.lessons).findIndex(l => l.id === lastCompletedLesson.id) + 1] : modules[0].lessons[0];
+
 
   return (
     <>
@@ -109,13 +113,13 @@ export default function DashboardPage() {
           </CardHeader>
           <CardContent>
             <div className="text-base font-semibold">
-              The Cardiovascular System
+              {nextLesson?.title}
             </div>
             <p className="text-xs text-muted-foreground">
-              Anatomy & Physiology
+              {modules.find(m => m.lessons.some(l => l.id === nextLesson?.id))?.title}
             </p>
-            <Button size="sm" className="mt-4">
-              Continue
+            <Button size="sm" className="mt-4" asChild>
+              <Link href={`/lessons/${nextLesson?.id}`}>Continue</Link>
             </Button>
           </CardContent>
         </Card>

@@ -1,19 +1,5 @@
 import Link from "next/link";
-import {
-  Sidebar,
-  SidebarContent,
-  SidebarHeader,
-  SidebarInset,
-  SidebarMenu,
-  SidebarMenuItem,
-  SidebarMenuButton,
-  SidebarProvider,
-  SidebarTrigger,
-} from "@/components/ui/sidebar";
-import { BookOpen, LayoutDashboard, ChevronLeft } from "lucide-react";
-import { Icons } from "@/components/icons";
-import { modules } from "@/lib/data";
-import { Button } from "@/components/ui/button";
+import { ChevronLeft } from "lucide-react";
 
 export default function LessonsLayout({
   children,

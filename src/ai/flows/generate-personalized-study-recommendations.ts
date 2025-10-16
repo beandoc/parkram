@@ -1,105 +1,69 @@
-"use client";
+'use server';
+/**
+ * @fileOverview A flow that generates personalized study recommendations.
+ */
 
-import { modules, userProgress } from "@/lib/data";
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
-import { Lightbulb, Target, BookCheck } from "lucide-react";
-import { Separator } from "./ui/separator";
+import { ai } from '@/ai/genkit';
+import { z } from 'zod';
 
-type Recommendation = {
-  moduleId: string;
-  moduleTitle: string;
-  reason: string;
-};
+export const GeneratePersonalizedStudyRecommendationsInputSchema = z.object({
+  allModules: z.array(z.string()).describe('A list of all available modules.'),
+  quizScores: z
+    .record(z.string(), z.number())
+    .describe('A record of quiz scores, where the key is the module title.'),
+  moduleCompletion: z
+    .record(z.string(), z.boolean())
+    .describe(
+      'A record of module completion status, where the key is the module title.'
+    ),
+});
 
-export default function StudyRecommendations() {
-  const getRecommendations = (): Recommendation[] => {
-    const recommendations: Recommendation[] = [];
-    const recommendationSet = new Set<string>();
+export type GeneratePersonalizedStudyRecommendationsInput = z.infer<
+  typeof GeneratePersonalizedStudyRecommendationsInputSchema
+>;
 
-    // Rule 1: Recommend modules with low quiz scores
-    for (const lessonId in userProgress.quizScores) {
-      const score = userProgress.quizScores[lessonId];
-      if (score < 70) {
-        const module = modules.find((m) =>
-          m.lessons.some((l) => l.id === lessonId)
-        );
-        if (module && !recommendationSet.has(module.id)) {
-          recommendations.push({
-            moduleId: module.id,
-            moduleTitle: module.title,
-            reason: `Your score in a quiz for this module was ${score}%.`,
-          });
-          recommendationSet.add(module.id);
-        }
-      }
-    }
+export const GeneratePersonalizedStudyRecommendationsOutputSchema = z.object({
+  recommendedModules: z
+    .array(z.string())
+    .describe('An array of up to 3 recommended module titles to study next.'),
+  explanation: z
+    .string()
+    .describe(
+      'A brief explanation for why these modules were recommended, written in a friendly and encouraging tone.'
+    ),
+});
 
-    // Rule 2: Recommend modules that are started but not completed
-    for (const module of modules) {
-      const lessons = module.lessons;
-      const completedLessons = lessons.filter(
-        (l) => userProgress.completion[l.id]
-      ).length;
-      const isStarted = completedLessons > 0 && completedLessons < lessons.length;
+export type GeneratePersonalizedStudyRecommendationsOutput = z.infer<
+  typeof GeneratePersonalizedStudyRecommendationsOutputSchema
+>;
 
-      if (isStarted && !recommendationSet.has(module.id)) {
-        recommendations.push({
-          moduleId: module.id,
-          moduleTitle: module.title,
-          reason: "You've started this module but haven't completed it yet.",
-        });
-        recommendationSet.add(module.id);
-      }
-    }
+const prompt = ai.definePrompt(
+  {
+    name: 'generatePersonalizedStudyRecommendationsPrompt',
+    input: { schema: GeneratePersonalizedStudyRecommendationsInputSchema },
+    output: { schema: GeneratePersonalizedStudyRecommendationsOutputSchema },
 
-    return recommendations.slice(0, 3); // Limit to 3 recommendations
-  };
+    prompt: `You are an AI study advisor for Parakram, an e-learning platform for paramedical training.
 
-  const recommendations = getRecommendations();
+Your task is to analyze a student's progress and provide personalized recommendations for what they should focus on next.
 
-  return (
-    <Card className="h-full flex flex-col">
-      <CardHeader>
-        <CardTitle className="font-headline flex items-center gap-2">
-          <Target className="h-5 w-5 text-primary" />
-          Study Focus
-        </CardTitle>
-        <CardDescription>
-          Based on your progress, here are some areas to focus on.
-        </CardDescription>
-      </CardHeader>
-      <CardContent className="flex-grow">
-        {recommendations.length > 0 ? (
-          <div className="space-y-4">
-            <h4 className="font-semibold font-headline text-sm">
-              Recommended Modules
-            </h4>
-            <ul className="space-y-3">
-              {recommendations.map((rec, index) => (
-                <li key={index}>
-                  <p className="font-semibold">{rec.moduleTitle}</p>
-                  <p className="text-sm text-muted-foreground">{rec.reason}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ) : (
-          <div className="flex flex-col items-center justify-center h-full text-center text-muted-foreground p-4 bg-muted/50 rounded-lg">
-            <BookCheck className="h-10 w-10 mb-4" />
-            <p className="font-semibold">Great work!</p>
-            <p className="text-sm mt-1">
-              You're all caught up and your scores are looking good. Keep up the
-              momentum!
-            </p>
-          </div>
-        )}
-      </CardContent>
-    </Card>
-  );
+Here is the student's data:
+- All available modules: {{{json allModules}}}
+- Their quiz scores for various modules: {{{json quizScores}}}
+- Their completion status for each module: {{{json moduleCompletion}}}
+
+Based on this data, please provide:
+1.  A list of up to 3 recommended modules for the student to study next. Prioritize modules with low quiz scores (< 70%) or modules that have been started but not completed.
+2.  A brief, friendly, and encouraging explanation for your recommendations.
+
+Keep the explanation concise and motivational.
+`,
+  },
+);
+
+export async function generatePersonalizedStudyRecommendations(
+  input: GeneratePersonalizedStudyRecommendationsInput
+): Promise<GeneratePersonalizedStudyRecommendationsOutput> {
+  const { output } = await prompt(input);
+  return output!;
 }

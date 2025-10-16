@@ -9,8 +9,14 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Suspense } from "react";
 
 async function LessonContent({ lessonId }: { lessonId: string }) {
-  const lessonContent = await import(`@/lib/content/${lessonId}.json`);
-
+  let lessonContent;
+  try {
+    lessonContent = await import(`@/lib/content/${lessonId}.json`);
+  } catch (error) {
+    // If content doesn't exist, we can show a placeholder.
+    return <div>Lesson content not available yet.</div>;
+  }
+  
   const renderContent = (content: any) => {
     return content.map((item: any, index: number) => {
       switch (item.type) {
@@ -28,7 +34,7 @@ async function LessonContent({ lessonId }: { lessonId: string }) {
           return <ul key={index} className="list-disc pl-5 mb-4 space-y-2">{item.items.map((li: any, i: number) => renderContent([li]))}</ul>;
         case 'li':
             if (typeof item.text === 'string') {
-                 return <li key={index}>{item.text}</li>;
+                 return <li key={index} dangerouslySetInnerHTML={{ __html: item.text }}></li>;
             }
             return <li key={index}>{item.text.map((p: any, i: number) => renderContent([p]))}</li>;
         case 'img':
@@ -114,8 +120,8 @@ export default async function LessonPage({
 
   return (
     <div className="max-w-4xl mx-auto">
-      <div className="flex justify-between mb-4">
-        <div /> 
+      <div className="flex justify-between items-center mb-4">
+        <h1 className="text-3xl font-bold font-headline">{lesson.title}</h1>
         {quizExists && (
           <Button asChild>
             <Link href={`/quiz/${lesson.id}`} className="flex items-center">
