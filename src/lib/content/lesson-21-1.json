@@ -1,5 +1,39 @@
 
 {
-  "en": [],
-  "hi": []
+  "en": [
+    { "type": "h2", "text": "HYGIENE AND SANITATION" },
+    { "type": "p", "text": "1. Historical background:-\n1500 AD : Revival period theory of contagion of fracastorius, microscope by Leuwenhoek, vaccination by Jenner.\n1800 : Sanitary awakening\n1850 : Rise of public health British scientist John Tyndall developed the Tyndallization process for germ reduction in heat-sensitive foods\n1855 : Friedrich Küchenmeister discovered the relationship between pork tapeworms in humans and the parasitic infection cysticercus celluloses\n1860 : French chemist Louis Pasteur invented the Pasteurization process for the Preservation of food\n1864 : Friedrich Albert Zenker proved the infectiveness of parasitic trichinae Roundworms\n1883 : Birth of preventive medicine (AVR 1883,cholera vaccine 1892, Diphtheria antitoxin 1894,Disinfectants 1898, Malaria transmission by Ross 1900)\n1895 : Carl von Linde developed a cooling process to preserve food.\n1900 : Multifactorial causation of disease\n1911 : Social medicine\n1920 : Disease control\n1960 : Health promotion\n1981 : Health for All" },
+    { "type": "p", "text": "2. Definition of Health:- According to World Health Organization “health is a state of complete physical, Mental and social well being and not merely absence of disease or infirmity”. To this a fourth component that is spiritual health can be added. If people understand these aspects of health and factors responsible for sickness, it can be prevented and health can be promoted. These factors have a great influence on the welfare of people." },
+    { "type": "p", "text": "3. The health status of an individual is dependent upon a person and his environment. The environment can be external environment like food, water, house, climate etc, or internal environment that is whatever is happening inside his body. The external environment consists of:\n(a) Physical environment: - Air, water, food, occupation, climate etc can have an effect on health of an individual.\n(b) Biological environment: - Contact with animals, insects, parasite etc.\n(c) Social environment: - This includes customs, habits, economic status, religion and standard of living." },
+    { "type": "p", "text": "4. If there is a disturbance between a person and his environment, it affects his living and his health. When a person has a successful living, he will be at perfect balance with his environment. Such a person will definitely enjoy good health. Health of a person is a dynamic phenomenon. It keeps fluctuating." },
+    { "type": "p", "text": "5. Hygiene: - Hygiene is the science of health that deals with the maintenance of body, promotion of health and the prevention of disease." },
+    { "type": "p", "text": "6. Sanitation: - Conditions of living relating to public health." },
+    { "type": "p", "text": "7. Optimal health: -The highest level of health enjoyed by a person." },
+    { "type": "p", "text": "8. Epidemic: - Occurrence in a community of a group of illnesses of similar nature in excess of normal expectations." },
+    { "type": "p", "text": "9. Endemic: - A disease is endemic when it is prevalent in a geographic area throughout the year without any import from outside." },
+    { "type": "p", "text": "10. Immunization: - Making a person immune to infection." },
+    { "type": "p", "text": "11. Refuse: - Unwanted or discarded waste material from houses, street sweepings, commercial, industrial and agricultural operations arising out of man’s activities." },
+    { "type": "p", "text": "12. Infectious Disease: - A disease of man or animal resulting from an infection." },
+    { "type": "p", "text": "13. Communicable Disease: - Illness due to specific infectious agent or its toxic products, which are transmitted directly or indirectly." },
+    { "type": "p", "text": "14. Contagious disease: - A disease, which is transmitted through direct contact." },
+    { "type": "p", "text": "15. Epidemiology: - Study of the distribution and determinants of health-related states and events in populations, and the application of this study to control health problems. The phrase “health-related relates to phenomena like physical fitness, pregnancy, eating habits etc., which are not diseases." }
+  ],
+  "hi": [
+    { "type": "h2", "text": "स्वच्छता और सफाई" },
+    { "type": "p", "text": "1. ऐतिहासिक पृष्ठभूमि:-\n1500 ईस्वी: फ्रैकास्टोरियस द्वारा संसर्ग का पुनरुद्धार काल सिद्धांत, ल्यूवेनहोएक द्वारा सूक्ष्मदर्शी, जेनर द्वारा टीकाकरण।\n1800 : स्वच्छता जागरण\n1850 : सार्वजनिक स्वास्थ्य का उदय ब्रिटिश वैज्ञानिक जॉन टिंडल ने गर्मी के प्रति संवेदनशील खाद्य पदार्थों में रोगाणु कम करने के लिए टिंडलाइजेशन प्रक्रिया विकसित की\n1855 : फ्रेडरिक कुचेनमिस्टर ने मनुष्यों में पोर्क टेपवर्म और परजीवी संक्रमण सिस्टीसेरस सेलुलोस के बीच संबंध की खोज की\n1860 : फ्रांसीसी रसायनज्ञ लुई पाश्चर ने भोजन के संरक्षण के लिए पाश्चुरीकरण प्रक्रिया का आविष्कार किया\n1864 : फ्रेडरिक अल्बर्ट जेनकर ने परजीवी ट्राइकिना राउंडवर्म की संक्रामकता को साबित किया\n1883 : निवारक चिकित्सा का जन्म (एवीआर 1883, हैजा का टीका 1892, डिप्थीरिया एंटीटॉक्सिन 1894, कीटाणुनाशक 1898, रॉस द्वारा मलेरिया का संचरण 1900)\n1895 : कार्ल वॉन लिंडे ने भोजन को संरक्षित करने के लिए एक शीतलन प्रक्रिया विकसित की।\n1900 : रोग का बहुकारकीय कारण\n1911 : सामाजिक चिकित्सा\n1920 : रोग नियंत्रण\n1960 : स्वास्थ्य संवर्धन\n1981 : सभी के लिए स्वास्थ्य" },
+    { "type": "p", "text": "2. स्वास्थ्य की परिभाषा: - विश्व स्वास्थ्य संगठन के अनुसार “स्वास्थ्य पूर्ण शारीरिक, मानसिक और सामाजिक कल्याण की स्थिति है, न कि केवल बीमारी या दुर्बलता का अभाव”। इसमें एक चौथा घटक यानी आध्यात्मिक स्वास्थ्य जोड़ा जा सकता है। यदि लोग स्वास्थ्य के इन पहलुओं और बीमारी के लिए जिम्मेदार कारकों को समझते हैं, तो इसे रोका जा सकता है और स्वास्थ्य को बढ़ावा दिया जा सकता है। इन कारकों का लोगों के कल्याण पर बहुत प्रभाव पड़ता है।" },
+    { "type": "p", "text": "3. किसी व्यक्ति की स्वास्थ्य स्थिति एक व्यक्ति और उसके पर्यावरण पर निर्भर करती है। पर्यावरण बाहरी वातावरण जैसे भोजन, पानी, घर, जलवायु आदि हो सकता है, या आंतरिक वातावरण जो उसके शरीर के अंदर हो रहा है। बाहरी वातावरण में शामिल हैं:\n(क) भौतिक वातावरण: - वायु, जल, भोजन, व्यवसाय, जलवायु आदि का व्यक्ति के स्वास्थ्य पर प्रभाव पड़ सकता है।\n(ख) जैविक वातावरण: - जानवरों, कीड़ों, परजीवियों आदि के साथ संपर्क।\n(ग) सामाजिक वातावरण: - इसमें रीति-रिवाज, आदतें, आर्थिक स्थिति, धर्म और जीवन स्तर शामिल हैं।" },
+    { "type": "p", "text": "4. यदि किसी व्यक्ति और उसके पर्यावरण के बीच कोई गड़बड़ी होती है, तो यह उसके जीवन और उसके स्वास्थ्य को प्रभावित करता है। जब किसी व्यक्ति का जीवन सफल होता है, तो वह अपने पर्यावरण के साथ पूर्ण संतुलन में रहेगा। ऐसा व्यक्ति निश्चित रूप से अच्छे स्वास्थ्य का आनंद उठाएगा। किसी व्यक्ति का स्वास्थ्य एक गतिशील घटना है। यह घटता-बढ़ता रहता है।" },
+    { "type": "p", "text": "5. स्वच्छता: - स्वच्छता स्वास्थ्य का विज्ञान है जो शरीर के रखरखाव, स्वास्थ्य के संवर्धन और रोग की रोकथाम से संबंधित है।" },
+    { "type": "p", "text": "6. सफाई: - सार्वजनिक स्वास्थ्य से संबंधित रहने की स्थितियाँ।" },
+    { "type": "p", "text": "7. इष्टतम स्वास्थ्य: - किसी व्यक्ति द्वारा प्राप्त स्वास्थ्य का उच्चतम स्तर।" },
+    { "type": "p", "text": "8. महामारी: - सामान्य अपेक्षाओं से अधिक समान प्रकृति की बीमारियों के एक समूह का एक समुदाय में होना।" },
+    { "type": "p", "text": "9. स्थानिक: - एक बीमारी स्थानिक होती है जब यह किसी भौगोलिक क्षेत्र में पूरे वर्ष बिना किसी बाहरी आयात के प्रचलित होती है।" },
+    { "type": "p", "text": "10. टीकाकरण: - किसी व्यक्ति को संक्रमण से प्रतिरक्षित करना।" },
+    { "type": "p", "text": "11. कूड़ा: - घरों, सड़क की सफाई, वाणिज्यिक, औद्योगिक और कृषि कार्यों से उत्पन्न अवांछित या छोड़ी गई अपशिष्ट सामग्री जो मनुष्य की गतिविधियों से उत्पन्न होती है।" },
+    { "type": "p", "text": "12. संक्रामक रोग: - संक्रमण के परिणामस्वरूप मनुष्य या जानवर का एक रोग।" },
+    { "type": "p", "text": "13. संचारी रोग: - विशिष्ट संक्रामक एजेंट या उसके विषाक्त उत्पादों के कारण होने वाली बीमारी, जो प्रत्यक्ष या अप्रत्यक्ष रूप से फैलती है।" },
+    { "type": "p", "text": "14. संक्रामक रोग: - एक रोग, जो सीधे संपर्क से फैलता है।" },
+    { "type": "p", "text": "15. महामारी विज्ञान: - आबादी में स्वास्थ्य से संबंधित राज्यों और घटनाओं के वितरण और निर्धारकों का अध्ययन, और स्वास्थ्य समस्याओं को नियंत्रित करने के लिए इस अध्ययन का अनुप्रयोग। वाक्यांश “स्वास्थ्य से संबंधित” शारीरिक फिटनेस, गर्भावस्था, खाने की आदतों आदि जैसी घटनाओं से संबंधित है, जो बीमारियां नहीं हैं।" }
+  ]
 }

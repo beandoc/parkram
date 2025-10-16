@@ -2,6 +2,57 @@
 {
   "default": {
     "lessonId": "lesson-21-1",
-    "questions": []
+    "questions": [
+      {
+        "question": "According to the WHO definition, health is a state of complete physical, mental, and social well-being and not merely the absence of ______.",
+        "options": [
+          "Wealth",
+          "Disease or infirmity",
+          "Happiness",
+          "Education"
+        ],
+        "correctAnswer": "Disease or infirmity"
+      },
+      {
+        "question": "Which of the following is NOT considered part of the external environment affecting health?",
+        "options": [
+          "Physical environment (air, water)",
+          "Genetic makeup",
+          "Biological environment (animals, insects)",
+          "Social environment (customs, habits)"
+        ],
+        "correctAnswer": "Genetic makeup"
+      },
+      {
+        "question": "What is the term for the occurrence of a group of illnesses in a community in excess of normal expectations?",
+        "options": [
+          "Endemic",
+          "Pandemic",
+          "Epidemic",
+          "Sporadic"
+        ],
+        "correctAnswer": "Epidemic"
+      },
+      {
+        "question": "The science of health that deals with the maintenance of the body, promotion of health, and prevention of disease is called:",
+        "options": [
+          "Sanitation",
+          "Epidemiology",
+          "Hygiene",
+          "Immunization"
+        ],
+        "correctAnswer": "Hygiene"
+      },
+      {
+        "question": "What is the study of the distribution and determinants of health-related states in populations called?",
+        "options": [
+          "Biology",
+          "Sanitation",
+          "Epidemiology",
+          "Hygiene"
+        ],
+        "correctAnswer": "Epidemiology"
+      }
+    ]
   }
 }
