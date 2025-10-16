@@ -768,11 +768,13 @@ const lessonContents: lessonContent[] = [
           <p className="mb-4">
             The arrangement of this epithelium is according to its location and
             function. Where the function is only filtration and absorption, only
-            single layer is required and this is called simple epithelium. Where
-            there is constant wear and tear, the epithelial cells are arranged in
-            several layers, which is stratified or compound epithelium. Covering
-            and lining epithelium can also be classified according to shape of the
-            cells that is Squamous, cuboidal and columnar epithelium.
+            single layer is required and this is
+            called simple epithelium. Where there is constant wear and tear, the
+            epithelial cells are arranged in several
+            layers, which is stratified or compound epithelium. Covering and
+            lining epithelium can also be classified
+            according to shape of the cells that is Squamous, cuboidal and
+            columnar epithelium.
           </p>
 
           <h5 className="text-lg font-bold mb-2 font-headline">
@@ -868,11 +870,12 @@ const lessonContents: lessonContent[] = [
             </li>
             <li>
               <b>Adipose Connective Tissue:</b> -This tissue contains fat
-              globules in its matrix. It is found under the skin and around the
-              organs and joints. It forms the food reserve of the body, which the
-              body can use in times of need. It is a bad conductor of heat;
-              therefore it conserves body heat. It protects delicate organs and
-              keeps them in place.
+              globules in its matrix. It is found under the
+              skin and around the organs and joints. It forms the food reserve of
+              the body, which the body can use in
+              times of need. It is a bad conductor of heat; therefore it
+              conserves body heat. It protects delicate organs
+              and keeps them in place.
             </li>
             <li>
               <b>Elastic Connective Tissue:</b> It has network of elastic fibers
@@ -884,23 +887,26 @@ const lessonContents: lessonContent[] = [
               packed bundles of collagen fibers in its matrix. It is very tough
               and strong. This type of tissue forms the ligament, fascia, sheaths
               and tendons. Ligament attaches bone to bone; tendon attaches muscle
-              to bone. Fascia is a rough layer under the skin. Sheath is the
-              fibrous covering of muscles.
+              to bone. Fascia is a rough layer under the
+              skin. Sheath is the fibrous covering of muscles.
             </li>
             <li>
               <b>Cartilage:</b> It is a special form of connective tissue. It is
-              tough, firm, and flexible. It forms the framework of outer ear,
-              parts of nose, air passage and also covers the ends of the bones.
-              It makes the ends of the bones smooth and regular so that free
-              movements are possible. The cells of the cartilage are known as
-              chondrocytes and its matrix contains collagen and elastic fibres.
+              tough, firm, and flexible. It forms the
+              framework of outer ear, parts of nose, air passage and also covers
+              the ends of the bones. It makes the
+              ends of the bones smooth and regular so that free movements are
+              possible. The cells of the cartilage are
+              known as chondrocytes and its matrix contains collagen and elastic
+              fibres.
             </li>
             <li>
               <b>Bone:</b> It is a special form of connective tissue in which
-              matrix contains collagen fibres and salts of calcium and
-              phosphorous. Its cells are known as osteocytes. The presence of
-              mineral salts gives rigidity to the bone. It is the hardest tissue
-              in the body. It is of two types cancellous and compact.
+              matrix contains collagen fibres and salts
+              of calcium and phosphorous. Its cells are known as osteocytes. The
+              presence of mineral salts gives
+              rigidity to the bone. It is the hardest tissue in the body. It is of
+              two types cancellous and compact.
             </li>
             <li>
               <b>Blood:</b> It is fluid connective tissue and is contained within
@@ -908,8 +914,9 @@ const lessonContents: lessonContent[] = [
             </li>
             <li>
               <b>Lymphoid Tissue:</b> It is found in small amounts in almost all
-              parts of the body. Lymph nodules and lymphatic organs are made up
-              of this tissue. Their primary function is protection of the body by
+              parts of the body. Lymph nodules
+              and lymphatic organs are made up of this tissue. Their primary
+              function is protection of the body by
               destroying dead cells and bacteria.
             </li>
           </ul>
@@ -928,29 +935,31 @@ const lessonContents: lessonContent[] = [
           <p className="mb-4">
             The main flesh of the body is formed by muscular tissue. The special
             characteristics of this tissue are contractility and elasticity. These
-            properties give the power of responding to stimuli by changing its
-            shape. The muscular tissue is composed of cylindrical fibers that
-            correspond to the cells of other tissues. These are bound together
-            into little bundles of fiber by a form of connective tissue, which
-            contains a highly specialized contractile element. Muscular tissue is
-            classified according to its function into :-
+            properties give the power of responding to stimuli by changing
+            its shape. The muscular tissue is composed of cylindrical fibers that
+            correspond to the cells of other tissues.
+            These are bound together into little bundles of fiber by a form of
+            connective tissue, which contains a highly
+            specialized contractile element. Muscular tissue is classified
+            according to its function into :-
           </p>
           <ul className="list-disc pl-5 mb-4 space-y-2">
             <li>
               <b>Voluntary Muscle (striated) -</b> It is under conscious control
-              and found in the muscles attached to the skeleton. These are also
-              called skeletal muscles.
+              and found in the muscles attached to
+              the skeleton. These are also called skeletal muscles.
             </li>
             <li>
               <b>Involuntary Muscle (plain) -</b> Also called as smooth or non
-              striated muscles. These are not under conscious control and are
-              controlled by autonomic nervous system. They are present in various
-              internal organs.
+              striated muscles. These are not under
+              conscious control and are controlled by autonomic nervous system.
+              They are present in various internal
+              organs.
             </li>
             <li>
               <b>Cardiac Muscle-</b> It is a special type of muscle found only
-              in the heart. Microscopically it is like striated muscle fibers but
-              it is not under voluntary control.
+              in the heart. Microscopically it is like
+              striated muscle fibers but it is not under voluntary control.
             </li>
           </ul>
 
@@ -965,10 +974,11 @@ const lessonContents: lessonContent[] = [
           <ul className="list-disc pl-5 mb-4 space-y-2">
             <li>
               <b>Nerve Cells: -</b> It is small-specialized cell. The general
-              structure is the same as of any ordinary cell. It has a cell body
-              and branched short processes called dendrites, which convey
-              stimulus to the cell body. It also has a long process, which is
-              covered by myelin sheath giving it whitish appearance. It is
+              structure is the same as of any ordinary
+              cell. It has a cell body and branched short processes called
+              dendrites, which convey stimulus to the cell
+              body. It also has a long process, which is covered by myelin sheath
+              giving it whitish appearance. It is
               called axon and it conveys impulse away from the cell body. Nerve
               cells are also called Neurons.
             </li>
@@ -3981,6 +3991,942 @@ const lessonContents: lessonContent[] = [
       ),
     },
   },
+  {
+    "id": "lesson-5-1",
+    "content": {
+        "en": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">STRUCTURE AND FUNCTION OF HEART</h2>
+                <p className="mb-4">111. The circulatory system consists of Heart, Blood vessels and Blood. Each time heart contracts blood is forced along the blood vessels. It is therefore kept in a state of continuous motion. By this circulation, oxygen, nutrients and other substances are brought to the tissues and the waste products and carbon dioxide formed by the tissues are constantly removed.</p>
+                <p className="mb-4">112. Heart: - It is a hollow muscular organ situated in thorax between the lungs and more to the left side. Lower part of heart rests on diaphragm. The size of the heart is equal to a closed fist and its shape resembles a cone. Apex of heart is directed downward and it is 2/3 to the left and 1/3 to the right, it is situated in the 5th inter costal space (space between 5th and 6th ribs) just below the left nipple. Base is directed upwards and to the right. Average weight of heart in males is about 300 g and in female about 250 g.</p>
+                <Image src="https://picsum.photos/seed/fig26-1/600/400" alt="Structure of heart" width={600} height={400} className="mx-auto my-4 rounded-lg" data-ai-hint="heart structure" />
+                <h3 className="text-2xl font-bold mb-2 font-headline">113. Structure of heart: - Heart consists of three coats</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>Pericardium:</b> - It is a fibrous sac, which covers the heart.</li>
+                    <li><b>Myocardium:</b> - Main substance of heart is formed by myocardium. It consists of cardiac muscles. Thickness of this coat varies at various places of the heart.</li>
+                    <li><b>Endocardium:</b> - It is the inner most layer which lines the surface of heart.</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">114. Gross Structure of The Heart.</h3>
+                <h4 className="text-xl font-bold mb-2 font-headline">Chambers or Cavities of Heart</h4>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>Heart is divided into four chambers by two partitions.</li>
+                    <li>First it is divided into two halves right and left. There are no direct connections between right and left half.</li>
+                    <li>Right half contains deoxygenated blood while left half contains oxygenated blood. Atrium is called the receiving chamber, ventricle is called the pumping chamber.</li>
+                    <li>Each half is further subdivided into two chambers by a transverse partition. Upper chambers are called right and left atria. Lower chambers are called right and left ventricles.</li>
+                    <li>Right atrium is connected with right ventricle and the opening is guarded by a valve called tricuspid valve that allows flow of blood from atrium to ventricle. Similarly, left atrium is connected with left ventricle by a valve, which is called bicuspid valve (mitral valve).</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">115. Openings of Heart: - There are eight openings, which communicate with each other and larger blood vessels. These are guarded by valves, which allow only one way flow of blood.</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>Right Atrium:</b> - There are two openings one for superior and the other for inferior vena cava. It also communicates with the right ventricle.</li>
+                    <li><b>Right Ventricle:</b> - There is only one opening for pulmonary artery. This opening is guarded by pulmonary valve.</li>
+                    <li><b>Left Atrium:</b> -There are four openings for pulmonary veins and one opening for left ventricle.</li>
+                    <li><b>Left ventricle:</b> -There is one opening for Aorta. This opening is guarded by aortic valve.</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">116. Blood Supply: - Heart gets its blood supply form two coronary arteries (left and right coronary artery), which take their origin from the first part of aorta.</h3>
+                <h3 className="text-2xl font-bold mb-2 font-headline">117. Conducting system of heart</h3>
+                <p className="mb-4">The heart has an intrinsic system whereby the cardiac muscle is automatically stimulated to contract without the need for external stimulation. Small groups of specialized neuromuscular cells in the myocardium initiate and conduct impulses, causing coordinated and synchronized contraction of the heart muscles.</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>Sinoatrial node (SA node)</b> This small mass of specialized cells lies in the walls of the right atrium near the opening of the superior vena cava. The SA node is the ‘pacemaker’ of the heart because it normally initiates impulses more rapidly than other groups of neuromuscular cells. Firing of the SA node causes atrial contraction.</li>
+                    <li><b>Atrioventricular node (AV node)</b> This small mass of neuromuscular tissue is situated in the wall of the atrial septum near atrioventricular valves. Normally, the AV node conducts impulses that arrive via the atria and that originated from the SA node. There is a delay here; the electrical signal takes 0.1 of a second to pass through into the ventricles. This allows the atria to finish contracting before the ventricles start.</li>
+                    <li><b>Atrioventricular bundle (AV bundle or bundle of His)</b> This is a mass of specialized fibres that originate from the AV node. The AV bundle crosses the fibrous ring that separates atria and ventricles then, at the upper end of the ventricular septum. It divides into right and left bundle branches. Within the ventricular myocardium the branches break up into fine fibres called Purkinje fibres.The AV bundle, bundle branches and Purkinje fibres convey electrical impulses from the AV node to the apex of the myocardium where the wave of ventricular contraction begins, then sweeps upwards and outwards, pumping blood into the pulmonary artery and the aorta.</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">118. Functions: - Heart acts as a pump and it maintains the circulation of blood throughout the body.</h3>
+            </div>
+        ),
+        "hi": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">हृदय की संरचना और कार्य</h2>
+                <p className="mb-4">111. परिसंचरण तंत्र में हृदय, रक्त वाहिकाएं और रक्त होते हैं। हर बार जब हृदय सिकुड़ता है तो रक्त रक्त वाहिकाओं के साथ मजबूर होता है। इसलिए इसे निरंतर गति की स्थिति में रखा जाता है। इस परिसंचरण से, ऑक्सीजन, पोषक तत्व और अन्य पदार्थ ऊतकों तक पहुंचाए जाते हैं और ऊतकों द्वारा बनने वाले अपशिष्ट उत्पादों और कार्बन डाइऑक्साइड को लगातार हटा दिया जाता है।</p>
+                <p className="mb-4">112. हृदय: - यह एक खोखला पेशी अंग है जो फेफड़ों के बीच वक्ष में और बाईं ओर अधिक स्थित होता है। हृदय का निचला हिस्सा डायाफ्राम पर टिका होता है। हृदय का आकार एक बंद मुट्ठी के बराबर होता है और इसका आकार एक शंकु जैसा होता है। हृदय का शीर्ष नीचे की ओर निर्देशित होता है और यह बाईं ओर 2/3 और दाईं ओर 1/3 होता है, यह 5 वीं अंतर पसलियों के स्थान (5 वीं और 6 वीं पसलियों के बीच की जगह) में बाएं निप्पल के ठीक नीचे स्थित होता है। आधार ऊपर और दाईं ओर निर्देशित है। पुरुषों में हृदय का औसत वजन लगभग 300 ग्राम और महिलाओं में लगभग 250 ग्राम होता है।</p>
+                <Image src="https://picsum.photos/seed/fig26-1/600/400" alt="हृदय की संरचना" width={600} height={400} className="mx-auto my-4 rounded-lg" data-ai-hint="heart structure" />
+                <h3 className="text-2xl font-bold mb-2 font-headline">113. हृदय की संरचना: - हृदय में तीन कोट होते हैं</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>पेरीकार्डियम:</b> - यह एक रेशेदार थैली है, जो हृदय को ढकती है।</li>
+                    <li><b>मायोकार्डियम:</b> - हृदय का मुख्य पदार्थ मायोकार्डियम द्वारा बनता है। इसमें हृदय की मांसपेशियां होती हैं। इस कोट की मोटाई हृदय के विभिन्न स्थानों पर भिन्न होती है।</li>
+                    <li><b>एंडोकार्डियम:</b> - यह सबसे भीतरी परत है जो हृदय की सतह को रेखांकित करती है।</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">114. हृदय की स्थूल संरचना।</h3>
+                <h4 className="text-xl font-bold mb-2 font-headline">हृदय के कक्ष या गुहा</h4>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>हृदय दो विभाजनों द्वारा चार कक्षों में विभाजित है।</li>
+                    <li>पहले इसे दो हिस्सों दाएं और बाएं में बांटा गया है। दाएं और बाएं आधे के बीच कोई सीधा संबंध नहीं है।</li>
+                    <li>दाहिने आधे हिस्से में ऑक्सीजन रहित रक्त होता है जबकि बाएं आधे हिस्से में ऑक्सीजन युक्त रक्त होता है। अलिंद को प्राप्त करने वाला कक्ष कहा जाता है, निलय को पंपिंग कक्ष कहा जाता है।</li>
+                    <li>प्रत्येक आधा एक अनुप्रस्थ विभाजन द्वारा दो कक्षों में और उप-विभाजित होता है। ऊपरी कक्षों को दायां और बायां अलिंद कहा जाता है। निचले कक्षों को दायां और बायां निलय कहा जाता है।</li>
+                    <li>दायां अलिंद दाएं निलय से जुड़ा होता है और उद्घाटन को ट्राइकसपिड वाल्व नामक वाल्व द्वारा संरक्षित किया जाता है जो अलिंद से निलय तक रक्त के प्रवाह की अनुमति देता है। इसी तरह, बायां अलिंद बाएं निलय से एक वाल्व द्वारा जुड़ा होता है, जिसे बाइकसपिड वाल्व (माइट्रल वाल्व) कहा जाता है।</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">115. हृदय के उद्घाटन: - आठ उद्घाटन हैं, जो एक दूसरे और बड़ी रक्त वाहिकाओं के साथ संवाद करते हैं। ये वाल्वों द्वारा संरक्षित हैं, जो रक्त के केवल एक तरफा प्रवाह की अनुमति देते हैं।</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>दायां अलिंद:</b> - एक बेहतर और दूसरा अवर वेना कावा के लिए दो उद्घाटन हैं। यह दाएं निलय के साथ भी संचार करता है।</li>
+                    <li><b>दायां निलय:</b> - फुफ्फुसीय धमनी के लिए केवल एक उद्घाटन है। यह उद्घाटन फुफ्फुसीय वाल्व द्वारा संरक्षित है।</li>
+                    <li><b>बायां अलिंद:</b> - फुफ्फुसीय नसों के लिए चार उद्घाटन और बाएं निलय के लिए एक उद्घाटन है।</li>
+                    <li><b>बायां निलय:</b> - महाधमनी के लिए एक उद्घाटन है। यह उद्घाटन महाधमनी वाल्व द्वारा संरक्षित है।</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">116. रक्त की आपूर्ति: - हृदय को दो कोरोनरी धमनियों (बाएं और दाएं कोरोनरी धमनी) से रक्त की आपूर्ति मिलती है, जो महाधमनी के पहले भाग से निकलती हैं।</h3>
+                <h3 className="text-2xl font-bold mb-2 font-headline">117. हृदय की चालन प्रणाली</h3>
+                <p className="mb-4">हृदय में एक आंतरिक प्रणाली होती है जिससे हृदय की मांसपेशियों को बाहरी उत्तेजना की आवश्यकता के बिना सिकुड़ने के लिए स्वचालित रूप से उत्तेजित किया जाता है। मायोकार्डियम में विशेष न्यूरोमस्कुलर कोशिकाओं के छोटे समूह आवेगों को आरंभ और संचालित करते हैं, जिससे हृदय की मांसपेशियों का समन्वित और समकालिक संकुचन होता है।</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>सिनोआट्रियल नोड (एसए नोड)</b> विशेष कोशिकाओं का यह छोटा द्रव्यमान बेहतर वेना कावा के उद्घाटन के पास दाएं अलिंद की दीवारों में स्थित है। एसए नोड हृदय का ‘पेसमेकर’ है क्योंकि यह सामान्य रूप से न्यूरोमस्कुलर कोशिकाओं के अन्य समूहों की तुलना में अधिक तेजी से आवेगों को आरंभ करता है। एसए नोड की फायरिंग से अलिंद संकुचन होता है।</li>
+                    <li><b>एट्रियोवेंट्रिकुलर नोड (एवी नोड)</b> न्यूरोमस्कुलर ऊतक का यह छोटा द्रव्यमान एट्रियोवेंट्रिकुलर वाल्व के पास अलिंद सेप्टम की दीवार में स्थित है। आम तौर पर, एवी नोड आवेगों का संचालन करता है जो अटरिया के माध्यम से आते हैं और जो एसए नोड से उत्पन्न होते हैं। यहाँ एक देरी है; विद्युत संकेत को निलय में से गुजरने में 0.1 सेकंड का समय लगता है। यह निलय के शुरू होने से पहले अटरिया को सिकुड़ने से खत्म करने की अनुमति देता है।</li>
+                    <li><b>एट्रियोवेंट्रिकुलर बंडल (एवी बंडल या हिस का बंडल)</b> यह विशेष तंतुओं का एक द्रव्यमान है जो एवी नोड से उत्पन्न होता है। एवी बंडल रेशेदार वलय को पार करता है जो अटरिया और निलय को अलग करता है, फिर निलय सेप्टम के ऊपरी छोर पर। यह दाएं और बाएं बंडल शाखाओं में विभाजित होता है। निलय मायोकार्डियम के भीतर शाखाएं पर्किनजे फाइबर नामक ठीक तंतुओं में टूट जाती हैं। एवी बंडल, बंडल शाखाएं और पर्किनजे फाइबर एवी नोड से मायोकार्डियम के शीर्ष तक विद्युत आवेगों को पहुंचाते हैं जहां निलय संकुचन की लहर शुरू होती है, फिर ऊपर और बाहर की ओर बहती है, फुफ्फुसीय धमनी और महाधमनी में रक्त पंप करती है।</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">118. कार्य: - हृदय एक पंप के रूप में कार्य करता है और यह पूरे शरीर में रक्त के परिसंचरण को बनाए रखता है।</h3>
+            </div>
+        )
+    }
+},
+{
+    "id": "lesson-5-2",
+    "content": {
+        "en": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">CARDIAC CYCLE</h2>
+                <p className="mb-4">119. Cardiac cycle: - The cycle of the heart from the start of one beat until the start of the next is called cardiac cycle. The cycle begins with the electrical signal from special heart fibers (the sino-atrial node). The signal travels the pathways that run through the heart muscle. This causes the heart chambers, first the atria and then the ventricles, to contract. The cycle ends when the heart fibers become charged for the next contraction. The whole cycle lasts about 0.8 seconds.</p>
+                <h3 className="text-2xl font-bold mb-2 font-headline">120. Stages of Cardiac Cycle</h3>
+                <p className="mb-4">The normal number of cardiac cycles per minute ranges from 60 to 80.Taking 74 as an average each cycle lasts 0.8 of a second and consists of:</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>Atrial systole - Contraction of atria</b> The superior vena cava and the inferior vena cava transport deoxygenated blood into right atrium at the same time as the four pulmonary veins bring oxygenated blood into the left atrium. The Atrioventricular valves are open and blood flows passively through to the ventricles. The SA node triggers a wave of contraction that spreads over the myocardium of atria, emptying the atria and completing ventricular filling.</li>
+                    <li><b>Vetricular systole - Contraction of Ventricles</b> When the electrical impulse reaches the AV node it is slowed down, delaying atrioventricular transmission. This delay allows the atria to finish empty into ventricles before the ventricles begin to contract. After the brief delay, the AV node triggers its own impulse, which quickly spreads to the ventricular muscle via the AV bundle, the bundle branches and Purkinje fibres. This results in a wave of contraction which sweeps upwards from the apex of the heart and across the walls of both ventricles pumping blood into the pulmonary artery and aorta.</li>
+                    <li><b>Complete cardiac diastole- Relaxation of the atria and ventricles</b> After contraction of the ventricles, there is a complete cardiac diastole, a period of 0.4 seconds, when atria and ventricles are relaxed. During this time the myocardium recovers in preparation for the next heartbeat, and the atria refill in preparation for the next cycle.</li>
+                </ul>
+            </div>
+        ),
+        "hi": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">हृदय चक्र</h2>
+                <p className="mb-4">119. हृदय चक्र: - एक धड़कन की शुरुआत से अगली की शुरुआत तक हृदय के चक्र को हृदय चक्र कहा जाता है। चक्र विशेष हृदय तंतुओं (सिनो-एट्रियल नोड) से विद्युत संकेत के साथ शुरू होता है। संकेत उन मार्गों से यात्रा करता है जो हृदय की मांसपेशियों से होकर गुजरते हैं। यह हृदय कक्षों, पहले अटरिया और फिर निलय को सिकुड़ने का कारण बनता है। चक्र तब समाप्त होता है जब हृदय के रेशे अगले संकुचन के लिए चार्ज हो जाते हैं। पूरा चक्र लगभग 0.8 सेकंड तक रहता है।</p>
+                <h3 className="text-2xl font-bold mb-2 font-headline">120. हृदय चक्र के चरण</h3>
+                <p className="mb-4">प्रति मिनट हृदय चक्रों की सामान्य संख्या 60 से 80 तक होती है। 74 को औसत मानकर प्रत्येक चक्र 0.8 सेकंड तक रहता है और इसमें शामिल हैं:</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>अलिंद सिस्टोल - अटरिया का संकुचन</b> सुपीरियर वेना कावा और अवर वेना कावा ऑक्सीजन रहित रक्त को दाएं अलिंद में पहुंचाते हैं, उसी समय चार फुफ्फुसीय नसें ऑक्सीजन युक्त रक्त को बाएं अलिंद में लाती हैं। एट्रियोवेंट्रिकुलर वाल्व खुले होते हैं और रक्त निष्क्रिय रूप से निलय में बहता है। एसए नोड संकुचन की एक लहर को ट्रिगर करता है जो अटरिया के मायोकार्डियम पर फैलती है, अटरिया को खाली करती है और निलय भरने को पूरा करती है।</li>
+                    <li><b>निलय सिस्टोल - निलय का संकुचन</b> जब विद्युत आवेग एवी नोड तक पहुंचता है तो यह धीमा हो जाता है, जिससे एट्रियोवेंट्रिकुलर संचरण में देरी होती है। यह देरी निलय के सिकुड़ने से पहले अटरिया को निलय में खाली करने की अनुमति देती है। संक्षिप्त देरी के बाद, एवी नोड अपना स्वयं का आवेग चलाता है, जो एवी बंडल, बंडल शाखाओं और पर्किनजे फाइबर के माध्यम से निलय की मांसपेशियों में तेजी से फैलता है। इसके परिणामस्वरूप संकुचन की एक लहर होती है जो हृदय के शीर्ष से ऊपर की ओर और दोनों निलय की दीवारों के पार फुफ्फुसीय धमनी और महाधमनी में रक्त पंप करती है।</li>
+                    <li><b>पूर्ण हृदय डायस्टोल - अटरिया और निलय का विश्राम</b> निलय के संकुचन के बाद, एक पूर्ण हृदय डायस्टोल होता है, जो 0.4 सेकंड की अवधि का होता है, जब अटरिया और निलय आराम करते हैं। इस दौरान मायोकार्डियम अगली दिल की धड़कन की तैयारी में ठीक हो जाता है, और अटरिया अगले चक्र की तैयारी में फिर से भर जाता है।</li>
+                </ul>
+            </div>
+        )
+    }
+},
+{
+    "id": "lesson-5-3",
+    "content": {
+        "en": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">ARTERIES AND VEINS</h2>
+                <p className="mb-4">121. Blood Vessels: - Blood vessels are tube like structure which carry blood all over the body for circulation. There are three types of blood vessels-</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>Arteries:</b> - These blood vessels carry blood away from the heart. With the exception of pulmonary artery, all the arteries of the body carry oxygenated blood. The pulmonary artery carries deoxygenated blood. The arteries have three walls or coats – outer, middle and inner. The outer coat is called Tunica Adventitia. It is composed of fibrous tissue that gives protection and strength to the vessels. The middle coat is called Tunica Media. It consists of smooth (Unstriated) muscle fibers mixed with yellow elastic fibres. The muscles are arranged in circular manner and by their constriction and relaxation; caliber of vessels can be altered. This function of regulating the caliber of the blood vessels is under the control of autonomic nervous system and plays an important part in determining the amount of blood supply to the organ and maintenance of blood pressure. Inner coat is called Tunica Intima. It consists of flattened endothelial cells and is separated from the middle muscular coat by layer of elastic fibre. Oxygenated blood is pumped from the left ventricle to aorta. The aorta gives out many branches of arteries, which distribute the blood to all parts of body. The arteries branch further and narrow down to arterioles and these in turn lead to microscopic capillaries, which form extensive network throughout the tissues. Many arteries anastomose; this allows alternate route of blood supply to the tissues.</li>
+                    <Image src="https://picsum.photos/seed/fig28-1/600/400" alt="Artery" width={600} height={400} className="mx-auto my-4 rounded-lg" data-ai-hint="artery structure" />
+                    <li><b>Capillaries:</b> - These are minute blood vessels having very thin walls. They form a very close network. At one-end capillaries arise from a small artery and at other end capillaries join to form a small vein. As the walls of capillaries are very thin, exchange of various materials between blood and tissues take place in the capillary region. The diameter of a capillary is about the same as that of a RBC. The walls of capillaries are made up single layer of cells, which are joined together but have space in between to allow passage of the WBCs or Granulocytes by amoeboid movement. It is only from the capillaries that interchange of gases and passage of nutrients to tissue take place by diffusion and osmotic pressure. The fluid between cells is called interstitial fluid. Abnormal increase in this fluid is called edema.</li>
+                    <Image src="https://picsum.photos/seed/fig28-2/600/400" alt="Capillary" width={600} height={400} className="mx-auto my-4 rounded-lg" data-ai-hint="capillary network" />
+                    <li><b>Veins:</b> -These blood vessels carry blood to the heart. All the veins carry deoxygenated blood except pulmonary veins, which carry oxygenated blood to the heart. The capillaries drain into Venules. Venules then unite to form veins, which convey de-oxygenated blood to right atrium by means of superior and inferior vena cava. The veins also possess three coats similar to those in the arteries, but are much thinner than artery, so the walls of vein can collapse and fall together when the veins are empty or when they are cut open. Arteries however remain open when cut/divided. The pouch-like valves are present in most of the main veins of limbs, abdomen and thorax for preventing backflow of blood and help to push the blood towards the heart.</li>
+                     <Image src="https://picsum.photos/seed/fig28-3/600/400" alt="Vein" width={600} height={400} className="mx-auto my-4 rounded-lg" data-ai-hint="vein structure" />
+                </ul>
+                <p className="mb-4">122. Pulmonary Artery:-It takes its origin from right ventricle of the heart. It carries deoxygenated blood. After its origin, it divides into two branches. One branch goes to each lung. In lung it divides and sub divides into smaller branches and ultimately into capillaries, which surround the air sacs.</p>
+                <Image src="https://picsum.photos/seed/fig28-4/600/400" alt="Pulmonary Artery" width={600} height={400} className="mx-auto my-4 rounded-lg" data-ai-hint="pulmonary artery" />
+            </div>
+        ),
+        "hi": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">धमनियां और नसें</h2>
+                <p className="mb-4">121. रक्त वाहिकाएं: - रक्त वाहिकाएं ट्यूब जैसी संरचना होती हैं जो परिसंचरण के लिए पूरे शरीर में रक्त ले जाती हैं। तीन प्रकार की रक्त वाहिकाएं होती हैं-</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>धमनियां:</b> - ये रक्त वाहिकाएं हृदय से रक्त को दूर ले जाती हैं। फुफ्फुसीय धमनी को छोड़कर, शरीर की सभी धमनियां ऑक्सीजन युक्त रक्त ले जाती हैं। फुफ्फुसीय धमनी ऑक्सीजन रहित रक्त ले जाती है। धमनियों में तीन दीवारें या कोट होते हैं - बाहरी, मध्य और भीतरी। बाहरी कोट को ट्यूनिका एडवेंटिटिया कहा जाता है। यह रेशेदार ऊतक से बना होता है जो वाहिकाओं को सुरक्षा और शक्ति देता है। मध्य कोट को ट्यूनिका मीडिया कहा जाता है। इसमें पीले लोचदार तंतुओं के साथ मिश्रित चिकनी (अरेखित) मांसपेशी फाइबर होते हैं। मांसपेशियों को गोलाकार तरीके से व्यवस्थित किया जाता है और उनके संकुचन और विश्राम से; वाहिकाओं के कैलिबर को बदला जा सकता है। रक्त वाहिकाओं के कैलिबर को विनियमित करने का यह कार्य स्वायत्त तंत्रिका तंत्र के नियंत्रण में है और अंग को रक्त की आपूर्ति की मात्रा और रक्तचाप के रखरखाव को निर्धारित करने में एक महत्वपूर्ण भूमिका निभाता है। भीतरी कोट को ट्यूनिका इंटिमा कहा जाता है। इसमें चपटे एंडोथेलियल कोशिकाएं होती हैं और यह लोचदार फाइबर की परत द्वारा मध्य पेशी कोट से अलग होती है। ऑक्सीजन युक्त रक्त बाएं निलय से महाधमनी में पंप किया जाता है। महाधमनी धमनियों की कई शाखाएं देती है, जो रक्त को शरीर के सभी भागों में वितरित करती हैं। धमनियां आगे शाखा करती हैं और धमनीकलाओं तक संकीर्ण होती हैं और ये बदले में सूक्ष्म केशिकाओं की ओर ले जाती हैं, जो ऊतकों में व्यापक नेटवर्क बनाती हैं। कई धमनियां एनास्टोमोस करती हैं; यह ऊतकों को रक्त की आपूर्ति का वैकल्पिक मार्ग प्रदान करता है।</li>
+                    <Image src="https://picsum.photos/seed/fig28-1/600/400" alt="धमनी" width={600} height={400} className="mx-auto my-4 rounded-lg" data-ai-hint="artery structure" />
+                    <li><b>केशिकाएं:</b> - ये बहुत पतली दीवारों वाली सूक्ष्म रक्त वाहिकाएं होती हैं। वे एक बहुत करीबी नेटवर्क बनाते हैं। एक छोर पर केशिकाएं एक छोटी धमनी से निकलती हैं और दूसरे छोर पर केशिकाएं एक छोटी नस बनाने के लिए जुड़ती हैं। चूंकि केशिकाओं की दीवारें बहुत पतली होती हैं, इसलिए रक्त और ऊतकों के बीच विभिन्न सामग्रियों का आदान-प्रदान केशिका क्षेत्र में होता है। एक केशिका का व्यास एक आरबीसी के व्यास के बराबर होता है। केशिकाओं की दीवारें कोशिकाओं की एकल परत से बनी होती हैं, जो एक साथ जुड़ी होती हैं लेकिन बीच में जगह होती है ताकि डब्ल्यूबीसी या ग्रैनुलोसाइट्स को अमीबीय गति द्वारा गुजरने दिया जा सके। यह केवल केशिकाओं से है कि गैसों का आदान-प्रदान और ऊतकों को पोषक तत्वों का मार्ग प्रसार और आसमाटिक दबाव द्वारा होता है। कोशिकाओं के बीच के द्रव को अंतरालीय द्रव कहा जाता है। इस द्रव में असामान्य वृद्धि को एडिमा कहा जाता है।</li>
+                    <Image src="https://picsum.photos/seed/fig28-2/600/400" alt="केशिका" width={600} height={400} className="mx-auto my-4 rounded-lg" data-ai-hint="capillary network" />
+                    <li><b>नसें:</b> -ये रक्त वाहिकाएं हृदय तक रक्त ले जाती हैं। फुफ्फुसीय नसों को छोड़कर सभी नसें ऑक्सीजन रहित रक्त ले जाती हैं, जो हृदय तक ऑक्सीजन युक्त रक्त ले जाती हैं। केशिकाएं वेन्यूल्स में निकलती हैं। वेन्यूल्स तब नसों का निर्माण करने के लिए एकजुट होते हैं, जो बेहतर और अवर वेना कावा के माध्यम से दाएं अलिंद तक ऑक्सीजन रहित रक्त पहुंचाते हैं। नसों में भी धमनियों के समान तीन कोट होते हैं, लेकिन धमनी की तुलना में बहुत पतले होते हैं, इसलिए जब नसें खाली होती हैं या जब उन्हें काट दिया जाता है तो नस की दीवारें ढह सकती हैं और एक साथ गिर सकती हैं। हालांकि, धमनियां कटने/विभाजित होने पर खुली रहती हैं। थैली जैसे वाल्व अंगों, पेट और वक्ष की अधिकांश मुख्य नसों में रक्त के पिछड़े प्रवाह को रोकने और रक्त को हृदय की ओर धकेलने में मदद करने के लिए मौजूद होते हैं।</li>
+                    <Image src="https://picsum.photos/seed/fig28-3/600/400" alt="नस" width={600} height={400} className="mx-auto my-4 rounded-lg" data-ai-hint="vein structure" />
+                </ul>
+                <p className="mb-4">122. फुफ्फुसीय धमनी: - यह हृदय के दाएं निलय से निकलती है। यह ऑक्सीजन रहित रक्त ले जाती है। इसकी उत्पत्ति के बाद, यह दो शाखाओं में विभाजित हो जाती है। एक शाखा प्रत्येक फेफड़े में जाती है। फेफड़े में यह छोटी शाखाओं और अंततः केशिकाओं में विभाजित और उप-विभाजित होती है, जो वायु थैली को घेरती हैं।</p>
+                <Image src="https://picsum.photos/seed/fig28-4/600/400" alt="फुफ्फुसीय धमनी" width={600} height={400} className="mx-auto my-4 rounded-lg" data-ai-hint="pulmonary artery" />
+            </div>
+        )
+    }
+},
+{
+    "id": "lesson-5-4",
+    "content": {
+        "en": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">MAJOR VESSELS</h2>
+                <p className="mb-4">123. Aorta: - It is the main trunk of arterial system. It starts from left ventricle. After its origin it ascends through the chest cavity along the vertebral column, passes through the diaphragm into the abdomen. In the lower part of abdomen it ends into two terminal branches called the right and left common iliac arteries. During its course aorta gives off large number of branches. Its branches supply oxygenated blood to all parts of the body. Whole aorta can be divided into: -</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>Ascending Aorta:</b> - It is the first part after origin. From this part coronary arteries take origin, which supply blood to the heart itself.</li>
+                    <li><b>Arch of Aorta:</b> - After ascending, the aorta arches to the left. This part is called the arch of aorta. The various branches are:
+                        <ul className="list-circle pl-5">
+                            <li>Brachio-cephalic Artery: It divides into right subclavian and right common carotid. Right Subclavian supplies the right upper limb and right common carotid supplies the right half of head and neck.</li>
+                            <li>Left common carotid: It supplies left side of head and neck.</li>
+                            <li>Left Subclavian: It supplies left upper limb.</li>
+                        </ul>
+                    </li>
+                    <li><b>Descending Aorta.</b> The part of aorta which passes through chest and abdomen is called descending aorta, the portion which is below the diaphragm is called abdominal aorta.
+                        <ul className="list-circle pl-5">
+                            <li>In the chest: Bronchial arteries, oesophageal arteries and intercostal arteries.</li>
+                            <li>In the abdomen: In order in which they leave the aorta, there are phrenic arteries, coeliac artery that branches into gastric artery, splenic artery and hepatic artery, superior mesenteric artery, renal arteries, ovarian or testicular arteries, inferior mesenteric artery and common iliac arteries which again branch into external iliac artery and internal iliac artery.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        ),
+        "hi": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">प्रमुख वाहिकाएं</h2>
+                <p className="mb-4">123. महाधमनी: - यह धमनी प्रणाली का मुख्य ट्रंक है। यह बाएं निलय से शुरू होता है। इसकी उत्पत्ति के बाद यह वक्षीय स्तंभ के साथ छाती गुहा के माध्यम से चढ़ता है, डायाफ्राम के माध्यम से पेट में गुजरता है। पेट के निचले हिस्से में यह दो टर्मिनल शाखाओं में समाप्त होता है जिन्हें दाएं और बाएं सामान्य इलियाक धमनियां कहा जाता है। अपने पाठ्यक्रम के दौरान महाधमनी बड़ी संख्या में शाखाएं देती है। इसकी शाखाएं शरीर के सभी भागों में ऑक्सीजन युक्त रक्त की आपूर्ति करती हैं। पूरी महाधमनी को इसमें विभाजित किया जा सकता है: -</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>आरोही महाधमनी:</b> - यह उत्पत्ति के बाद पहला भाग है। इस भाग से कोरोनरी धमनियां निकलती हैं, जो हृदय को ही रक्त की आपूर्ति करती हैं।</li>
+                    <li><b>महाधमनी का मेहराब:</b> - चढ़ने के बाद, महाधमनी बाईं ओर झुकती है। इस भाग को महाधमनी का मेहराब कहा जाता है। विभिन्न शाखाएं हैं:
+                        <ul className="list-circle pl-5">
+                            <li>ब्रेकियो-सेफेलिक धमनी: यह दाएं सबक्लेवियन और दाएं आम कैरोटिड में विभाजित होती है। दायां सबक्लेवियन दाएं ऊपरी अंग को और दायां आम कैरोटिड सिर और गर्दन के दाएं आधे हिस्से को आपूर्ति करता है।</li>
+                            <li>बायां आम कैरोटिड: यह सिर और गर्दन के बाईं ओर आपूर्ति करता है।</li>
+                            <li>बायां सबक्लेवियन: यह बाएं ऊपरी अंग को आपूर्ति करता है।</li>
+                        </ul>
+                    </li>
+                    <li><b>अवरोही महाधमनी।</b> महाधमनी का वह भाग जो छाती और पेट से होकर गुजरता है, अवरोही महाधमनी कहलाता है, जो भाग डायाफ्राम के नीचे होता है, उसे उदर महाधमनी कहते हैं।
+                        <ul className="list-circle pl-5">
+                            <li>छाती में: ब्रोन्कियल धमनियां, अन्नप्रणाली धमनियां और इंटरकोस्टल धमनियां।</li>
+                            <li>पेट में: जिस क्रम में वे महाधमनी छोड़ते हैं, उसमें फ्रेनिक धमनियां, सीलिएक धमनी जो गैस्ट्रिक धमनी, स्प्लेनिक धमनी और यकृत धमनी में शाखाएं होती हैं, बेहतर मेसेंटेरिक धमनी, वृक्क धमनियां, डिम्बग्रंथि या वृषण धमनियां, अवर मेसेंटेरिक धमनी और आम इलियाक धमनियां जो फिर से बाहरी इलियाक धमनी और आंतरिक इलियाक धमनी में शाखा करती हैं।</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        )
+    }
+},
+{
+    "id": "lesson-5-5",
+    "content": {
+        "en": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">VESSELS OF EXTREMITIES</h2>
+                <h3 className="text-2xl font-bold mb-2 font-headline">124. Arteries of Limb</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>Upper limbs:</b> - Subclavian artery from arch of aorta supplies each upper limb. After its origin, it passes laterally lying over the first rib. Then it passes near the neck of humerus in shoulder region and in this region it is called the axillary artery. After shoulder region the artery runs along the medial side of upper arm up to the elbow and this part of the artery is called brachial artery. In the lower part the brachial artery lies in front of the elbow. About one inch below the elbow joint brachial artery divides into two branches called radial artery and Ulnar artery.
+                        <ul className="list-circle pl-5">
+                            <li>Radial artery: It runs along the outer side of forearm it is superficial in wrist region (where pulse is felt).</li>
+                            <li>Ulnar artery: It runs along the inner side of forearm. Both these arteries enter the palm and form palmar arch, which supplies blood to hand through digital arteries.</li>
+                        </ul>
+                    </li>
+                    <li><b>Lower limbs:</b> -External iliac artery after its entry into lower limb is called femoral artery. The femoral artery runs downwards along medial side of the thigh and in the lower part of the thigh. It passes to posterior side of knee and here it is called Popliteal artery. Just below the knee joint it divides into two branches.
+                        <ul className="list-circle pl-5">
+                            <li>Anterior Tibial Artery: It passes downward and lies superficial in between the ankles and anterior side before entering into the foot.</li>
+                            <li>Posterior Tibial Artery: It runs down on the posterior side of the leg. In the ankle region it lies between ankle and medial side of heel. There it enters the sole of the foot where it forms planter arch, which supplies blood to the sole of foot.</li>
+                        </ul>
+                    </li>
+                </ul>
+                <p className="mb-4">125. Superficial veins: These veins run in the subcutaneous tissue under the skin. These can be seen in fair skinned people. They do not accompany any arteries. Finally all superficial veins end in deep veins. The superficial veins are mostly used for giving intravenous injection.</p>
+                <p className="mb-4">126. Deep veins: These veins lie deep and accompany the arteries. Most of the deep veins of the body bear the same names as of the artery. But there are some important venous channel with special names.</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>Superior vena cava:</b> All the veins from head, neck and upper limb join to form a big venous channel called superior vena cava, which opens into right atrium.</li>
+                    <li><b>Inferior vena cava:</b> It starts in lower part of the abdomen by the union of two common iliac veins and it runs along abdominal aorta. After passing through diaphragm it opens separately into the right atrium.</li>
+                    <li><b>Portal veins:</b> Veins of intestine, stomach, colon, pancreas and mesentery form hepato-portal vein, which carries blood to liver before it reaches the heart. This blood is rich with absorbed substances.</li>
+                </ul>
+            </div>
+        ),
+        "hi": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">अंगों की वाहिकाएं</h2>
+                <h3 className="text-2xl font-bold mb-2 font-headline">124. अंगों की धमनियां</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>ऊपरी अंग:</b> - महाधमनी के मेहराब से सबक्लेवियन धमनी प्रत्येक ऊपरी अंग को आपूर्ति करती है। इसकी उत्पत्ति के बाद, यह पहली पसली के ऊपर पार्श्व रूप से गुजरती है। फिर यह कंधे के क्षेत्र में ह्यूमरस की गर्दन के पास से गुजरती है और इस क्षेत्र में इसे एक्सिलरी धमनी कहा जाता है। कंधे के क्षेत्र के बाद धमनी ऊपरी बांह के औसत दर्जे की तरफ से कोहनी तक चलती है और धमनी के इस हिस्से को ब्रेकियल धमनी कहा जाता है। निचले हिस्से में ब्रेकियल धमनी कोहनी के सामने स्थित होती है। कोहनी के जोड़ से लगभग एक इंच नीचे ब्रेकियल धमनी दो शाखाओं में विभाजित हो जाती है जिन्हें रेडियल धमनी और उलनार धमनी कहा जाता है।
+                        <ul className="list-circle pl-5">
+                            <li>रेडियल धमनी: यह प्रकोष्ठ के बाहरी तरफ चलती है यह कलाई क्षेत्र में सतही है (जहां नाड़ी महसूस होती है)।</li>
+                            <li>उलनार धमनी: यह प्रकोष्ठ के भीतरी तरफ चलती है। ये दोनों धमनियां हथेली में प्रवेश करती हैं और पाल्मर आर्च बनाती हैं, जो डिजिटल धमनियों के माध्यम से हाथ को रक्त की आपूर्ति करती है।</li>
+                        </ul>
+                    </li>
+                    <li><b>निचले अंग:</b> - बाहरी इलियाक धमनी निचले अंग में प्रवेश करने के बाद ऊरु धमनी कहलाती है। ऊरु धमनी जांघ के औसत दर्जे की तरफ और जांघ के निचले हिस्से में नीचे की ओर चलती है। यह घुटने के पिछले हिस्से में जाती है और यहाँ इसे पॉपलाइटल धमनी कहा जाता है। घुटने के जोड़ के ठीक नीचे यह दो शाखाओं में विभाजित हो जाती है।
+                        <ul className="list-circle pl-5">
+                            <li>पूर्वकाल टिबियल धमनी: यह नीचे की ओर जाती है और पैर में प्रवेश करने से पहले टखनों और पूर्वकाल की तरफ के बीच सतही होती है।</li>
+                            <li>पश्च टिबियल धमनी: यह पैर के पिछले हिस्से पर नीचे की ओर चलती है। टखने के क्षेत्र में यह टखने और एड़ी के औसत दर्जे की तरफ के बीच स्थित होती है। वहां यह पैर के तलवे में प्रवेश करती है जहां यह प्लांटर आर्च बनाती है, जो पैर के तलवे को रक्त की आपूर्ति करती है।</li>
+                        </ul>
+                    </li>
+                </ul>
+                <p className="mb-4">125. सतही नसें: ये नसें त्वचा के नीचे उपचर्म ऊतक में चलती हैं। इन्हें गोरी त्वचा वाले लोगों में देखा जा सकता है। वे किसी भी धमनी के साथ नहीं होती हैं। अंत में सभी सतही नसें गहरी नसों में समाप्त होती हैं। सतही नसों का उपयोग ज्यादातर अंतःशिरा इंजेक्शन देने के लिए किया जाता है।</p>
+                <p className="mb-4">126. गहरी नसें: ये नसें गहरी होती हैं और धमनियों के साथ होती हैं। शरीर की अधिकांश गहरी नसों के नाम धमनी के समान होते हैं। लेकिन विशेष नामों के साथ कुछ महत्वपूर्ण शिरापरक चैनल हैं।</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>सुपीरियर वेना कावा:</b> सिर, गर्दन और ऊपरी अंग से सभी नसें मिलकर एक बड़ा शिरापरक चैनल बनाती हैं जिसे सुपीरियर वेना कावा कहा जाता है, जो दाएं अलिंद में खुलता है।</li>
+                    <li><b>इन्फीरियर वेना कावा:</b> यह पेट के निचले हिस्से में दो आम इलियाक नसों के मिलन से शुरू होता है और यह उदर महाधमनी के साथ चलता है। डायाफ्राम से गुजरने के बाद यह अलग से दाएं अलिंद में खुलता है।</li>
+                    <li><b>पोर्टल नसें:</b> आंत, पेट, कोलन, अग्न्याशय और मेसेंटरी की नसें हेपाटो-पोर्टल नस बनाती हैं, जो हृदय तक पहुंचने से पहले यकृत तक रक्त ले जाती है। यह रक्त अवशोषित पदार्थों से भरपूर होता है।</li>
+                </ul>
+            </div>
+        )
+    }
+},
+{
+    "id": "lesson-5-6",
+    "content": {
+        "en": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">CIRCULATION OF BLOOD</h2>
+                <p className="mb-4">127. The circulation:- Deoxygenated blood from the upper part of the body is brought to the right atrium of heart by superior vena cava and from lower part of the body by inferior vena cava. When right atrium is full it contracts and pushes the blood to right ventricle, which further pushes the blood into the pulmonary artery. When right ventricle contracts, the tricuspid valve closes. Through pulmonary artery the blood goes to lungs where the artery divides into smaller branches and finally into capillaries which surround the air sacs. The tributaries of pulmonary veins collect blood from these capillaries. There are four pulmonary veins, two from each lung. These veins bring oxygenated blood to left atrium. When the left atrium is full of blood it contracts and the blood is pushed into the left ventricle through the bicuspid valve. After a brief pause the left ventricle contracts and blood is pushed into the aorta through the tricuspid valve. From the aorta blood goes through its various branches to all parts of the body, where it supplies oxygen and other nutrients to tissues and collects waste products and carbon dioxide. Now this deoxygenated blood is collected by veins, which finally form superior and inferior vena cava.</p>
+                <h3 className="text-2xl font-bold mb-2 font-headline">128. The circulation can be divided into: -</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>Pulmonary or lesser circulation:</b> -The circulation through the lungs is called pulmonary circulation. It starts from right ventricle. The pulmonary artery carries blood from right ventricle to lungs where it is oxygenated. The oxygenated blood is collected by pulmonary veins and is brought to the left atrium.</li>
+                    <li><b>Systemic or greater circulation:</b> - The circulation through the body as a whole is known as systemic circulation. The systemic circulation carries oxygen and food materials for distribution to all parts of the body and removes carbon dioxide and waste products of metabolism from the tissues. The left atrium receives blood from the lungs; the left ventricle pumps its content into the Aorta. The Aorta gives off branches, which in turn subdivides to convey the blood to all parts of the body. Finally the blood after it has performed its functions of supplying oxygen and other food materials is collected by veins and this deoxygenated blood is brought to right atrium by superior and inferior vena cava.</li>
+                    <li><b>Portal circulation:</b> - The hepatic portal circulation collects blood from the veins of the pancreas, spleen, stomach, intestine, and gall bladder and directs it into the hepato-portal vein of the liver. This circulation enables the liver to utilize nutrients and detoxify harmful substances in the blood.</li>
+                </ul>
+                <Image src="https://picsum.photos/seed/fig32-1/600/400" alt="Circulation of blood" width={600} height={400} className="mx-auto my-4 rounded-lg" data-ai-hint="blood circulation diagram" />
+            </div>
+        ),
+        "hi": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">रक्त का परिसंचरण</h2>
+                <p className="mb-4">127. परिसंचरण: - शरीर के ऊपरी हिस्से से ऑक्सीजन रहित रक्त सुपीरियर वेना कावा द्वारा हृदय के दाएं अलिंद में और शरीर के निचले हिस्से से अवर वेना कावा द्वारा लाया जाता है। जब दायां अलिंद भर जाता है तो यह सिकुड़ता है और रक्त को दाएं निलय में धकेलता है, जो आगे रक्त को फुफ्फुसीय धमनी में धकेलता है। जब दायां निलय सिकुड़ता है, तो ट्राइकसपिड वाल्व बंद हो जाता है। फुफ्फुसीय धमनी के माध्यम से रक्त फेफड़ों में जाता है जहां धमनी छोटी शाखाओं में और अंत में केशिकाओं में विभाजित होती है जो वायु थैली को घेरती हैं। फुफ्फुसीय नसों की सहायक नदियां इन केशिकाओं से रक्त एकत्र करती हैं। चार फुफ्फुसीय नसें होती हैं, प्रत्येक फेफड़े से दो। ये नसें बाएं अलिंद में ऑक्सीजन युक्त रक्त लाती हैं। जब बायां अलिंद रक्त से भर जाता है तो यह सिकुड़ता है और रक्त को बाइकसपिड वाल्व के माध्यम से बाएं निलय में धकेल दिया जाता है। एक संक्षिप्त विराम के बाद बायां निलय सिकुड़ता है और रक्त को ट्राइकसपिड वाल्व के माध्यम से महाधमनी में धकेल दिया जाता है। महाधमनी से रक्त अपनी विभिन्न शाखाओं के माध्यम से शरीर के सभी भागों में जाता है, जहाँ यह ऊतकों को ऑक्सीजन और अन्य पोषक तत्वों की आपूर्ति करता है और अपशिष्ट उत्पादों और कार्बन डाइऑक्साइड को एकत्र करता है। अब यह ऑक्सीजन रहित रक्त नसों द्वारा एकत्र किया जाता है, जो अंततः बेहतर और अवर वेना कावा बनाते हैं।</p>
+                <h3 className="text-2xl font-bold mb-2 font-headline">128. परिसंचरण को इसमें विभाजित किया जा सकता है: -</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>फुफ्फुसीय या कम परिसंचरण:</b> - फेफड़ों के माध्यम से परिसंचरण को फुफ्फुसीय परिसंचरण कहा जाता है। यह दाएं निलय से शुरू होता है। फुफ्फुसीय धमनी दाएं निलय से फेफड़ों तक रक्त ले जाती है जहां यह ऑक्सीजन युक्त होता है। ऑक्सीजन युक्त रक्त फुफ्फुसीय नसों द्वारा एकत्र किया जाता है और बाएं अलिंद में लाया जाता है।</li>
+                    <li><b>प्रणालीगत या अधिक परिसंचरण:</b> - पूरे शरीर के माध्यम से परिसंचरण को प्रणालीगत परिसंचरण के रूप में जाना जाता है। प्रणालीगत परिसंचरण शरीर के सभी भागों में वितरण के लिए ऑक्सीजन और खाद्य सामग्री ले जाता है और ऊतकों से कार्बन डाइऑक्साइड और चयापचय के अपशिष्ट उत्पादों को हटाता है। बायां अलिंद फेफड़ों से रक्त प्राप्त करता है; बायां निलय अपनी सामग्री को महाधमनी में पंप करता है। महाधमनी शाखाएं देती है, जो बदले में शरीर के सभी भागों में रक्त पहुंचाने के लिए उप-विभाजित होती हैं। अंत में ऑक्सीजन और अन्य खाद्य सामग्री की आपूर्ति के अपने कार्यों को करने के बाद रक्त नसों द्वारा एकत्र किया जाता है और यह ऑक्सीजन रहित रक्त बेहतर और अवर वेना कावा द्वारा दाएं अलिंद में लाया जाता है।</li>
+                    <li><b>पोर्टल परिसंचरण:</b> - यकृत पोर्टल परिसंचरण अग्न्याशय, प्लीहा, पेट, आंत और पित्ताशय की नसों से रक्त एकत्र करता है और इसे यकृत की हेपाटो-पोर्टल नस में निर्देशित करता है। यह परिसंचरण यकृत को पोषक तत्वों का उपयोग करने और रक्त में हानिकारक पदार्थों को विषहरण करने में सक्षम बनाता है।</li>
+                </ul>
+                <Image src="https://picsum.photos/seed/fig32-1/600/400" alt="रक्त का परिसंचरण" width={600} height={400} className="mx-auto my-4 rounded-lg" data-ai-hint="blood circulation diagram" />
+            </div>
+        )
+    }
+},
+{
+    "id": "lesson-5-7",
+    "content": {
+        "en": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">BLOOD PRESSURE AND PULSE</h2>
+                <p className="mb-4">129. Blood pressure: B.P is the lateral pressure or force exerted on the walls of the vessels by the contained blood. The systolic arterial pressure is the maximum pressure in the arteries during ventricular contraction; and diastolic pressure is the lowest pressure and it occurs when the heart is resting following ejecting of blood. The difference between systolic and diastolic blood pressure is called pulse pressure. The B.P is measured by using the sphygmomanometer (B.P. Apparatus).</p>
+                <p className="mb-4">130. During childhood the systolic blood pressure ranges from 75-90 mm Hg. Gradually it increases as the age advances. The diastolic pressure ranges from 50 mm Hg during first few years of life and increases to 60 mm Hg until puberty. In adults average ranges of systolic pressure are 120-130 mm Hg and diastolic pressure 60-90 mm Hg.</p>
+                <p className="mb-4">131. Blood pressure= Cardiac output X Peripheral resistance</p>
+                <p className="mb-4">132. Cardiac output is determined by stroke volume and the heart rate. Factors which affect the heart rate and stroke volume are</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>Autonomic nervous system</li>
+                    <li>Circulating chemicals like adrenaline and nor adrenaline</li>
+                    <li>Position of a person</li>
+                    <li>Exercises</li>
+                    <li>Emotional states</li>
+                    <li>Gender</li>
+                    <li>Age</li>
+                    <li>Temperature</li>
+                </ul>
+                <p className="mb-4">The above factors may increase or decrease cardiac output and in turn blood pressure.</p>
+                <p className="mb-4">(j) baroreceptor reflex</p>
+                <h3 className="text-2xl font-bold mb-2 font-headline">133. Peripheral or arteriolar resistance</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>Constriction and dilatation of arterioles are the main determinants of peripheral resistance.</li>
+                    <li>Vasoconstriction causes blood pressure to rise and vasodilatation causes it to fall.</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">134. Factors affecting B.P:-</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>Pumping action of heart</li>
+                    <li>Peripheral resistance</li>
+                    <li>Viscosity of the blood</li>
+                    <li>Quantity of blood in the arterial system</li>
+                    <li>The elasticity of arterial walls.</li>
+                    <li>Venous return</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">135. Pulse: -</h3>
+                <p className="mb-4">This is an impulse or throb generated by the contraction of the heart. Pulse is a wave of contraction and relaxation of artery. When the aorta is distended, a wave passes along the walls of the arteries and can be felt at any point where a superficial artery can be pressed gently against a bone.</p>
+                <h3 className="text-2xl font-bold mb-2 font-headline">136. Characteristics of Pulse:-</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>The rate at which the heart is beating</li>
+                    <li>The regularity of the heart beat</li>
+                    <li>The volume or strength of heart</li>
+                    <li>The tension –the artery wall should feel soft under the fingers.</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">137. Factors affecting the pulse:-</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>In healthy person, the pulse rate and heart rate are identical</li>
+                    <li>Autonomic nervous system</li>
+                    <li>Circulating chemicals like adrenaline and nor adrenaline, thyroxine</li>
+                    <li>Exercises</li>
+                    <li>Emotional states</li>
+                    <li>Gender</li>
+                    <li>Age</li>
+                    <li>Temperature</li>
+                    <li>and baroreceptor reflex</li>
+                </ul>
+                <p className="mb-4">A normal pulse is regular and strong. In adults the heart beats 60-80 times a minute; in children it beats up to 100 times. The rate of the pulse varies according to age, sex, illness and activities. The heart rate, and therefore the pulse rate, of a man at rest, is about 70/min.Exercise, emotion and excitement causes increases in pulse rate. Fever is the most common causes of rapid pulse. Pulse rate is slower in athletes. It decreases its rate as age advances to reach the rate of about 70/min in the adult.</p>
+            </div>
+        ),
+        "hi": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">रक्तचाप और नाड़ी</h2>
+                <p className="mb-4">129. रक्तचाप: बी.पी. निहित रक्त द्वारा वाहिकाओं की दीवारों पर लगाया गया पार्श्व दबाव या बल है। सिस्टोलिक धमनी दाब निलय संकुचन के दौरान धमनियों में अधिकतम दबाव होता है; और डायस्टोलिक दबाव सबसे कम दबाव होता है और यह तब होता है जब हृदय रक्त को बाहर निकालने के बाद आराम कर रहा होता है। सिस्टोलिक और डायस्टोलिक रक्तचाप के बीच के अंतर को पल्स दबाव कहा जाता है। बी.पी. को स्फिग्मोमैनोमीटर (बी.पी. उपकरण) का उपयोग करके मापा जाता है।</p>
+                <p className="mb-4">130. बचपन के दौरान सिस्टोलिक रक्तचाप 75-90 मिमी एचजी तक होता है। धीरे-धीरे यह उम्र बढ़ने के साथ बढ़ता है। डायस्टोलिक दबाव जीवन के पहले कुछ वर्षों के दौरान 50 मिमी एचजी से लेकर यौवन तक 60 मिमी एचजी तक बढ़ जाता है। वयस्कों में सिस्टोलिक दबाव की औसत सीमा 120-130 मिमी एचजी और डायस्टोलिक दबाव 60-90 मिमी एचजी है।</p>
+                <p className="mb-4">131. रक्तचाप = कार्डियक आउटपुट एक्स पेरिफेरल प्रतिरोध</p>
+                <p className="mb-4">132. कार्डियक आउटपुट स्ट्रोक वॉल्यूम और हृदय गति से निर्धारित होता है। हृदय गति और स्ट्रोक वॉल्यूम को प्रभावित करने वाले कारक हैं</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>स्वायत्त तंत्रिका तंत्र</li>
+                    <li>एड्रिनैलिन और नॉर एड्रिनैलिन जैसे परिसंचारी रसायन</li>
+                    <li>एक व्यक्ति की स्थिति</li>
+                    <li>व्यायाम</li>
+                    <li>भावनात्मक अवस्थाएं</li>
+                    <li>लिंग</li>
+                    <li>आयु</li>
+                    <li>तापमान</li>
+                </ul>
+                <p className="mb-4">उपरोक्त कारक कार्डियक आउटपुट और बदले में रक्तचाप को बढ़ा या घटा सकते हैं।</p>
+                <p className="mb-4">(j) बैरोरिसेप्टर रिफ्लेक्स</p>
+                <h3 className="text-2xl font-bold mb-2 font-headline">133. परिधीय या धमनी प्रतिरोध</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>धमनीकलाओं का संकुचन और फैलाव परिधीय प्रतिरोध के मुख्य निर्धारक हैं।</li>
+                    <li>वासोकोनस्ट्रिक्शन से रक्तचाप बढ़ता है और वासोडिलेशन से यह गिरता है।</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">134. बी.पी. को प्रभावित करने वाले कारक:-</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>हृदय की पम्पिंग क्रिया</li>
+                    <li>परिधीय प्रतिरोध</li>
+                    <li>रक्त की श्यानता</li>
+                    <li>धमनी प्रणाली में रक्त की मात्रा</li>
+                    <li>धमनी की दीवारों की लोच।</li>
+                    <li>शिरापरक वापसी</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">135. नाड़ी: -</h3>
+                <p className="mb-4">यह हृदय के संकुचन से उत्पन्न एक आवेग या धड़कन है। नाड़ी धमनी के संकुचन और विश्राम की एक लहर है। जब महाधमनी फैली हुई होती है, तो एक लहर धमनियों की दीवारों के साथ गुजरती है और किसी भी बिंदु पर महसूस की जा सकती है जहां एक सतही धमनी को हड्डी के खिलाफ धीरे से दबाया जा सकता है।</p>
+                <h3 className="text-2xl font-bold mb-2 font-headline">136. नाड़ी की विशेषताएं:-</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>जिस दर से हृदय धड़क रहा है</li>
+                    <li>दिल की धड़कन की नियमितता</li>
+                    <li>हृदय की मात्रा या शक्ति</li>
+                    <li>तनाव - धमनी की दीवार को उंगलियों के नीचे नरम महसूस होना चाहिए।</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">137. नाड़ी को प्रभावित करने वाले कारक:-</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>स्वस्थ व्यक्ति में, नाड़ी की दर और हृदय गति समान होती है</li>
+                    <li>स्वायत्त तंत्रिका तंत्र</li>
+                    <li>एड्रिनैलिन और नॉर एड्रिनैलिन, थायरोक्सिन जैसे परिसंचारी रसायन</li>
+                    <li>व्यायाम</li>
+                    <li>भावनात्मक अवस्थाएं</li>
+                    <li>लिंग</li>
+                    <li>आयु</li>
+                    <li>तापमान</li>
+                    <li>और बैरोरिसेप्टर रिफ्लेक्स</li>
+                </ul>
+                <p className="mb-4">एक सामान्य नाड़ी नियमित और मजबूत होती है। वयस्कों में हृदय एक मिनट में 60-80 बार धड़कता है; बच्चों में यह 100 बार तक धड़कता है। नाड़ी की दर उम्र, लिंग, बीमारी और गतिविधियों के अनुसार बदलती रहती है। आराम करने वाले व्यक्ति की हृदय गति, और इसलिए नाड़ी की दर, लगभग 70/मिनट होती है। व्यायाम, भावना और उत्तेजना से नाड़ी की दर में वृद्धि होती है। बुखार तेज नाड़ी का सबसे आम कारण है। एथलीटों में नाड़ी की दर धीमी होती है। यह उम्र बढ़ने के साथ अपनी दर घटाता है ताकि वयस्क में लगभग 70/मिनट की दर तक पहुंच सके।</p>
+            </div>
+        )
+    }
+},
+{
+    "id": "lesson-5-8",
+    "content": {
+        "en": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">PRESSURE POINTS</h2>
+                <p className="mb-4">138. Pressure Points: - Pressure point is an area where an artery along its course can be pressed against an underlying bone to prevent the flow of blood beyond that point. Generally, pulsation can be felt at these points. It is important to know the exact site of pressure point so that bleeding from a site can be stopped by pressing on the particular pressure point.</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>Carotid Pressure Points:</b> -Two in number, in neck on either side of trachea. Pressure is applied by placing the thumb, in the hollow beneath the voice box.</li>
+                    <li><b>Subclavian Pressure Point:</b> - These two arteries run behind the clavicle on either side. Pressure is applied by pressing one thumb on top of the other in the hollow above and behind the middle of the collarbone.</li>
+                    <li><b>Facial Pressure Point :</b> - The palm is placed across the upper part of the neck in such a way that the thumb is on the lower portion of the lower jaw and the fingers on the back of the head and neck.</li>
+                    <li><b>Temporal Pressure Point :</b> - The palm is placed so that the thumb is in a line with upper margin of the ear and the rest of palm over the back of the head. Pressure is applied against temporal bone.</li>
+                    <li><b>Brachial Pressure Point:</b> - The pressure is applied on the middle third of the arm, by pressing fingers over the area.</li>
+                    <li><b>Radial or Ulnar Pressure Point:</b> - Can be compressed by pressing the thumb against the bone just above the wrist.</li>
+                    <li><b>Palmer Arch Pressure Point:</b> - A single thumb that is placed across of the palm applies pressure and while the rest fingers are on the back of the injured palm.</li>
+                    <li><b>Femoral Pressure Point:</b> - To apply pressure bend the knee slightly and grasp the thigh with both hands so that each of the thumb is at about the centre of the groin. Place the left thumb over the right and apply pressure directly backwards against the pelvis.</li>
+                </ul>
+            </div>
+        ),
+        "hi": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">दबाव बिंदु</h2>
+                <p className="mb-4">138. दबाव बिंदु: - दबाव बिंदु एक ऐसा क्षेत्र है जहां एक धमनी को उसके पाठ्यक्रम के साथ एक अंतर्निहित हड्डी के खिलाफ दबाया जा सकता है ताकि उस बिंदु से परे रक्त के प्रवाह को रोका जा सके। आम तौर पर, इन बिंदुओं पर धड़कन महसूस की जा सकती है। दबाव बिंदु के सटीक स्थान को जानना महत्वपूर्ण है ताकि किसी साइट से रक्तस्राव को विशेष दबाव बिंदु पर दबाकर रोका जा सके।</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>कैरोटिड दबाव बिंदु:</b> - संख्या में दो, गर्दन में श्वासनली के दोनों ओर। आवाज बॉक्स के नीचे खोखले में अंगूठे को रखकर दबाव लगाया जाता है।</li>
+                    <li><b>सबक्लेवियन दबाव बिंदु:</b> - ये दो धमनियां दोनों तरफ हंसली के पीछे चलती हैं। कॉलरबोन के बीच के ऊपर और पीछे खोखले में एक अंगूठे को दूसरे के ऊपर दबाकर दबाव लगाया जाता है।</li>
+                    <li><b>चेहरे का दबाव बिंदु:</b> - हथेली को गर्दन के ऊपरी हिस्से में इस तरह रखा जाता है कि अंगूठा निचले जबड़े के निचले हिस्से पर और उंगलियां सिर और गर्दन के पिछले हिस्से पर हों।</li>
+                    <li><b>टेम्पोरल दबाव बिंदु:</b> - हथेली को इस तरह रखा जाता है कि अंगूठा कान के ऊपरी मार्जिन के साथ एक पंक्ति में हो और बाकी हथेली सिर के पिछले हिस्से पर हो। टेम्पोरल हड्डी के खिलाफ दबाव लगाया जाता है।</li>
+                    <li><b>ब्रेकियल दबाव बिंदु:</b> - क्षेत्र पर उंगलियों को दबाकर बांह के मध्य तीसरे पर दबाव लगाया जाता है।</li>
+                    <li><b>रेडियल या उलनार दबाव बिंदु:</b> - कलाई के ठीक ऊपर हड्डी के खिलाफ अंगूठे को दबाकर संपीड़ित किया जा सकता है।</li>
+                    <li><b>पाल्मर आर्च दबाव बिंदु:</b> - हथेली के पार रखा गया एक अकेला अंगूठा दबाव डालता है और जबकि बाकी उंगलियां घायल हथेली के पिछले हिस्से पर होती हैं।</li>
+                    <li><b>ऊरु दबाव बिंदु:</b> - दबाव डालने के लिए घुटने को थोड़ा मोड़ें और जांघ को दोनों हाथों से पकड़ें ताकि प्रत्येक अंगूठा कमर के केंद्र के बारे में हो। बाएं अंगूठे को दाएं के ऊपर रखें और सीधे श्रोणि के खिलाफ पीछे की ओर दबाव डालें।</li>
+                </ul>
+            </div>
+        )
+    }
+},
+{
+    "id": "lesson-5-9",
+    "content": {
+        "en": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">BLOOD CELLS</h2>
+                <p className="mb-4">139. The Blood: - The blood is the transport system, which plays an important role in the maintenance of life. The total volume of blood in the body is about 6 litres and constitutes about one-twentieth of the body weight. The blood is bright red thick fluid, heavier than water and has a peculiar smell.</p>
+                <p className="mb-4">140. Cells: - Blood consists of cells and plasma. When blood is examined under the microscope, it is seen to consist of cells floating in yellowish fluid, the blood plasma. Normal blood contains the following types of cells:-</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>Red blood cells (R B C) - 5 million/cubic mm</li>
+                    <li>White blood cells (W B C) – 8000/cubic mm</li>
+                    <li>Platelets – 2.5 lakh/cubic mm</li>
+                </ul>
+                <p className="mb-4">141. Red Blood Cells (RBC) or Erythrocytes: - These are the most numerous cells in the blood and contain a substance called hemoglobin, which gives them the red color. They are biconcave, non-nucleated discs having a diameter of 7.5 microns, are flexible and are therefore able to pass through the capillaries. Their function is to carry oxygen and carbon dioxide.</p>
+                <p className="mb-4">142. Hemoglobin: - This is a complex protein, which gives red color to the erythrocytes, and it consists of a protein (globin) combined with an Iron containing pigment, haem.</p>
+                <h3 className="text-2xl font-bold mb-2 font-headline">143. Development of RBCs:</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>The RBCs are formed in the red bone marrow. In the infant the cavities of all the bones contain red marrow. In addition RBCs are also formed in liver and spleen.</li>
+                    <li>In adults much of this is replaced by yellow marrow and the erythrocytes are mainly produced by red bone marrow of sternum, ribs, vertebrae, cranial bones and the proximal epiphysis of the femur and humerus.</li>
+                    <li>The cells pass through various stages from proerythroblast to normoblast, reticulocyte and RBC.</li>
+                    <li>Conversion from proerythroblast to normoblast requires the presence of Vit B12 and folic acid. Conversion of normoblast to reticulocyte entails synthesis of haemoglobin for which iron is essential. The life span of an RBC is 120 days.</li>
+                    <li>It is destroyed by spleen thereafter.</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">144. White Blood Cells (WBC) or Leucocytes: -These are colorless irregular shaped cells containing nucleus and are little larger in size than red cells. There is one WBC for 500 RBCs (1:500). Two main varieties are found in blood-</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>Granulocytes (Polymorphonuclear Leucocytes)- They consist of about 75% of all the white cells and have three main varieties- neutrophils, eosinophils and basophils.</li>
+                    <li>Nongranular leucocytes- These comprises of 25% of all white blood cells.</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">145. Granulocytes:</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>Neutrophils are 60 – 70% of total WBC. Their main function is phagocytosis and destruction of bacteria.</li>
+                    <li>Eosinophils are 2 – 4% of total WBC. It combats the effects of histamine in allergic reactions.</li>
+                    <li>Basophilis are 0.5 – 2.5% of total WBC. They are thought to help in overall inflammatory response</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">146. Nongranular leucocytes:</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>Lymphocytes are 20 – 25% of total white blood cells. They are of two types. ‘T’ cells and ‘B’ cells. They participate in immune responses.</li>
+                    <li>Monocytes are 3 – 8% of total WBC and their main function is phagocytosis.</li>
+                </ul>
+                <p className="mb-4">147. The Blood Platelets (Thrombocytes):-These are minute spherical structures present in the blood. They are produced by large cells (megakaryocytes) present in the bone marrow. Their main function is concerned with the clotting of blood. In certain diseases their numbers may be seriously decreased and the patient may show bleeding tendency (purpura)</p>
+                <h3 className="text-2xl font-bold mb-2 font-headline">148. The blood plasma: - The straw coloured fluid in which the blood corpuscles float is called plasma. The composition of plasma is:</h3>
+                <table className="w-full text-left border-collapse mb-4">
+                    <thead>
+                        <tr>
+                            <th className="border p-2">S.No.</th>
+                            <th className="border p-2">Composition</th>
+                            <th className="border p-2">Normal values</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td className="border p-2">1.</td><td className="border p-2">Proteins</td><td className="border p-2">5.6 to 8.0 g/100 ml</td></tr>
+                        <tr><td className="border p-2">2.</td><td className="border p-2">Chloride</td><td className="border p-2">100 – 108 mg/100 ml</td></tr>
+                        <tr><td className="border p-2">3.</td><td className="border p-2">Phosphate</td><td className="border p-2">2.5-4.5 mg/100 ml</td></tr>
+                        <tr><td className="border p-2">4.</td><td className="border p-2">Potassium</td><td className="border p-2">3.6-5.3 meq/l</td></tr>
+                        <tr><td className="border p-2">5.</td><td className="border p-2">Sodium</td><td className="border p-2">135-145 meq/l</td></tr>
+                        <tr><td className="border p-2">6.</td><td className="border p-2">Urea</td><td className="border p-2">15-40 mg/100 ml</td></tr>
+                        <tr><td className="border p-2">7.</td><td className="border p-2">Uric acid</td><td className="border p-2">2-4 mg/100 ml</td></tr>
+                        <tr><td className="border p-2">8.</td><td className="border p-2">Glucose (fasting)</td><td className="border p-2">60-100 mg/100 ml</td></tr>
+                        <tr><td className="border p-2">9.</td><td className="border p-2">Water</td><td className="border p-2">90%</td></tr>
+                    </tbody>
+                </table>
+                <p className="mb-4">Other substances like prothrombin, enzymes, vitamins, hormones, dissolved gases and antibodies are also present. The composition of plasma is as under: -</p>
+                <Image src="https://picsum.photos/seed/fig34-1/600/400" alt="Components of blood" width={600} height={400} className="mx-auto my-4 rounded-lg" data-ai-hint="blood components diagram" />
+            </div>
+        ),
+        "hi": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">रक्त कोशिकाएं</h2>
+                <p className="mb-4">139. रक्त: - रक्त परिवहन प्रणाली है, जो जीवन के रखरखाव में एक महत्वपूर्ण भूमिका निभाती है। शरीर में रक्त की कुल मात्रा लगभग 6 लीटर होती है और यह शरीर के वजन का लगभग बीसवां हिस्सा होती है। रक्त चमकीला लाल गाढ़ा तरल पदार्थ है, जो पानी से भारी होता है और इसमें एक अजीब गंध होती है।</p>
+                <p className="mb-4">140. कोशिकाएं: - रक्त में कोशिकाएं और प्लाज्मा होते हैं। जब रक्त की जांच माइक्रोस्कोप के तहत की जाती है, तो यह पीले रंग के तरल पदार्थ, रक्त प्लाज्मा में तैरती कोशिकाओं से युक्त देखा जाता है। सामान्य रक्त में निम्नलिखित प्रकार की कोशिकाएं होती हैं: -</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>लाल रक्त कोशिकाएं (R B C) - 5 मिलियन/घन मिमी</li>
+                    <li>श्वेत रक्त कोशिकाएं (W B C) - 8000/घन मिमी</li>
+                    <li>प्लेटलेट्स - 2.5 लाख/घन मिमी</li>
+                </ul>
+                <p className="mb-4">141. लाल रक्त कोशिकाएं (आरबीसी) या एरिथ्रोसाइट्स: - ये रक्त में सबसे अधिक कोशिकाएं हैं और इनमें हीमोग्लोबिन नामक एक पदार्थ होता है, जो उन्हें लाल रंग देता है। वे द्विअवतल, गैर-केंद्रकित डिस्क हैं जिनका व्यास 7.5 माइक्रोन है, लचीले हैं और इसलिए केशिकाओं से गुजरने में सक्षम हैं। उनका कार्य ऑक्सीजन और कार्बन डाइऑक्साइड ले जाना है।</p>
+                <p className="mb-4">142. हीमोग्लोबिन: - यह एक जटिल प्रोटीन है, जो एरिथ्रोसाइट्स को लाल रंग देता है, और इसमें एक प्रोटीन (ग्लोबिन) होता है जो एक आयरन युक्त वर्णक, हीम के साथ संयुक्त होता है।</p>
+                <h3 className="text-2xl font-bold mb-2 font-headline">143. आरबीसी का विकास:</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>आरबीसी लाल अस्थि मज्जा में बनते हैं। शिशु में सभी हड्डियों के गुहाओं में लाल मज्जा होता है। इसके अलावा आरबीसी यकृत और प्लीहा में भी बनते हैं।</li>
+                    <li>वयस्कों में इसका अधिकांश भाग पीले मज्जा द्वारा प्रतिस्थापित किया जाता है और एरिथ्रोसाइट्स मुख्य रूप से उरोस्थि, पसलियों, कशेरुकाओं, कपाल की हड्डियों और फीमर और ह्यूमरस के समीपस्थ एपिफिसिस के लाल अस्थि मज्जा द्वारा निर्मित होते हैं।</li>
+                    <li>कोशिकाएं प्रोएरिथ्रोब्लास्ट से नोर्मोब्लास्ट, रेटिकुलोसाइट और आरबीसी तक विभिन्न चरणों से गुजरती हैं।</li>
+                    <li>प्रोएरिथ्रोब्लास्ट से नोर्मोब्लास्ट में रूपांतरण के लिए विट बी 12 और फोलिक एसिड की उपस्थिति की आवश्यकता होती है। नोर्मोब्लास्ट से रेटिकुलोसाइट में रूपांतरण में हीमोग्लोबिन का संश्लेषण होता है जिसके लिए आयरन आवश्यक है। एक आरबीसी का जीवन काल 120 दिन होता है।</li>
+                    <li>इसके बाद इसे प्लीहा द्वारा नष्ट कर दिया जाता है।</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">144. श्वेत रक्त कोशिकाएं (डब्ल्यूबीसी) या ल्यूकोसाइट्स: - ये रंगहीन अनियमित आकार की कोशिकाएं हैं जिनमें नाभिक होता है और लाल कोशिकाओं की तुलना में आकार में थोड़ी बड़ी होती हैं। 500 आरबीसी के लिए एक डब्ल्यूबीसी है (1:500)। रक्त में दो मुख्य किस्में पाई जाती हैं-</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>ग्रैनुलोसाइट्स (पॉलीमॉर्फोन्यूक्लियर ल्यूकोसाइट्स) - वे सभी सफेद कोशिकाओं का लगभग 75% होते हैं और इनकी तीन मुख्य किस्में होती हैं- न्यूट्रोफिल, ईोसिनोफिल और बेसोफिल।</li>
+                    <li>गैर-ग्रैनुलर ल्यूकोसाइट्स- इनमें सभी सफेद रक्त कोशिकाओं का 25% शामिल है।</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">145. ग्रैनुलोसाइट्स:</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>न्यूट्रोफिल कुल डब्ल्यूबीसी का 60 - 70% हैं। उनका मुख्य कार्य फागोसाइटोसिस और बैक्टीरिया का विनाश है।</li>
+                    <li>ईोसिनोफिल कुल डब्ल्यूबीसी का 2 - 4% हैं। यह एलर्जी प्रतिक्रियाओं में हिस्टामाइन के प्रभाव का मुकाबला करता है।</li>
+                    <li>बेसोफिल कुल डब्ल्यूबीसी का 0.5 - 2.5% हैं। माना जाता है कि वे समग्र भड़काऊ प्रतिक्रिया में मदद करते हैं</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">146. गैर-ग्रैनुलर ल्यूकोसाइट्स:</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>लिम्फोसाइट्स कुल सफेद रक्त कोशिकाओं का 20 - 25% हैं। वे दो प्रकार के होते हैं। ‘टी’ कोशिकाएं और ‘बी’ कोशिकाएं। वे प्रतिरक्षा प्रतिक्रियाओं में भाग लेते हैं।</li>
+                    <li>मोनोसाइट्स कुल डब्ल्यूबीसी का 3 - 8% हैं और उनका मुख्य कार्य फागोसाइटोसिस है।</li>
+                </ul>
+                <p className="mb-4">147. रक्त प्लेटलेट्स (थ्रोम्बोसाइट्स): - ये रक्त में मौजूद मिनट गोलाकार संरचनाएं हैं। वे अस्थि मज्जा में मौजूद बड़ी कोशिकाओं (मेगाकारियोसाइट्स) द्वारा निर्मित होते हैं। उनका मुख्य कार्य रक्त के थक्के से संबंधित है। कुछ बीमारियों में उनकी संख्या गंभीर रूप से कम हो सकती है और रोगी को रक्तस्राव की प्रवृत्ति (पुरपुरा) दिखाई दे सकती है</p>
+                <h3 className="text-2xl font-bold mb-2 font-headline">148. रक्त प्लाज्मा: - पुआल के रंग का तरल पदार्थ जिसमें रक्त कणिकाएं तैरती हैं, प्लाज्मा कहलाता है। प्लाज्मा की संरचना है:</h3>
+                <table className="w-full text-left border-collapse mb-4">
+                    <thead>
+                        <tr>
+                            <th className="border p-2">क्र.सं.</th>
+                            <th className="border p-2">संरचना</th>
+                            <th className="border p-2">सामान्य मान</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td className="border p-2">1.</td><td className="border p-2">प्रोटीन</td><td className="border p-2">5.6 से 8.0 ग्राम/100 मिली</td></tr>
+                        <tr><td className="border p-2">2.</td><td className="border p-2">क्लोराइड</td><td className="border p-2">100 – 108 मिलीग्राम/100 मिली</td></tr>
+                        <tr><td className="border p-2">3.</td><td className="border p-2">फॉस्फेट</td><td className="border p-2">2.5-4.5 मिलीग्राम/100 मिली</td></tr>
+                        <tr><td className="border p-2">4.</td><td className="border p-2">पोटेशियम</td><td className="border p-2">3.6-5.3 meq/l</td></tr>
+                        <tr><td className="border p-2">5.</td><td className="border p-2">सोडियम</td><td className="border p-2">135-145 meq/l</td></tr>
+                        <tr><td className="border p-2">6.</td><td className="border p-2">यूरिया</td><td className="border p-2">15-40 मिलीग्राम/100 मिली</td></tr>
+                        <tr><td className="border p-2">7.</td><td className="border p-2">यूरिक एसिड</td><td className="border p-2">2-4 मिलीग्राम/100 मिली</td></tr>
+                        <tr><td className="border p-2">8.</td><td className="border p-2">ग्लूकोज (उपवास)</td><td className="border p-2">60-100 मिलीग्राम/100 मिली</td></tr>
+                        <tr><td className="border p-2">9.</td><td className="border p-2">पानी</td><td className="border p-2">90%</td></tr>
+                    </tbody>
+                </table>
+                <p className="mb-4">प्रोथ्रोम्बिन, एंजाइम, विटामिन, हार्मोन, घुली हुई गैसें और एंटीबॉडी जैसे अन्य पदार्थ भी मौजूद हैं। प्लाज्मा की संरचना इस प्रकार है: -</p>
+                <Image src="https://picsum.photos/seed/fig34-1/600/400" alt="रक्त के घटक" width={600} height={400} className="mx-auto my-4 rounded-lg" data-ai-hint="blood components diagram" />
+            </div>
+        )
+    }
+},
+{
+    "id": "lesson-5-10",
+    "content": {
+        "en": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">CLOTTING FACTORS</h2>
+                <p className="mb-4">149. The clotting or coagulation of blood: - When any blood vessel is damaged blood will escape. To prevent blood loss the body reacts by a mechanism, which is termed the coagulation or clotting of blood. This is a very complex process. There are some substances, which must be present before clotting occurs. These are known as clotting factors. There are 12 clotting factors. Some of these are: -</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>Prothrombin</li>
+                    <li>Calcium</li>
+                    <li>Fibrinogen</li>
+                    <li>Thromboplastin</li>
+                </ul>
+                <p className="mb-4">150. Prothrombin, calcium and fibrinogen are all normal constituents of the blood. Thromboplastin is released only when a blood vessel and tissue cells are damaged. The release of thromboplastin starts of a series of events which will eventually produce a jelly like mass known as blood clot. Prothrombin as such is inactive but when acted upon by thromboplastin in the presence of calcium it is converted into an active substance called thrombin.</p>
+                <p className="mb-4">151. Thrombin in turn acts upon fibrinogen, which is converted into an insoluble thread like structure known as fibrin. The fibrin thread enmesh the cellular contents of the blood, that is, the erythrocytes and the leucocytes. This combination of fibrin and blood cells occludes the opening in the wall of blood vessel and stops the bleeding. After some time the clot shrinks and a clear sticky fluid is released. This is serum i.e. plasma from which fibrinogen has been removed. The mechanism of clotting can be expressed simply by the following formula: -</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>Serum = Plasma – Fibrinogen</li>
+                    <li>Prothrombin + Calcium + Thromboplastin = Thrombin (Inactive) (From damaged tissue cells & platelets) (Active)</li>
+                    <li>Thrombin + Fibrinogen = Fibrin (Inactive) (Fine thread)</li>
+                    <li>Fibrin + Blood cells = Clot</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">152. Factors affecting blood clotting: -</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>Heparin:</b> - This substance, prevents the coagulation of blood and is therefore known as an anticoagulant. Heparin prevents the conversion of prothrombin to thrombin. It occurs naturally in the body but is also administered in form of drug in certain disease conditions.</li>
+                    <li><b>Vit K:</b> - It is necessary for formation of prothrombin, which is made in liver. Vitamin K is some times termed as the antihemorrhagic vitamin. Deficiency of this vitamin may result in bleeding tendencies.</li>
+                </ul>
+            </div>
+        ),
+        "hi": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">थक्के कारक</h2>
+                <p className="mb-4">149. रक्त का थक्का जमना या जमना: - जब कोई रक्त वाहिका क्षतिग्रस्त हो जाती है तो रक्त निकल जाएगा। रक्त की हानि को रोकने के लिए शरीर एक तंत्र द्वारा प्रतिक्रिया करता है, जिसे रक्त का जमाव या थक्का जमना कहा जाता है। यह एक बहुत ही जटिल प्रक्रिया है। कुछ पदार्थ हैं, जो थक्का जमने से पहले मौजूद होने चाहिए। इन्हें थक्के कारक के रूप में जाना जाता है। 12 थक्के कारक हैं। इनमें से कुछ हैं: -</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>प्रोथ्रोम्बिन</li>
+                    <li>कैल्शियम</li>
+                    <li>फाइब्रिनोजेन</li>
+                    <li>थ्रोम्बोप्लास्टिन</li>
+                </ul>
+                <p className="mb-4">150. प्रोथ्रोम्बिन, कैल्शियम और फाइब्रिनोजेन सभी रक्त के सामान्य घटक हैं। थ्रोम्बोप्लास्टिन केवल तभी निकलता है जब कोई रक्त वाहिका और ऊतक कोशिकाएं क्षतिग्रस्त हो जाती हैं। थ्रोम्बोप्लास्टिन की रिहाई घटनाओं की एक श्रृंखला शुरू करती है जो अंततः रक्त के थक्के के रूप में जानी जाने वाली जेली जैसी द्रव्यमान का उत्पादन करेगी। प्रोथ्रोम्बिन इस तरह निष्क्रिय है, लेकिन जब कैल्शियम की उपस्थिति में थ्रोम्बोप्लास्टिन द्वारा कार्य किया जाता है तो यह थ्रोम्बिन नामक एक सक्रिय पदार्थ में परिवर्तित हो जाता है।</p>
+                <p className="mb-4">151. थ्रोम्बिन बदले में फाइब्रिनोजेन पर कार्य करता है, जो फाइब्रिन के रूप में जानी जाने वाली एक अघुलनशील धागे जैसी संरचना में परिवर्तित हो जाता है। फाइब्रिन धागा रक्त की सेलुलर सामग्री, यानी एरिथ्रोसाइट्स और ल्यूकोसाइट्स को फंसाता है। फाइब्रिन और रक्त कोशिकाओं का यह संयोजन रक्त वाहिका की दीवार में उद्घाटन को बंद कर देता है और रक्तस्राव को रोकता है। कुछ समय बाद थक्का सिकुड़ जाता है और एक स्पष्ट चिपचिपा तरल पदार्थ निकलता है। यह सीरम है यानी प्लाज्मा जिससे फाइब्रिनोजेन हटा दिया गया है। थक्के के तंत्र को निम्नलिखित सूत्र द्वारा बस व्यक्त किया जा सकता है: -</p>
+                <ul className="list-disc pl-5 mb-4">
+                    <li>सीरम = प्लाज्मा - फाइब्रिनोजेन</li>
+                    <li>प्रोथ्रोम्बिन + कैल्शियम + थ्रोम्बोप्लास्टिन = थ्रोम्बिन (निष्क्रिय) (क्षतिग्रस्त ऊतक कोशिकाओं और प्लेटलेट्स से) (सक्रिय)</li>
+                    <li>थ्रोम्बिन + फाइब्रिनोजेन = फाइब्रिन (निष्क्रिय) (ठीक धागा)</li>
+                    <li>फाइब्रिन + रक्त कोशिकाएं = थक्का</li>
+                </ul>
+                <h3 className="text-2xl font-bold mb-2 font-headline">152. रक्त के थक्के को प्रभावित करने वाले कारक: -</h3>
+                <ul className="list-disc pl-5 mb-4">
+                    <li><b>हेपरिन:</b> - यह पदार्थ, रक्त के जमाव को रोकता है और इसलिए इसे एक थक्कारोधी के रूप में जाना जाता है। हेपरिन प्रोथ्रोम्बिन को थ्रोम्बिन में बदलने से रोकता है। यह शरीर में स्वाभाविक रूप से होता है लेकिन कुछ रोग स्थितियों में दवा के रूप में भी दिया जाता है।</li>
+                    <li><b>विटामिन K:</b> - यह प्रोथ्रोम्बिन के निर्माण के लिए आवश्यक है, जो यकृत में बनता है। विटामिन K को कभी-कभी एंटीहेमोरेजिक विटामिन कहा जाता है। इस विटामिन की कमी से रक्तस्राव की प्रवृत्ति हो सकती है।</li>
+                </ul>
+            </div>
+        )
+    }
+},
+{
+    "id": "lesson-5-11",
+    "content": {
+        "en": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">BLOOD GROUPS</h2>
+                <p className="mb-4">153. Blood groups: - Grouping of blood is important for blood transfusion and it is essential that correct type of blood is employed in each transfusion. Blood in an individual may belong to any of the four groups of the ABO system and any of the two types of the Rhesus system. If blood from an unmatched donor is injected into a recipient it causes agglutination, lysis of donated red cells and damage to the kidneys. It may be severe enough to cause death.</p>
+                <p className="mb-4">154. Human red cells possess a substance called agglutinogen, which has the power of stimulating the production of agglutinins. Blood serum contains a substance called agglutinin, substance which has the power of causing the red cells of persons belonging to another group to clump together or agglutinate if they are mixed with this serum.</p>
+                <h3 className="text-2xl font-bold mb-2 font-headline">155. ABO Grouping: - As per ABO system an individuals blood may be grouped as A, B, AB, or O depending upon the types of agglutinogen present as shown in the under mentioned table.</h3>
+                <table className="w-full text-left border-collapse mb-4">
+                    <thead>
+                        <tr>
+                            <th className="border p-2">Group</th>
+                            <th className="border p-2">Agglutinogens (On cells)</th>
+                            <th className="border p-2">Agglutinins (in serum)</th>
+                            <th className="border p-2">Can donate to</th>
+                            <th className="border p-2">Can receive from</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td className="border p-2">A</td><td className="border p-2">A</td><td className="border p-2">B</td><td className="border p-2">A/AB</td><td className="border p-2">A/O</td></tr>
+                        <tr><td className="border p-2">B</td><td className="border p-2">B</td><td className="border p-2">A</td><td className="border p-2">B/AB</td><td className="border p-2">B/O</td></tr>
+                        <tr><td className="border p-2">AB</td><td className="border p-2">A & B</td><td className="border p-2">NONE</td><td className="border p-2">AB</td><td className="border p-2">ALL</td></tr>
+                        <tr><td className="border p-2">O</td><td className="border p-2">NONE</td><td className="border p-2">A + B</td><td className="border p-2">ALL</td><td className="border p-2">O ONLY</td></tr>
+                    </tbody>
+                </table>
+                <p className="mb-4">The main point in blood transfusion is that the cell of the donor must be compatible with the serum of the recipient.</p>
+                <p className="mb-4">156. Group AB serum contains no agglutinins so the persons of this blood group can receive blood from any other group by transfusions. They are universal recipients. Group O has red cells, which contains no agglutinin so that their cells can produce no reactions in the membranes of the other groups. Persons having O group are therefore universal donors. Group A & B can only receive blood from their own groups or group O. Group O can receive blood only from group O.</p>
+                <p className="mb-4">157. The Rhesus (Rh) factor: - An agglutinogen known as Rh factor is also present in red blood cells of 85% of human beings in our country whereas 15% human beings are without these factors. Rh incompatibility can also give rise to reaction.</p>
+                <p className="mb-4">158. Rh grouping is a mandatory requirement in pregnant women. If mother is Rh negative and her child is Rh positive, she may form antibodies (agglutinins) to the Rhesus factor in the child’s blood. This can cause Rh incompatibility in the newborn and lead to a disease called Erythroblastosis foetalis or in some cases even the death of the new born.</p>
+            </div>
+        ),
+        "hi": (
+            <div>
+                <h2 className="text-3xl font-bold mb-4 font-headline">रक्त समूह</h2>
+                <p className="mb-4">153. रक्त समूह: - रक्त आधान के लिए रक्त का समूहीकरण महत्वपूर्ण है और यह आवश्यक है कि प्रत्येक आधान में सही प्रकार के रक्त का उपयोग किया जाए। एक व्यक्ति में रक्त ABO प्रणाली के चार समूहों में से किसी एक और रीसस प्रणाली के दो प्रकारों में से किसी एक से संबंधित हो सकता है। यदि एक बेजोड़ दाता से रक्त एक प्राप्तकर्ता में इंजेक्ट किया जाता है तो यह समूहन, दान की गई लाल कोशिकाओं के लसीका और गुर्दे को नुकसान पहुंचाता है। यह मृत्यु का कारण बनने के लिए पर्याप्त गंभीर हो सकता है।</p>
+                <p className="mb-4">154. मानव लाल कोशिकाओं में एग्लूटिनोजन नामक एक पदार्थ होता है, जिसमें एग्लूटिनिन के उत्पादन को प्रोत्साहित करने की शक्ति होती है। रक्त सीरम में एग्लूटिनिन नामक एक पदार्थ होता है, वह पदार्थ जिसमें दूसरे समूह से संबंधित व्यक्तियों की लाल कोशिकाओं को एक साथ मिलाने या समूहित करने की शक्ति होती है यदि वे इस सीरम के साथ मिश्रित होते हैं।</p>
+                <h3 className="text-2xl font-bold mb-2 font-headline">155. एबीओ समूहीकरण: - एबीओ प्रणाली के अनुसार किसी व्यक्ति के रक्त को ए, बी, एबी, या ओ के रूप में समूहीकृत किया जा सकता है, जो नीचे दी गई तालिका में दिखाए गए अनुसार मौजूद एग्लूटिनोजन के प्रकारों पर निर्भर करता है।</h3>
+                <table className="w-full text-left border-collapse mb-4">
+                    <thead>
+                        <tr>
+                            <th className="border p-2">समूह</th>
+                            <th className="border p-2">एग्लूटिनोजेन (कोशिकाओं पर)</th>
+                            <th className="border p-2">एग्लूटिनिन (सीरम में)</th>
+                            <th className="border p-2">को दान कर सकते हैं</th>
+                            <th className="border p-2">से प्राप्त कर सकते हैं</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td className="border p-2">A</td><td className="border p-2">A</td><td className="border p-2">B</td><td className="border p-2">A/AB</td><td className="border p-2">A/O</td></tr>
+                        <tr><td className="border p-2">B</td><td className="border p-2">B</td><td className="border p-2">A</td><td className="border p-2">B/AB</td><td className="border p-2">B/O</td></tr>
+                        <tr><td className="border p-2">AB</td><td className="border p-2">A & B</td><td className="border p-2">कोई नहीं</td><td className="border p-2">AB</td><td className="border p-2">सभी</td></tr>
+                        <tr><td className="border p-2">O</td><td className="border p-2">कोई नहीं</td><td className="border p-2">A + B</td><td className="border p-2">सभी</td><td className="border p-2">केवल O</td></tr>
+                    </tbody>
+                </table>
+                <p className="mb-4">रक्त आधान में मुख्य बिंदु यह है कि दाता की कोशिका प्राप्तकर्ता के सीरम के अनुकूल होनी चाहिए।</p>
+                <p className="mb-4">156. समूह एबी सीरम में कोई एग्लूटिनिन नहीं होता है, इसलिए इस रक्त समूह के व्यक्ति आधान द्वारा किसी अन्य समूह से रक्त प्राप्त कर सकते हैं। वे सार्वभौमिक प्राप्तकर्ता हैं। समूह ओ में लाल कोशिकाएं होती हैं, जिसमें कोई एग्लूटिनिन नहीं होता है ताकि उनकी कोशिकाएं अन्य समूहों की झिल्लियों में कोई प्रतिक्रिया उत्पन्न न कर सकें। इसलिए ओ समूह वाले व्यक्ति सार्वभौमिक दाता हैं। समूह ए और बी केवल अपने स्वयं के समूहों या समूह ओ से रक्त प्राप्त कर सकते हैं। समूह ओ केवल समूह ओ से रक्त प्राप्त कर सकता है।</p>
+                <p className="mb-4">157. रीसस (आरएच) कारक: - आरएच कारक के रूप में जाना जाने वाला एक एग्लूटिनोजन हमारे देश में 85% मनुष्यों की लाल रक्त कोशिकाओं में भी मौजूद है जबकि 15% मनुष्य इन कारकों के बिना हैं। आरएच असंगति भी प्रतिक्रिया को जन्म दे सकती है।</p>
+                <p className="mb-4">158. गर्भवती महिलाओं में आरएच समूहीकरण एक अनिवार्य आवश्यकता है। यदि मां आरएच नकारात्मक है और उसका बच्चा आरएच सकारात्मक है, तो वह बच्चे के रक्त में रीसस कारक के लिए एंटीबॉडी (एग्लूटिनिन) बना सकती है। यह नवजात शिशु में आरएच असंगति का कारण बन सकता है और एरिथ्रोब्लास्टोसिस भ्रूण नामक बीमारी का कारण बन सकता है या कुछ मामलों में नवजात की मृत्यु भी हो सकती है।</p>
+            </div>
+        )
+    }
+}
+,
+  {
+    id: 'lesson-6-1',
+    content: {
+      en: (
+        <div>
+          <h2 className="text-3xl font-bold mb-4 font-headline">
+            LYMPHATIC SYSTEM
+          </h2>
+          <p className="mb-4">
+            159. The tissues of the body are bathed in tissue fluid. This interstitial fluid is an intermediary between the blood
+            and tissues; all interchange of the nourishment and waste products between them takes place through the medium
+            of interstitial fluid.
+          </p>
+          <p className="mb-4">
+            160 The lymphatic system is a subsidiary or second circulatory system, which drains the interstitial fluids.
+            The lymphatic system comprises of
+          </p>
+          <ul className="list-disc pl-5 mb-4">
+              <li>Lymph capillaries</li>
+              <li>Lymphatic ducts</li>
+              <li>Lymph nodes</li>
+            </ul>
+            <p className="mb-4">161. Lymph is the name given to the tissue fluid. Its composition is like plasma but the dissolved substances are in different concentration. It also contains material which may be damaging to the body but which is filtered by the lymph nodes and destroyed by phagocytosis.</p>
+            <p className="mb-4">162. The tissues of the body are permeated by a vast network of capillaries containing blood. The walls of the capillaries consists of a single layer of cells and except for the white cells which at certain times are able to make their way through these walls the blood does not actually come into direct contact with tissue. The tissues are bathed in tissue fluid which can be regarded as intermediary between blood and tissue.</p>
+            <p className="mb-4">163. From the tissue space, tissue fluid enters the lymphatic capillaries which join to form larger lymphatic vessels. These vessels are about the same thickness as a small vein and have same layers. Outer fibrous, middle smooth muscles and elastic tissue and innermost the endothelium. The propulsion of lymph occurs due to:-</p>
+            <ul className="list-disc pl-5 mb-4">
+                <li>Tissue fluid pressure</li>
+                <li>Contraction of surrounding muscles</li>
+                <li>Pulsation of adjacent arteries</li>
+                <li>Negative pressure in thorax during inspiration</li>
+            </ul>
+            <p className="mb-4">164. Back flow is prevented by the presence of valves. The lymph vessels from lower limb and abdomen empty their contents into a dilated sac know as the cisterna chyli. Cisterna chyli also receives branches from the lymph vessels of the small intestine called lacteals. This gives rise to the thoracic duct.</p>
+            <p className="mb-4">165. Thoracic Duct: -It is the main lymphatic duct, which brings the lymph from the lower limbs, abdomen and thorax. It measures 38-40 cm in adults and it extends from level of second lumbar vertebra and begins as dilation called cisterna chyli. It receives lymph from the left side of the head, neck and chest, the left upper extremity and the entire body below the ribs. It opens into left subclavian vein.</p>
+            <p className="mb-4">166. Right Lymphatic Duct: -It brings lymph from the upper right side of the body. It measures about 1.25 cm in length and opens into the right innominate vein.</p>
+            <p className="mb-4">167. Chyle: -The lacteals in the small intestine receive chylomicrons (or microscopic fat globules) from the intestine. This causes the lymph of lacteals to become cloudy or milky, which differ from the clear colourless lymph from other parts of the body. This cloudy or milky lymph found in the lymphatics arising from the small intestine is known as chyle. It is from this chyle that the cisterna chyli derives its name.</p>
+            <p className="mb-4">168. Lymphatic Glands:- The lymphatic glands includes the following: -</p>
+            <ul className="list-disc pl-5 mb-4">
+                <li>Lymphnodes</li>
+                <li>Tonsils and adenoids</li>
+                <li>Payer’s Patches in intestine</li>
+                <li>Collection of lymphatic tissues in vermiform appendix.</li>
+                <li>Thymus</li>
+            </ul>
+            <p className="mb-4">169. Lymph nodes: - They are situated in the course of lymph vessels in groups. The important groups are as follows: -</p>
+            <p className="mb-4">(a) Cervical (b) Axillary (c) Inguinal (d) Mesenteric (e) Tracheal (f) Iliac (g) Lumbar (h) Hepatic</p>
+            <p className="mb-4">170 The individual lymph nodes may be oval or kidney shaped and varies in size from a size of pinhead to that of almonds. The lymph drains usually through 8 – 10 nodes before entering blood.</p>
+            <p className="mb-4">171. The concave surface of the Lymph nodes is called hilum and it is here that the artery enters and the vein and efferent lymph vessel leave. Numerous afferent vessels may enter the Lymph nodes at its convex surface.</p>
+            <p className="mb-4">172. Functions of the Lymph nodes are: -</p>
+            <ul className="list-disc pl-5 mb-4">
+                <li>Filtration and cleaning of the lymph.</li>
+                <li>Multiplication of lymphocytes.</li>
+                <li>Production of antibodies by lymphocytes.</li>
+            </ul>
+            <p className="mb-4">173. Tonsils and Adenoids: - The tonsils are two, ovoid masses of lymphoid tissue embedded in the side wall of the oral cavity and tongue. Together with the adenoids they form a ring of lymphoid tissue guarding the entrance of alimentary canal and respiratory tract.</p>
+            <p className="mb-4">174. The Thymus: - This central organ of lymphoid system is situated anterior and superior to the heart, pericardium, aorta and trachea. It is relatively large at birth and increases in size till puberty after which it atrophies. It controls the lymphocyte production in both the peripheral and central lymphoid organs. It is essential for maturation of the cells responsible for cellular immunity. (T- Cells)</p>
+          <Image
+            src="https://picsum.photos/seed/fig37-1/600/400"
+            alt="Lymphatic system"
+            width={600}
+            height={400}
+            className="mx-auto my-4 rounded-lg"
+            data-ai-hint="lymphatic system diagram"
+          />
+          <Image
+            src="https://picsum.photos/seed/fig37-2/600/400"
+            alt="Thoracic duct"
+            width={600}
+            height={400}
+            className="mx-auto my-4 rounded-lg"
+            data-ai-hint="thoracic duct anatomy"
+          />
+        </div>
+      ),
+      hi: (
+        <div>
+          <h2 className="text-3xl font-bold mb-4 font-headline">
+            लसीका प्रणाली
+          </h2>
+          <p className="mb-4">
+            159. शरीर के ऊतक ऊतक द्रव में नहाए हुए हैं। यह अंतरालीय द्रव रक्त और ऊतकों के बीच एक मध्यस्थ है; उनके बीच पोषण और अपशिष्ट उत्पादों का सभी आदान-प्रदान अंतरालीय द्रव के माध्यम से होता है।
+          </p>
+          <p className="mb-4">
+            160 लसीका प्रणाली एक सहायक या दूसरी संचार प्रणाली है, जो अंतरालीय तरल पदार्थ को निकालती है। लसीका प्रणाली में शामिल हैं
+          </p>
+          <ul className="list-disc pl-5 mb-4">
+              <li>लसीका केशिकाएं</li>
+              <li>लसीका नलिकाएं</li>
+              <li>लसीकापर्व</li>
+            </ul>
+            <p className="mb-4">161. लसीका ऊतक द्रव को दिया गया नाम है। इसकी संरचना प्लाज्मा की तरह है लेकिन घुले हुए पदार्थ अलग-अलग सांद्रता में हैं। इसमें ऐसी सामग्री भी होती है जो शरीर के लिए हानिकारक हो सकती है लेकिन जिसे लसीका नोड्स द्वारा फ़िल्टर किया जाता है और फागोसाइटोसिस द्वारा नष्ट कर दिया जाता है।</p>
+            <p className="mb-4">162. शरीर के ऊतक रक्त युक्त केशिकाओं के एक विशाल नेटवर्क द्वारा व्याप्त हैं। केशिकाओं की दीवारें कोशिकाओं की एक परत से बनी होती हैं और सफेद कोशिकाओं को छोड़कर जो कुछ समय में इन दीवारों के माध्यम से अपना रास्ता बनाने में सक्षम होती हैं, रक्त वास्तव में ऊतक के सीधे संपर्क में नहीं आता है। ऊतक ऊतक द्रव में नहाए जाते हैं जिसे रक्त और ऊतक के बीच मध्यस्थ माना जा सकता है।</p>
+            <p className="mb-4">163. ऊतक स्थान से, ऊतक द्रव लसीका केशिकाओं में प्रवेश करता है जो बड़ी लसीका वाहिकाओं को बनाने के लिए जुड़ते हैं। ये वाहिकाएं एक छोटी नस के समान मोटी होती हैं और इनकी परतें समान होती हैं। बाहरी रेशेदार, मध्य चिकनी मांसपेशियां और लोचदार ऊतक और सबसे भीतरी एंडोथेलियम। लसीका का प्रणोदन निम्न के कारण होता है: -</p>
+            <ul className="list-disc pl-5 mb-4">
+                <li>ऊतक द्रव दबाव</li>
+                <li>आसपास की मांसपेशियों का संकुचन</li>
+                <li>आसन्न धमनियों की धड़कन</li>
+                <li>प्रेरणा के दौरान वक्ष में नकारात्मक दबाव</li>
+            </ul>
+            <p className="mb-4">164. वाल्व की उपस्थिति से पीछे का प्रवाह रोका जाता है। निचले अंग और पेट से लसीका वाहिकाएं अपनी सामग्री को सिस्टर्ना चाइली के रूप में जाने जाने वाले एक फैले हुए थैली में खाली कर देती हैं। सिस्टर्ना चाइली छोटी आंत की लसीका वाहिकाओं से शाखाएं भी प्राप्त करती है जिन्हें लैक्टियल्स कहा जाता है। यह वक्षीय वाहिनी को जन्म देता है।</p>
+            <p className="mb-4">165. वक्षीय वाहिनी: - यह मुख्य लसीका वाहिनी है, जो निचले अंगों, पेट और वक्ष से लसीका लाती है। यह वयस्कों में 38-40 सेमी मापता है और यह दूसरी काठ कशेरुका के स्तर से फैली हुई है और सिस्टर्ना चाइली नामक फैलाव के रूप में शुरू होती है। यह सिर, गर्दन और छाती के बाईं ओर, बाएं ऊपरी छोर और पसलियों के नीचे पूरे शरीर से लसीका प्राप्त करता है। यह बाएं सबक्लेवियन नस में खुलता है।</p>
+            <p className="mb-4">166. दाहिनी लसीका वाहिनी: - यह शरीर के ऊपरी दाहिने हिस्से से लसीका लाती है। इसकी लंबाई लगभग 1.25 सेमी है और यह दाहिनी इनोमिनेट नस में खुलती है।</p>
+            <p className="mb-4">167. काइल: - छोटी आंत में लैक्टियल्स आंत से काइलोमाइक्रोन (या सूक्ष्म वसा ग्लोब्यूल्स) प्राप्त करते हैं। यह लैक्टियल्स के लसीका को बादल या दूधिया बना देता है, जो शरीर के अन्य भागों से स्पष्ट रंगहीन लसीका से भिन्न होता है। छोटी आंत से उत्पन्न होने वाले लसीका में पाया जाने वाला यह बादल या दूधिया लसीका काइल के रूप में जाना जाता है। इसी काइल से सिस्टर्ना चाइली का नाम निकला है।</p>
+            <p className="mb-4">168. लसीका ग्रंथियां: - लसीका ग्रंथियों में निम्नलिखित शामिल हैं: -</p>
+            <ul className="list-disc pl-5 mb-4">
+                <li>लसीकापर्व</li>
+                <li>टॉन्सिल और एडेनोइड</li>
+                <li>आंत में पेयर के पैच</li>
+                <li>कृमि रूप परिशेषिका में लसीका ऊतकों का संग्रह।</li>
+                <li>थाइमस</li>
+            </ul>
+            <p className="mb-4">169. लसीका नोड्स: - वे समूहों में लसीका वाहिकाओं के पाठ्यक्रम में स्थित हैं। महत्वपूर्ण समूह इस प्रकार हैं: -</p>
+            <p className="mb-4">(ए) ग्रीवा (बी) कक्षीय (सी) वंक्षण (डी) मेसेंटेरिक (ई) श्वासनली (एफ) इलियाक (जी) काठ (एच) यकृत</p>
+            <p className="mb-4">170 व्यक्तिगत लसीका नोड्स अंडाकार या गुर्दे के आकार के हो सकते हैं और आकार में पिनहेड के आकार से लेकर बादाम के आकार तक भिन्न होते हैं। लसीका आमतौर पर रक्त में प्रवेश करने से पहले 8 - 10 नोड्स के माध्यम से निकलती है।</p>
+            <p className="mb-4">171. लसीका नोड्स की अवतल सतह को हाइलम कहा जाता है और यहीं पर धमनी प्रवेश करती है और नस और अपवाही लसीका वाहिका निकलती है। कई अभिवाही वाहिकाएं लसीका नोड्स में इसकी उत्तल सतह पर प्रवेश कर सकती हैं।</p>
+            <p className="mb-4">172. लसीका नोड्स के कार्य हैं: -</p>
+            <ul className="list-disc pl-5 mb-4">
+                <li>लसीका का निस्पंदन और सफाई।</li>
+                <li>लिम्फोसाइटों का गुणन।</li>
+                <li>लिम्फोसाइटों द्वारा एंटीबॉडी का उत्पादन।</li>
+            </ul>
+            <p className="mb-4">173. टॉन्सिल और एडेनोइड्स: - टॉन्सिल दो, अंडाकार लिम्फोइड ऊतक के द्रव्यमान हैं जो मौखिक गुहा और जीभ की साइड की दीवार में अंतर्निहित हैं। एडेनोइड्स के साथ मिलकर वे आहार नाल और श्वसन पथ के प्रवेश द्वार की रक्षा करने वाले लिम्फोइड ऊतक का एक वलय बनाते हैं।</p>
+            <p className="mb-4">174. थाइमस: - लिम्फोइड प्रणाली का यह केंद्रीय अंग हृदय, पेरीकार्डियम, महाधमनी और श्वासनली के पूर्वकाल और बेहतर स्थित है। यह जन्म के समय अपेक्षाकृत बड़ा होता है और यौवन तक आकार में बढ़ता है जिसके बाद यह शोष करता है। यह परिधीय और केंद्रीय दोनों लिम्फोइड अंगों में लिम्फोसाइट उत्पादन को नियंत्रित करता है। यह सेलुलर प्रतिरक्षा के लिए जिम्मेदार कोशिकाओं की परिपक्वता के लिए आवश्यक है। (टी- कोशिकाएं)</p>
+            <Image
+            src="https://picsum.photos/seed/fig37-1/600/400"
+            alt="लसीका प्रणाली"
+            width={600}
+            height={400}
+            className="mx-auto my-4 rounded-lg"
+            data-ai-hint="lymphatic system diagram"
+          />
+          <Image
+            src="https://picsum.photos/seed/fig37-2/600/400"
+            alt="वक्षीय वाहिनी"
+            width={600}
+            height={400}
+            className="mx-auto my-4 rounded-lg"
+            data-ai-hint="thoracic duct anatomy"
+          />
+        </div>
+      ),
+    },
+  },
+  {
+    id: 'lesson-6-2',
+    content: {
+      en: (
+        <div>
+          <h2 className="text-3xl font-bold mb-4 font-headline">
+            SPLEEN
+          </h2>
+          <p className="mb-4">
+            175. Spleen: - The spleen is oval shaped and the largest lymph gland in the body. It is situated in left side of the
+            abdomen between fundus of stomach and diaphragm.
+          </p>
+          <p className="mb-4">
+            176. Structure of Spleen:
+          </p>
+          <ul className="list-disc pl-5 mb-4">
+              <li>It is purplish in colour and varies in size in different individuals. Usually it is about 12 cm long, 7 cm wide and 2.5 cm thick. It weighs about 200 g.</li>
+              <li>It is slightly oval in shape with the helium on the lower medial border.The superior surface of the spleen is smooth and convex.</li>
+              <li>The anterior surface is covered with peritoneum. A capsule of dense fibroelastic capsule surrounds it.</li>
+              <li>The cellular material consisting of lymphocytes and macrophages is called splenic pulp.</li>
+            </ul>
+            <p className="mb-4">177. Functions:-</p>
+            <ul className="list-disc pl-5 mb-4">
+                <li>Phagocytosis:
+                    <ul className="list-circle pl-5">
+                        <li>Old and abnormal erythrocytes are destroyed in the spleen and the breakdown products bilirubin and iron are transported to the liver via splenic and portal veins.</li>
+                        <li>Other cellular materials like leukocytes, platelets and microbes is phagocytosed in the spleen.</li>
+                    </ul>
+                </li>
+                <li>Storage of blood: The spleen contains upto 350 ml of blood and in response to sympathetic stimulation can rapidly return most of this volume to the circulation.e.g. haemorrhage</li>
+                <li>Immune storage: Spleen contains T and B lymphocytes, which are activated by presence of antigens, e.g. in infection</li>
+                <li>Erythropoiesis: The Spleen and liver are important sites of fetal blood cell production, and the spleen can also fulfill this function in adults in times of great need.</li>
+            </ul>
+          <Image
+            src="https://picsum.photos/seed/fig38-1/600/400"
+            alt="Spleen"
+            width={600}
+            height={400}
+            className="mx-auto my-4 rounded-lg"
+            data-ai-hint="spleen anatomy"
+          />
+           <Image
+            src="https://picsum.photos/seed/fig38-2/600/400"
+            alt="Spleen location"
+            width={600}
+            height={400}
+            className="mx-auto my-4 rounded-lg"
+            data-ai-hint="spleen diagram"
+          />
+        </div>
+      ),
+      hi: (
+        <div>
+          <h2 className="text-3xl font-bold mb-4 font-headline">
+            प्लीहा
+          </h2>
+          <p className="mb-4">
+            175. प्लीहा: - प्लीहा अंडाकार आकार की होती है और शरीर की सबसे बड़ी लसीका ग्रंथि है। यह पेट के बाईं ओर पेट के फंडस और डायाफ्राम के बीच स्थित है।
+          </p>
+          <p className="mb-4">
+            176. प्लीहा की संरचना:
+          </p>
+          <ul className="list-disc pl-5 mb-4">
+              <li>यह रंग में बैंगनी है और विभिन्न व्यक्तियों में आकार में भिन्न होता है। आमतौर पर यह लगभग 12 सेमी लंबा, 7 सेमी चौड़ा और 2.5 सेमी मोटा होता है। इसका वजन लगभग 200 ग्राम है।</li>
+              <li>यह निचली औसत दर्जे की सीमा पर हीलियम के साथ आकार में थोड़ा अंडाकार है। प्लीहा की बेहतर सतह चिकनी और उत्तल है।</li>
+              <li>पूर्वकाल सतह पेरिटोनियम से ढकी है। घने फाइब्रोलास्टिक कैप्सूल का एक कैप्सूल इसे घेरता है।</li>
+              <li>लिम्फोसाइटों और मैक्रोफेज से युक्त सेलुलर सामग्री को स्प्लेनिक पल्प कहा जाता है।</li>
+            </ul>
+            <p className="mb-4">177. कार्य:-</p>
+            <ul className="list-disc pl-5 mb-4">
+                <li>फागोसाइटोसिस:
+                    <ul className="list-circle pl-5">
+                        <li>प्लीहा में पुरानी और असामान्य एरिथ्रोसाइट्स नष्ट हो जाती हैं और टूटने वाले उत्पाद बिलीरुबिन और आयरन को स्प्लेनिक और पोर्टल नसों के माध्यम से यकृत में ले जाया जाता है।</li>
+                        <li>प्लीहा में ल्यूकोसाइट्स, प्लेटलेट्स और रोगाणुओं जैसी अन्य सेलुलर सामग्री को फागोसाइटोज किया जाता है।</li>
+                    </ul>
+                </li>
+                <li>रक्त का भंडारण: प्लीहा में 350 मिलीलीटर तक रक्त होता है और सहानुभूति उत्तेजना के जवाब में इस मात्रा का अधिकांश भाग तेजी से परिसंचरण में वापस आ सकता है। जैसे रक्तस्राव</li>
+                <li>प्रतिरक्षा भंडारण: प्लीहा में टी और बी लिम्फोसाइट्स होते हैं, जो एंटीजन की उपस्थिति से सक्रिय होते हैं, जैसे संक्रमण में</li>
+                <li>एरिथ्रोपोएसिस: प्लीहा और यकृत भ्रूण रक्त कोशिका उत्पादन के महत्वपूर्ण स्थल हैं, और प्लीहा वयस्कों में बड़ी आवश्यकता के समय में भी इस कार्य को पूरा कर सकता है।</li>
+            </ul>
+          <Image
+            src="https://picsum.photos/seed/fig38-1/600/400"
+            alt="प्लीहा"
+            width={600}
+            height={400}
+            className="mx-auto my-4 rounded-lg"
+            data-ai-hint="spleen anatomy"
+          />
+           <Image
+            src="https://picsum.photos/seed/fig38-2/600/400"
+            alt="प्लीहा का स्थान"
+            width={600}
+            height={400}
+            className="mx-auto my-4 rounded-lg"
+            data-ai-hint="spleen diagram"
+          />
+        </div>
+      ),
+    },
+  }
 ];
 
 
@@ -4062,5 +5008,3 @@ export default function LessonPage({
     </div>
   );
 }
-
-    

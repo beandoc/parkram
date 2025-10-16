@@ -760,7 +760,395 @@ export const quizzes: Quiz[] = [
             correctAnswer: "Uterus",
         },
     ],
+},
+{
+    lessonId: "lesson-5-1",
+    questions: [
+        {
+            question: "What are the three coats of the heart wall, from outermost to innermost?",
+            options: ["Myocardium, Pericardium, Endocardium", "Pericardium, Myocardium, Endocardium", "Endocardium, Myocardium, Pericardium", "Pericardium, Endocardium, Myocardium"],
+            correctAnswer: "Pericardium, Myocardium, Endocardium",
+        },
+        {
+            question: "Which chamber of the heart receives deoxygenated blood from the body?",
+            options: ["Left Atrium", "Right Atrium", "Left Ventricle", "Right Ventricle"],
+            correctAnswer: "Right Atrium",
+        },
+        {
+            question: "The bicuspid or mitral valve separates which two chambers?",
+            options: ["Right Atrium and Right Ventricle", "Left Atrium and Left Ventricle", "Right Atrium and Left Atrium", "Right Ventricle and Pulmonary Artery"],
+            correctAnswer: "Left Atrium and Left Ventricle",
+        },
+        {
+            question: "What is the 'pacemaker' of the heart?",
+            options: ["Atrioventricular (AV) node", "Sinoatrial (SA) node", "Bundle of His", "Purkinje fibres"],
+            correctAnswer: "Sinoatrial (SA) node",
+        },
+        {
+            question: "Which blood vessels supply the heart muscle itself with oxygenated blood?",
+            options: ["Pulmonary arteries", "Pulmonary veins", "Coronary arteries", "Vena cavae"],
+            correctAnswer: "Coronary arteries",
+        },
+    ],
+},
+{
+    lessonId: "lesson-5-2",
+    questions: [
+        {
+            question: "What is the approximate duration of a single cardiac cycle in a resting adult?",
+            options: ["0.4 seconds", "0.8 seconds", "1.2 seconds", "1.6 seconds"],
+            correctAnswer: "0.8 seconds",
+        },
+        {
+            question: "Which phase of the cardiac cycle involves the contraction of the atria?",
+            options: ["Ventricular systole", "Atrial systole", "Complete cardiac diastole", "Ventricular diastole"],
+            correctAnswer: "Atrial systole",
+        },
+        {
+            question: "What event is triggered by the electrical impulse spreading from the AV node through the Purkinje fibres?",
+            options: ["Atrial contraction", "Ventricular contraction", "Closing of the aortic valve", "Opening of the tricuspid valve"],
+            correctAnswer: "Ventricular contraction",
+        },
+        {
+            question: "During which phase are both the atria and ventricles relaxed?",
+            options: ["Atrial systole", "Ventricular systole", "Complete cardiac diastole", "Isovolumetric contraction"],
+            correctAnswer: "Complete cardiac diastole",
+        },
+        {
+            question: "What is the purpose of the brief delay of the electrical impulse at the AV node?",
+            options: ["To allow the ventricles to finish contracting", "To allow the atria to finish emptying into the ventricles", "To allow the SA node to recharge", "To prevent backflow of blood"],
+            correctAnswer: "To allow the atria to finish emptying into the ventricles",
+        },
+    ],
+},
+{
+    lessonId: "lesson-5-3",
+    questions: [
+        {
+            question: "Which blood vessels carry blood away from the heart?",
+            options: ["Veins", "Capillaries", "Arteries", "Venules"],
+            correctAnswer: "Arteries",
+        },
+        {
+            question: "Which layer of an artery wall is responsible for changing the vessel's diameter?",
+            options: ["Tunica Intima", "Tunica Media", "Tunica Adventitia", "Endothelium"],
+            correctAnswer: "Tunica Media",
+        },
+        {
+            question: "Where does the exchange of gases, nutrients, and waste products between blood and tissues primarily occur?",
+            options: ["Arteries", "Veins", "Arterioles", "Capillaries"],
+            correctAnswer: "Capillaries",
+        },
+        {
+            question: "What is a key structural difference between veins and arteries?",
+            options: ["Veins have thicker walls", "Arteries have valves", "Veins have thinner walls and may have valves", "Arteries carry deoxygenated blood"],
+            correctAnswer: "Veins have thinner walls and may have valves",
+        },
+        {
+            question: "Which vessel carries deoxygenated blood from the heart to the lungs?",
+            options: ["Aorta", "Pulmonary Vein", "Superior Vena Cava", "Pulmonary Artery"],
+            correctAnswer: "Pulmonary Artery",
+        },
+    ],
+},
+{
+    lessonId: "lesson-5-4",
+    questions: [
+        {
+            question: "The aorta, the main trunk of the arterial system, originates from which chamber of the heart?",
+            options: ["Right Atrium", "Right Ventricle", "Left Atrium", "Left Ventricle"],
+            correctAnswer: "Left Ventricle",
+        },
+        {
+            question: "The brachio-cephalic artery, a branch of the aortic arch, divides into which two arteries?",
+            options: ["Right subclavian and Right common carotid", "Left subclavian and Left common carotid", "Right and Left coronary arteries", "Right and Left femoral arteries"],
+            correctAnswer: "Right subclavian and Right common carotid",
+        },
+        {
+            question: "Which artery is NOT a direct branch of the abdominal aorta mentioned in the text?",
+            options: ["Renal arteries", "Superior mesenteric artery", "Cystic artery", "Common iliac arteries"],
+            correctAnswer: "Cystic artery",
+        },
+        {
+            question: "The coeliac artery branches into which three arteries?",
+            options: ["Gastric, splenic, and renal", "Gastric, splenic, and hepatic", "Hepatic, renal, and phrenic", "Splenic, gastric, and mesenteric"],
+            correctAnswer: "Gastric, splenic, and hepatic",
+        },
+        {
+            question: "The descending aorta is divided into the thoracic aorta and the _______ aorta.",
+            options: ["Ascending", "Arch", "Abdominal", "Iliac"],
+            correctAnswer: "Abdominal",
+        },
+    ],
+},
+{
+    lessonId: "lesson-5-5",
+    questions: [
+        {
+            question: "The subclavian artery continues into the arm, where it is first called the axillary artery and then the:",
+            options: ["Radial artery", "Ulnar artery", "Brachial artery", "Femoral artery"],
+            correctAnswer: "Brachial artery",
+        },
+        {
+            question: "In the wrist region, the pulse is commonly felt over which artery?",
+            options: ["Brachial artery", "Ulnar artery", "Axillary artery", "Radial artery"],
+            correctAnswer: "Radial artery",
+        },
+        {
+            question: "The external iliac artery becomes which artery upon entering the lower limb?",
+            options: ["Popliteal artery", "Femoral artery", "Anterior tibial artery", "Posterior tibial artery"],
+            correctAnswer: "Femoral artery",
+        },
+        {
+            question: "Which large vein is formed by the union of all veins from the head, neck, and upper limbs?",
+            options: ["Inferior vena cava", "Superior vena cava", "Portal vein", "Hepatic vein"],
+            correctAnswer: "Superior vena cava",
+        },
+        {
+            question: "What is the unique function of the hepato-portal vein?",
+            options: ["It carries oxygenated blood to the liver", "It drains blood directly into the inferior vena cava", "It carries nutrient-rich blood from the digestive organs to the liver", "It supplies blood to the lower limbs"],
+            correctAnswer: "It carries nutrient-rich blood from the digestive organs to the liver",
+        },
+    ],
+},
+{
+    lessonId: "lesson-5-6",
+    questions: [
+        {
+            question: "In the pulmonary circulation, which vessels carry oxygenated blood from the lungs to the left atrium?",
+            options: ["Pulmonary artery", "Aorta", "Pulmonary veins", "Superior vena cava"],
+            correctAnswer: "Pulmonary veins",
+        },
+        {
+            question: "Systemic circulation begins when blood is pumped from which chamber of the heart into the aorta?",
+            options: ["Right atrium", "Right ventricle", "Left atrium", "Left ventricle"],
+            correctAnswer: "Left ventricle",
+        },
+        {
+            question: "What is the primary purpose of the systemic circulation?",
+            options: ["To oxygenate the blood in the lungs", "To deliver oxygen and nutrients to all body tissues", "To collect blood from the digestive system for the liver", "To cool down the body"],
+            correctAnswer: "To deliver oxygen and nutrients to all body tissues",
+        },
+        {
+            question: "The hepatic portal circulation collects blood from the digestive organs and directs it to which organ for processing?",
+            options: ["Kidney", "Spleen", "Pancreas", "Liver"],
+            correctAnswer: "Liver",
+        },
+        {
+            question: "Deoxygenated blood from the entire body is returned to which chamber of the heart?",
+            options: ["Left atrium", "Left ventricle", "Right atrium", "Right ventricle"],
+            correctAnswer: "Right atrium",
+        },
+    ],
+},
+{
+    lessonId: "lesson-5-7",
+    questions: [
+        {
+            question: "What is systolic blood pressure?",
+            options: ["The lowest pressure in the arteries when the heart is resting", "The average pressure in the veins", "The maximum pressure in the arteries during ventricular contraction", "The pressure difference between the atria and ventricles"],
+            correctAnswer: "The maximum pressure in the arteries during ventricular contraction",
+        },
+        {
+            question: "What is the average range for systolic pressure in a healthy adult?",
+            options: ["75-90 mm Hg", "90-110 mm Hg", "120-130 mm Hg", "140-160 mm Hg"],
+            correctAnswer: "120-130 mm Hg",
+        },
+        {
+            question: "Which of the following factors does NOT directly affect cardiac output?",
+            options: ["Heart rate", "Stroke volume", "Blood viscosity", "Emotional state"],
+            correctAnswer: "Blood viscosity",
+        },
+        {
+            question: "What does vasoconstriction (narrowing of arterioles) typically cause?",
+            options: ["A fall in blood pressure", "A rise in blood pressure", "No change in blood pressure", "An increase in pulse rate only"],
+            correctAnswer: "A rise in blood pressure",
+        },
+        {
+            question: "In a healthy adult at rest, what is the typical pulse rate?",
+            options: ["40-50 beats/min", "60-80 beats/min", "90-100 beats/min", "110-120 beats/min"],
+            correctAnswer: "60-80 beats/min",
+        },
+    ],
+},
+{
+    lessonId: "lesson-5-8",
+    questions: [
+        {
+            question: "What is a pressure point?",
+            options: ["A point where a nerve is close to the skin", "An area where a vein can be easily seen", "An area where an artery can be pressed against a bone to control bleeding", "A point that is sensitive to pain"],
+            correctAnswer: "An area where an artery can be pressed against a bone to control bleeding",
+        },
+        {
+            question: "Where is the brachial pressure point located?",
+            options: ["In the neck", "Behind the clavicle", "On the middle third of the arm", "In the groin"],
+            correctAnswer: "On the middle third of the arm",
+        },
+        {
+            question: "To control bleeding in the lower limb, which pressure point would be most effective?",
+            options: ["Carotid", "Subclavian", "Brachial", "Femoral"],
+            correctAnswer: "Femoral",
+        },
+        {
+            question: "The temporal pressure point is found in line with the upper margin of the:",
+            options: ["Eye", "Nose", "Ear", "Jaw"],
+            correctAnswer: "Ear",
+        },
+        {
+            question: "Where would you apply pressure for the subclavian pressure point?",
+            options: ["In the hollow of the groin", "On the inner side of the arm", "In the hollow above and behind the middle of the collarbone", "On the side of the neck"],
+            correctAnswer: "In the hollow above and behind the middle of the collarbone",
+        },
+    ],
+},
+{
+    lessonId: "lesson-5-9",
+    questions: [
+        {
+            question: "What is the primary function of Red Blood Cells (RBCs)?",
+            options: ["Fighting infection", "Clotting blood", "Carrying oxygen and carbon dioxide", "Producing antibodies"],
+            correctAnswer: "Carrying oxygen and carbon dioxide",
+        },
+        {
+            question: "Which component gives red blood cells their color and binds to oxygen?",
+            options: ["Albumin", "Fibrinogen", "Hemoglobin", "Plasma"],
+            correctAnswer: "Hemoglobin",
+        },
+        {
+            question: "What is the approximate lifespan of a Red Blood Cell?",
+            options: ["30 days", "60 days", "120 days", "1 year"],
+            correctAnswer: "120 days",
+        },
+        {
+            question: "Which type of White Blood Cell is the most numerous and has a primary function of phagocytosis?",
+            options: ["Eosinophils", "Basophils", "Lymphocytes", "Neutrophils"],
+            correctAnswer: "Neutrophils",
+        },
+        {
+            question: "The main function of blood platelets (Thrombocytes) is concerned with:",
+            options: ["Immune response", "Carrying nutrients", "Clotting of blood", "Hormone transport"],
+            correctAnswer: "Clotting of blood",
+        },
+    ],
+},
+{
+    lessonId: "lesson-5-10",
+    questions: [
+        {
+            question: "Which substance is released from damaged tissue cells and platelets to initiate the clotting process?",
+            options: ["Prothrombin", "Thrombin", "Fibrinogen", "Thromboplastin"],
+            correctAnswer: "Thromboplastin",
+        },
+        {
+            question: "In the presence of calcium and thromboplastin, prothrombin is converted into which active substance?",
+            options: ["Fibrin", "Thrombin", "Fibrinogen", "Heparin"],
+            correctAnswer: "Thrombin",
+        },
+        {
+            question: "What is the insoluble, thread-like structure that forms the mesh of a blood clot?",
+            options: ["Fibrinogen", "Prothrombin", "Fibrin", "Serum"],
+            correctAnswer: "Fibrin",
+        },
+        {
+            question: "Which vitamin is necessary for the liver to produce prothrombin?",
+            options: ["Vitamin C", "Vitamin D", "Vitamin K", "Vitamin B12"],
+            correctAnswer: "Vitamin K",
+        },
+        {
+            question: "What is the function of Heparin in the body?",
+            options: ["To promote clotting", "To prevent the coagulation of blood", "To produce red blood cells", "To carry oxygen"],
+            correctAnswer: "To prevent the coagulation of blood",
+        },
+    ],
+},
+{
+    lessonId: "lesson-5-11",
+    questions: [
+        {
+            question: "A person with which blood group is considered a 'universal donor'?",
+            options: ["A", "B", "AB", "O"],
+            correctAnswer: "O",
+        },
+        {
+            question: "A person with blood group AB is called a 'universal recipient' because their serum contains:",
+            options: ["A agglutinins", "B agglutinins", "Both A and B agglutinins", "No agglutinins"],
+            correctAnswer: "No agglutinins",
+        },
+        {
+            question: "If a person has type A blood, what type of agglutinins are present in their plasma?",
+            options: ["Anti-A", "Anti-B", "Both Anti-A and Anti-B", "No agglutinins"],
+            correctAnswer: "Anti-B",
+        },
+        {
+            question: "What is the main concern with the Rhesus (Rh) factor during pregnancy?",
+            options: ["If the mother is Rh positive and the baby is Rh negative", "If both mother and baby are Rh negative", "If the mother is Rh negative and the baby is Rh positive", "If both mother and baby are Rh positive"],
+            correctAnswer: "If the mother is Rh negative and the baby is Rh positive",
+        },
+        {
+            question: "What happens if blood from an unmatched donor is transfused into a recipient?",
+            options: ["The recipient's blood clots faster", "The donor's red cells are stimulated to multiply", "Agglutination and lysis of the donor's red cells", "The recipient's blood pressure drops immediately"],
+            correctAnswer: "Agglutination and lysis of the donor's red cells",
+        },
+    ],
+},
+{
+    lessonId: "lesson-6-1",
+    questions: [
+        {
+            question: "What is the name of the fluid that bathes the tissues and acts as an intermediary between blood and cells?",
+            options: ["Plasma", "Serum", "Lymph", "Cerebrospinal fluid"],
+            correctAnswer: "Lymph",
+        },
+        {
+            question: "Which large lymphatic duct drains lymph from the lower body, left side of the head, neck, chest, and left arm?",
+            options: ["Right lymphatic duct", "Thoracic duct", "Cisterna chyli", "Lacteal"],
+            correctAnswer: "Thoracic duct",
+        },
+        {
+            question: "What is the primary function of lymph nodes?",
+            options: ["Producing red blood cells", "Storing blood", "Filtering and cleaning the lymph", "Digesting fats"],
+            correctAnswer: "Filtering and cleaning the lymph",
+        },
+        {
+            question: "The milky, cloudy lymph found in the lymphatics of the small intestine after fat absorption is called:",
+            options: ["Serum", "Plasma", "Chyle", "Interstitial fluid"],
+            correctAnswer: "Chyle",
+        },
+        {
+            question: "Which organ of the lymphoid system is essential for the maturation of T-cells and is largest during childhood?",
+            options: ["Spleen", "Tonsils", "Thymus", "Peyer's patches"],
+            correctAnswer: "Thymus",
+        },
+    ],
+},
+{
+    lessonId: "lesson-6-2",
+    questions: [
+        {
+            question: "Where is the spleen located in the body?",
+            options: ["Right side of the abdomen, below the liver", "In the pelvic cavity", "In the left side of the abdomen, between the stomach and diaphragm", "In the center of the chest"],
+            correctAnswer: "In the left side of the abdomen, between the stomach and diaphragm",
+        },
+        {
+            question: "Which of the following is a key function of the spleen related to blood cells?",
+            options: ["Production of all new blood cells in adults", "Destruction of old and abnormal erythrocytes", "Production of plasma proteins", "Absorption of nutrients"],
+            correctAnswer: "Destruction of old and abnormal erythrocytes",
+        },
+        {
+            question: "The cellular material within the spleen, consisting of lymphocytes and macrophages, is called:",
+            options: ["Splenic cortex", "Splenic medulla", "Splenic pulp", "Hilum"],
+            correctAnswer: "Splenic pulp",
+        },
+        {
+            question: "What is the spleen's role in the immune system?",
+            options: ["It produces hormones to fight infection", "It contains T and B lymphocytes that are activated by antigens", "It filters out nutrients from the blood", "It produces digestive enzymes"],
+            correctAnswer: "It contains T and B lymphocytes that are activated by antigens",
+        },
+        {
+            question: "In response to sympathetic stimulation (e.g., during a haemorrhage), what can the spleen do?",
+            options: ["Rapidly release a volume of stored blood into circulation", "Stop producing lymphocytes", "Absorb excess fluid from the blood", "Enlarge to twice its size"],
+            correctAnswer: "Rapidly release a volume of stored blood into circulation",
+        },
+    ],
 }
 ];
-
-    
