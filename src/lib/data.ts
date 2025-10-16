@@ -474,7 +474,5 @@ export const userProgress: UserProgress = {
     'lesson-1-1': 80,
     'lesson-1-3': 60,
     'lesson-5-1': 90,
-    'lesson-5-2': 75,
-    'lesson-5-3': 85,
   },
 };
