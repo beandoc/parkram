@@ -50,9 +50,9 @@ import {
 } from "lucide-react";
 import { modules, user, userProgress } from "@/lib/data";
 import { Icons } from "@/components/icons";
-import AiRecommendations from "@/components/ai-recommendations";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import PerformanceChart from "@/components/performance-chart";
+import StudyRecommendations from "@/components/study-recommendations";
 
 const avatar = PlaceHolderImages.find((img) => img.id === "user-avatar");
 
@@ -239,7 +239,7 @@ export default function DashboardPage() {
             </div>
             <div className="grid gap-4 md:gap-8 lg:grid-cols-2 xl:grid-cols-3">
               <PerformanceChart />
-              <AiRecommendations />
+              <StudyRecommendations />
             </div>
             <Card>
               <CardHeader>
