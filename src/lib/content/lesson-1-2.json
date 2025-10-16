@@ -1,0 +1,74 @@
+{
+    "en": [
+        { "type": "h2", "text": "THE CELL" },
+        { "type": "p", "text": "10. The basic unit of the body is called cell. The cell is the constructive unit with which the human body is built. The human body develops from a single cell called the zygote which results from fusion of ovum (female egg cell) and the spermatozoon (male sex cell). Just as many numbers of bricks may be held in the construction of building so many different numbers of cells are found in the body. Similar cells may be collected together to form special organs and tissues with specific functions." },
+        { "type": "h3", "text": "11. Structure of a Cell:" },
+        { "type": "p", "text": "The cell consists of a small amount of living material called Protoplasm. Protoplasm is transparent jelly like living material that forms the cell. It is surrounded by a membrane called Cell Membrane. The Protoplasm of the cell is further subdivided into Nucleoplasm and Cytoplasm. Nucleoplasm is dense and forms the nucleus that is situated centrally. Cytoplasm is the name given to the protoplasm immediately around the nucleus." },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>Nucleus:</b> It is the largest organelle and is contained within the nuclear envelope.It controls cellular activities and contains genetic information." },
+            { "type": "li", "text": "<b>Nucleolus:</b> Located within the nucleus. It contains deoxyribonucleic acid (DNA)" },
+            { "type": "li", "text": "<b>Mitochondria:</b> Sausage shaped structures in cytoplasm. Related with aerobic respiration and is called the powerhouse of the cell." },
+            { "type": "li", "text": "<b>Golgi bodies:</b> Consists of four to six stacked, flattened, membranous sacs. Its main function is to process, sort and deliver proteins and lipids." },
+            { "type": "li", "text": "<b>Centrosome:</b> Consists of centrioles and plays an important role during cell division" },
+            { "type": "li", "text": [{"type": "p", "text": "<b>Endoplasmic Reticulum</b>"}, {"type": "ul", "items": [{"type": "li", "text":"<b>Smooth endoplasmic Reticulum.</b> Transports substances, stores newly synthesized molecules, detoxify chemicals and releases calcium ions."}, {"type": "li", "text": "<b>Rough endoplasmic Reticulum.</b> It has ribosomes attached to it."}]}] },
+            { "type": "li", "text": "<b>Ribosome:</b> Tiny spheres. They are the sites of protein synthesis." },
+            { "type": "li", "text": "<b>Flagella and cilia:</b> These are cellular projections. When they are few these are called flagella and are usually related with cell motility. When they are numerous and hair like they are called cilia. They usually cause movement of contents in one direction." },
+            { "type": "li", "text": "<b>Lysosome:</b> Spherical structures containing digestive enzymes. It functions in intracellular digestion, digestion of organelles, and digestion of cellular contents." }
+        ]},
+        { "type": "img", "src": "https://picsum.photos/seed/fig2-1/600/400", "alt": "Cell structure", "width": 600, "height": 400, "hint": "human cell diagram" },
+        { "type": "h3", "text": "12. Characteristics of a cell." },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>Irritability-</b> The cell has the ability to detect and respond to changes in its environment." },
+            { "type": "li", "text": "<b>Nutrition-</b> The cell is capable of absorbing fluids and dissolved substances directly through cell membrane. These can be used for growth and repair or for providing heat and energy." },
+            { "type": "li", "text": "<b>Respiration-</b> The cell has the ability to use oxygen for oxidation of nutrients. In the process it produces carbon dioxide, water, heat and energy." },
+            { "type": "li", "text": "<b>Excretion-</b> Cell is able to discharge used and waste material through the cell membrane." },
+            { "type": "li", "text": "<b>Growth and reproduction-</b> The cell has the ability to increase its size and when it reaches the limits of its growth it reproduces by dividing into two similar cells. However, blood cells and nerve cells do not reproduce." },
+            { "type": "li", "text": "<b>Movements-</b> Some cells have the power of movement. This is due to the presence of flagella." }
+        ]},
+        { "type": "h3", "text": "13. Functions of a cell." },
+        { "type": "p", "text": "Due to its structure and characteristics, a cell is able to perform the following functions" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>Ingestion and assimilation-</b> Apart from absorbing fluids and other substances through cell membrane, some cells may also ingest materials specially the harmful ones through phagocytosis. It can also synthesize proteins, lipids and certain other substances like enzymes and hormones with the organic and inorganic elements available to it." },
+            { "type": "li", "text": "<b>Metabolism-</b> Cell can both break down and assimilate nutrients." },
+            { "type": "li", "text": "<b>Growth and repair</b>" },
+            { "type": "li", "text": "<b>Excretion</b>" },
+            { "type": "li", "text": "<b>Irritability and conductivity-</b> Due to this property the cell can perform contraction or conduction of an impulse, which is the key for all body activities." }
+        ]}
+    ],
+    "hi": [
+        { "type": "h2", "text": "कोशिका" },
+        { "type": "p", "text": "10. शरीर की मूल इकाई को कोशिका कहा जाता है। कोशिका वह रचनात्मक इकाई है जिससे मानव शरीर का निर्माण होता है। मानव शरीर एक एकल कोशिका से विकसित होता है जिसे युग्मनज कहा जाता है जो डिंब (मादा ডিম্বাণু) और शुक्राणु (पुरुष यौन कोशिका) के संलयन के परिणामस्वरूप होता है। जिस तरह इमारत के निर्माण में कई ईंटें लग सकती हैं, उसी तरह शरीर में कई अलग-अलग संख्या में कोशिकाएं पाई जाती हैं। समान कोशिकाओं को एक साथ इकट्ठा करके विशेष अंगों और ऊतकों का निर्माण किया जा सकता है जिनके विशिष्ट कार्य होते हैं।" },
+        { "type": "h3", "text": "11. एक कोशिका की संरचना:" },
+        { "type": "p", "text": "कोशिका में थोड़ी मात्रा में जीवित पदार्थ होता है जिसे प्रोटोप्लाज्म कहा जाता है। प्रोटोप्लाज्म पारदर्शी जेली जैसा जीवित पदार्थ है जो कोशिका बनाता है। यह एक झिल्ली से घिरा होता है जिसे कोशिका झिल्ली कहा जाता है। कोशिका के प्रोटोप्लाज्म को आगे न्यूक्लियोप्लाज्म और साइटोप्लाज्म में उप-विभाजित किया गया है। न्यूक्लियोप्लाज्म सघन होता है और केंद्र में स्थित नाभिक बनाता है। साइटोप्लाज्म नाभिक के तुरंत चारों ओर के प्रोटोप्लाज्म को दिया गया नाम है।" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>नाभिक:</b> यह सबसे बड़ा अंग है और परमाणु आवरण के भीतर निहित है। यह सेलुलर गतिविधियों को नियंत्रित करता है और इसमें आनुवंशिक जानकारी होती है।" },
+            { "type": "li", "text": "<b>केंद्रिका:</b> नाभिक के भीतर स्थित है। इसमें डीऑक्सीराइबोन्यूक्लिक एसिड (डीएनए) होता है" },
+            { "type": "li", "text": "<b>माइटोकॉन्ड्रिया:</b> साइटोप्लाज्म में सॉसेज के आकार की संरचनाएं। एरोबिक श्वसन से संबंधित और इसे कोशिका का पावरहाउस कहा जाता है।" },
+            { "type": "li", "text": "<b>गॉल्जी बॉडीज:</b> इसमें चार से छह स्टैक्ड, चपटे, झिल्लीदार थैली होते हैं। इसका मुख्य कार्य प्रोटीन और लिपिड को संसाधित करना, छांटना और वितरित करना है।" },
+            { "type": "li", "text": "<b>सेंट्रोसोम:</b> इसमें सेंट्रीओल होते हैं और कोशिका विभाजन के दौरान एक महत्वपूर्ण भूमिका निभाते हैं" },
+            { "type": "li", "text": [{"type": "p", "text": "<b>एंडोप्लाज्मिक रेटिकुलम</b>"}, {"type": "ul", "items": [{"type": "li", "text": "<b>चिकना एंडोप्लाज्मिक रेटिकुलम।</b> पदार्थों का परिवहन करता है, नए संश्लेषित अणुओं को संग्रहीत करता है, रसायनों को विषहरण करता है और कैल्शियम आयनों को छोड़ता है।"}, {"type": "li", "text": "<b>खुरदरा एंडोप्लाज्मिक रेटिकुलम।</b> इसमें राइबोसोम जुड़े होते हैं।"}]}] },
+            { "type": "li", "text": "<b>राइबोसोम:</b> छोटे गोले। वे प्रोटीन संश्लेषण के स्थल हैं।" },
+            { "type": "li", "text": "<b>फ्लैगेला और सिलिया:</b> ये सेलुलर अनुमान हैं। जब वे कुछ होते हैं तो उन्हें फ्लैगेला कहा जाता है और आमतौर पर कोशिका की गतिशीलता से संबंधित होते हैं। जब वे कई और बालों की तरह होते हैं तो उन्हें सिलिया कहा जाता है। वे आमतौर पर सामग्री को एक दिशा में ले जाने का कारण बनते हैं।" },
+            { "type": "li", "text": "<b>लाइसोसोम:</b> पाचन एंजाइम युक्त गोलाकार संरचनाएं। यह इंट्रासेल्युलर पाचन, ऑर्गेनेल के पाचन और सेलुलर सामग्री के पाचन में कार्य करता है।" }
+        ]},
+        { "type": "img", "src": "https://picsum.photos/seed/fig2-1/600/400", "alt": "Cell structure", "width": 600, "height": 400, "hint": "human cell diagram" },
+        { "type": "h3", "text": "12. एक कोशिका की विशेषताएं।" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>चिड़चिड़ापन-</b> कोशिका में अपने वातावरण में होने वाले परिवर्तनों का पता लगाने और उन पर प्रतिक्रिया करने की क्षमता होती है।" },
+            { "type": "li", "text": "<b>पोषण-</b> कोशिका सीधे कोशिका झिल्ली के माध्यम से तरल पदार्थ और घुले हुए पदार्थों को अवशोषित करने में सक्षम है। इनका उपयोग वृद्धि और मरम्मत के लिए या गर्मी और ऊर्जा प्रदान करने के लिए किया जा सकता है।" },
+            { "type": "li", "text": "<b>श्वसन-</b> कोशिका में पोषक तत्वों के ऑक्सीकरण के लिए ऑक्सीजन का उपयोग करने की क्षमता होती है। इस प्रक्रिया में यह कार्बन डाइऑक्साइड, पानी, गर्मी और ऊर्जा का उत्पादन करती है।" },
+            { "type": "li", "text": "<b>उत्सर्जन-</b> कोशिका झिल्ली के माध्यम से उपयोग किए गए और अपशिष्ट पदार्थों को बाहर निकालने में सक्षम है।" },
+            { "type": "li", "text": "<b>वृद्धि और प्रजनन-</b> कोशिका में अपने आकार को बढ़ाने की क्षमता होती है और जब यह अपनी वृद्धि की सीमा तक पहुँच जाती है तो यह दो समान कोशिकाओं में विभाजित होकर प्रजनन करती है। हालांकि, रक्त कोशिकाएं और तंत्रिका कोशिकाएं प्रजनन नहीं करती हैं।" },
+            { "type": "li", "text": "<b>गति-</b> कुछ कोशिकाओं में गति करने की शक्ति होती है। यह फ्लैगेला की उपस्थिति के कारण होता है।" }
+        ]},
+        { "type": "h3", "text": "13. एक कोशिका के कार्य।" },
+        { "type": "p", "text": "इसकी संरचना और विशेषताओं के कारण, एक कोशिका निम्नलिखित कार्य करने में सक्षम है" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>अंतर्ग्रहण और आत्मसात-</b> कोशिका झिल्ली के माध्यम से तरल पदार्थ और अन्य पदार्थों को अवशोषित करने के अलावा, कुछ कोशिकाएं फागोसाइटोसिस के माध्यम से विशेष रूप से हानिकारक पदार्थों को भी निगल सकती हैं। यह उपलब्ध कार्बनिक और अकार्बनिक तत्वों के साथ प्रोटीन, लिपिड और एंजाइम और हार्मोन जैसे कुछ अन्य पदार्थों को भी संश्लेषित कर सकती है।" },
+            { "type": "li", "text": "<b>चयापचय-</b> कोशिका पोषक तत्वों को तोड़ सकती है और आत्मसात कर सकती है।" },
+            { "type": "li", "text": "<b>वृद्धि और मरम्मत</b>" },
+            { "type": "li", "text": "<b>उत्सर्जन</b>" },
+            { "type": "li", "text": "<b>चिड़चिड़ापन और चालकता-</b> इस गुण के कारण कोशिका संकुचन या आवेग का संचालन कर सकती है, जो शरीर की सभी गतिविधियों के लिए महत्वपूर्ण है।" }
+        ]}
+    ]
+}

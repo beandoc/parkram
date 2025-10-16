@@ -1,10 +1,10 @@
 
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { notFound, useParams, useRouter } from 'next/navigation';
-import { quizzes } from '@/lib/quiz-data';
 import { modules } from '@/lib/data';
+import type { Quiz, QuizQuestion } from '@/lib/quiz-data';
 import { Button } from '@/components/ui/button';
 import {
   Card,
@@ -19,19 +19,48 @@ import {
   RadioGroupItem,
 } from '@/components/ui/radio-group';
 import { Label } from '@/components/ui/label';
-import { CheckCircle, XCircle } from 'lucide-react';
+import { CheckCircle, XCircle, Loader2 } from 'lucide-react';
 
 export default function QuizPage() {
   const params = useParams();
   const router = useRouter();
   const lessonId = params.lessonId as string;
+
+  const [quiz, setQuiz] = useState<Quiz | null>(null);
+  const [loading, setLoading] = useState(true);
   
-  const quiz = quizzes.find((q) => q.lessonId === lessonId);
   const lesson = modules.flatMap((m) => m.lessons).find((l) => l.id === lessonId);
 
   const [answers, setAnswers] = useState<Record<number, string>>({});
   const [submitted, setSubmitted] = useState(false);
   const [score, setScore] = useState(0);
+
+  useEffect(() => {
+    const fetchQuiz = async () => {
+      try {
+        const quizData = await import(`@/lib/quizzes/${lessonId}.json`);
+        setQuiz(quizData.default);
+      } catch (error) {
+        console.error("Failed to load quiz data", error);
+        setQuiz(null); // Or handle as a "not found" case
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    if (lessonId) {
+      fetchQuiz();
+    }
+  }, [lessonId]);
+
+
+  if (loading) {
+    return (
+      <div className="flex justify-center items-center h-64">
+        <Loader2 className="h-8 w-8 animate-spin" />
+      </div>
+    );
+  }
 
   if (!quiz || !lesson) {
     notFound();

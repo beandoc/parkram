@@ -1,0 +1,32 @@
+{
+  "default": {
+    "lessonId": "lesson-1-3",
+    "questions": [
+      {
+        "question": "A group of cells having the same structure and function is called:",
+        "options": ["Organ", "System", "Tissue", "Organism"],
+        "correctAnswer": "Tissue"
+      },
+      {
+        "question": "Which of the following is NOT one of the four main types of tissues?",
+        "options": ["Epithelial Tissue", "Connective Tissue", "Skeletal Tissue", "Muscular Tissue"],
+        "correctAnswer": "Skeletal Tissue"
+      },
+      {
+        "question": "Which type of connective tissue attaches muscle to bone?",
+        "options": ["Ligament", "Tendon", "Fascia", "Cartilage"],
+        "correctAnswer": "Tendon"
+      },
+      {
+        "question": "Which muscle type is found only in the heart?",
+        "options": ["Voluntary Muscle", "Smooth Muscle", "Skeletal Muscle", "Cardiac Muscle"],
+        "correctAnswer": "Cardiac Muscle"
+      },
+      {
+        "question": "What are the supporting cells present in the nervous system called?",
+        "options": ["Neurons", "Axons", "Dendrites", "Neuroglia"],
+        "correctAnswer": "Neuroglia"
+      }
+    ]
+  }
+}

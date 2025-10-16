@@ -1,0 +1,150 @@
+{
+    "en": [
+        { "type": "h2", "text": "THE TISSUES OF THE BODY" },
+        { "type": "p", "text": "14. Tissue is a group of cells having same structure and function. The cells are bound together by a cement substance called intercellular substance (matrix)." },
+        { "type": "h3", "text": "15. In the body there are four main types of tissues: -" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "Epithelial Tissue" },
+            { "type": "li", "text": "Connective Tissue" },
+            { "type": "li", "text": "Muscular Tissue" },
+            { "type": "li", "text": "Nervous Tissue" }
+        ]},
+        { "type": "img", "src": "https://picsum.photos/seed/fig3-1/600/300", "alt": "Types of tissues", "width": 600, "height": 300, "hint": "tissue types anatomy" },
+        { "type": "h3", "text": "16. Epithelial Tissue:" },
+        { "type": "p", "text": "The main function of the epithelial tissue is" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "Protection" },
+            { "type": "li", "text": "Secretion" },
+            { "type": "li", "text": "Absorption" }
+        ]},
+        { "type": "p", "text": "17. These tissues are found in the mucous membrane and skin covering the body, the lining of hollow organs, tubular organs, blood vessels and air cells. All epithelial cells lie on a homogenous substance called basement membrane, and are cemented together by an intercellular material. There are two main types of epithelial tissues i.e. covering and lining epithelium and glandular epithelium." },
+        { "type": "h4", "text": "a. Covering and lining epithelium:-" },
+        { "type": "p", "text": "The arrangement of this epithelium is according to its location and function. Where the function is only filtration and absorption, only single layer is required and this is called simple epithelium. Where there is constant wear and tear, the epithelial cells are arranged in several layers, which is stratified or compound epithelium. Covering and lining epithelium can also be classified according to shape of the cells that is Squamous, cuboidal and columnar epithelium." },
+        { "type": "h5", "text": "(i) Simple epithelium:-" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>Simple Squamous epithelium:-</b> This consists of single layer of flat, scale like cells. It lines the heart, blood vessels, wall of the capillaries, intestine etc. It is highly adapted for diffusion, osmosis and filtration." },
+            { "type": "li", "text": "<b>Simple cuboidal epithelium:-</b> It performs functions of secretion of many substances like mucus, perspiration and enzymes and absorption of fluids or other substances by cells." },
+            { "type": "li", "text": "<b>Simple columnar epithelium:-</b> Cells are rectangular in shape. It may be ciliated or nonciliated." }
+        ]},
+        { "type": "h5", "text": "(ii) Stratified epithelium:-" },
+        { "type": "p", "text": "It is stronger and can protect underlying tissues." },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>Stratified Squamous epithelium:-</b> In the superficial layer of this type of epithelium the cells are flat and are constantly replaced as the basal cells continuously divide. The deep cells vary from cuboidal to columnar. It can be keratinized where the keratin is deposited in the surface cells. It may also be non-keratinized. The keratin waterproofs the tissues and makes it resistant to friction. It is found in the eyes, skin, oesophagus, hair and nails etc." },
+            { "type": "li", "text": "<b>Transitional epithelium:-</b> It is composed of pear shaped cells which gives appearance like cuboidal epithelium when relaxed and squamous shaped when stretched. They line the hollow structures that are subjected to expansion from within, like urinary bladder." }
+        ]},
+        { "type": "img", "src": "https://picsum.photos/seed/fig3-2/600/400", "alt": "Columnar Ciliated Columnar Epithelium", "width": 600, "height": 400, "hint": "columnar epithelium" },
+        { "type": "h5", "text": "(iii) Glandular epithelium:-" },
+        { "type": "p", "text": "Its main function is secretion. These are divided into two" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>Exocrine glands:-</b> These secrete their products through a duct. The secretions of exocrine glands are perspiration, oil, wax and digestive enzymes." },
+            { "type": "li", "text": "<b>Endocrine glands:-</b> They are ductless glands and secrete substances called hormones." }
+        ]},
+        { "type": "h3", "text": "18. Connective tissues:" },
+        { "type": "p", "text": "The main functions of connective tissues are" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "Binding and strengthening" },
+            { "type": "li", "text": "Protection and insulation" },
+            { "type": "li", "text": "Providing transport" },
+            { "type": "li", "text": "Energy store" }
+        ]},
+        { "type": "p", "text": "19. The connective tissues have ground substances and some fibers outside their cells, which is called matrix. The connective tissues are of following types: -" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>Areolar Connective Tissue:</b> -These cells are loosely arranged. It is found in subcutaneous layer of skin, dermis of skin, mucous membrane, blood vessels, nerves and around body organs. It provides strength, support and elasticity." },
+            { "type": "li", "text": "<b>Adipose Connective Tissue:</b> -This tissue contains fat globules in its matrix. It is found under the skin and around the organs and joints. It forms the food reserve of the body, which the body can use in times of need. It is a bad conductor of heat; therefore it conserves body heat. It protects delicate organs and keeps them in place." },
+            { "type": "li", "text": "<b>Elastic Connective Tissue:</b> It has network of elastic fibers in its matrix. It is found in those structures of the body where elasticity is required like lungs and air passages." },
+            { "type": "li", "text": "<b>Fibrous Connective Tissue:</b> It consists of white densely packed bundles of collagen fibers in its matrix. It is very tough and strong. This type of tissue forms the ligament, fascia, sheaths and tendons. Ligament attaches bone to bone; tendon attaches muscle to bone. Fascia is a rough layer under the skin. Sheath is the fibrous covering of muscles." },
+            { "type": "li", "text": "<b>Cartilage:</b> It is a special form of connective tissue. It is tough, firm, and flexible. It forms the framework of outer ear, parts of nose, air passage and also covers the ends of the bones. It makes the ends of the bones smooth and regular so that free movements are possible. The cells of the cartilage are known as chondrocytes and its matrix contains collagen and elastic fibres." },
+            { "type": "li", "text": "<b>Bone:</b> It is a special form of connective tissue in which matrix contains collagen fibres and salts of calcium and phosphorous. Its cells are known as osteocytes. The presence of mineral salts gives rigidity to the bone. It is the hardest tissue in the body. It is of two types cancellous and compact." },
+            { "type": "li", "text": "<b>Blood:</b> It is fluid connective tissue and is contained within blood vessels." },
+            { "type": "li", "text": "<b>Lymphoid Tissue:</b> It is found in small amounts in almost all parts of the body. Lymph nodules and lymphatic organs are made up of this tissue. Their primary function is protection of the body by destroying dead cells and bacteria." }
+        ]},
+        { "type": "img", "src": "https://picsum.photos/seed/fig3-3/600/400", "alt": "Connective tissues", "width": 600, "height": 400, "hint": "connective tissue types" },
+        { "type": "h3", "text": "20. Muscular Tissue:" },
+        { "type": "p", "text": "The main flesh of the body is formed by muscular tissue. The special characteristics of this tissue are contractility and elasticity. These properties give the power of responding to stimuli by changing its shape. The muscular tissue is composed of cylindrical fibers that correspond to the cells of other tissues. These are bound together into little bundles of fiber by a form of connective tissue, which contains a highly specialized contractile element. Muscular tissue is classified according to its function into :-" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>Voluntary Muscle (striated) -</b> It is under conscious control and found in the muscles attached to the skeleton. These are also called skeletal muscles." },
+            { "type": "li", "text": "<b>Involuntary Muscle (plain) -</b> Also called as smooth or non striated muscles. These are not under conscious control and are controlled by autonomic nervous system. They are present in various internal organs." },
+            { "type": "li", "text": "<b>Cardiac Muscle-</b> It is a special type of muscle found only in the heart. Microscopically it is like striated muscle fibers but it is not under voluntary control." }
+        ]},
+        { "type": "h3", "text": "21. Nervous Tissue:" },
+        { "type": "p", "text": "It is a special tissue, which forms the nervous system. i.e. brain and other parts which control all the functions of the body. It consists of two types of cells as under" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>Nerve Cells: -</b> It is small-specialized cell. The general structure is the same as of any ordinary cell. It has a cell body and branched short processes called dendrites, which convey stimulus to the cell body. It also has a long process, which is covered by myelin sheath giving it whitish appearance. It is called axon and it conveys impulse away from the cell body. Nerve cells are also called Neurons." },
+            { "type": "li", "text": "<b>Neuroglia-</b> These are supporting cells present in the nervous system." }
+        ]}
+    ],
+    "hi": [
+        { "type": "h2", "text": "शरीर के ऊतक" },
+        { "type": "p", "text": "14. ऊतक समान संरचना और कार्य वाली कोशिकाओं का एक समूह है। कोशिकाएं एक सीमेंट पदार्थ द्वारा एक साथ बंधी होती हैं जिसे अंतरकोशिकीय पदार्थ (मैट्रिक्स) कहा जाता है।" },
+        { "type": "h3", "text": "15. शरीर में चार मुख्य प्रकार के ऊतक होते हैं: -" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "उपकला ऊतक" },
+            { "type": "li", "text": "संयोजी ऊतक" },
+            { "type": "li", "text": "मांसपेशी ऊतक" },
+            { "type": "li", "text": "तंत्रिका ऊतक" }
+        ]},
+        { "type": "img", "src": "https://picsum.photos/seed/fig3-1/600/300", "alt": "Types of tissues", "width": 600, "height": 300, "hint": "tissue types anatomy" },
+        { "type": "h3", "text": "16. उपकला ऊतक:" },
+        { "type": "p", "text": "उपकला ऊतक का मुख्य कार्य है" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "सुरक्षा" },
+            { "type": "li", "text": "स्राव" },
+            { "type": "li", "text": "अवशोषण" }
+        ]},
+        { "type": "p", "text": "17. ये ऊतक श्लेष्म झिल्ली और शरीर को ढकने वाली त्वचा, खोखले अंगों, ट्यूबलर अंगों, रक्त वाहिकाओं और वायु कोशिकाओं की परत में पाए जाते हैं। सभी उपकला कोशिकाएं आधार झिल्ली नामक एक सजातीय पदार्थ पर स्थित होती हैं, और एक अंतरकोशिकीय सामग्री द्वारा एक साथ सीमेंटेड होती हैं। उपकला ऊतक दो मुख्य प्रकार के होते हैं अर्थात कवरिंग और लाइनिंग उपकला और ग्रंथियों संबंधी उपकला।" },
+        { "type": "h4", "text": "a. कवरिंग और लाइनिंग उपकला:-" },
+        { "type": "p", "text": "इस उपकला की व्यवस्था इसके स्थान और कार्य के अनुसार होती है। जहां कार्य केवल निस्पंदन और अवशोषण है, केवल एकल परत की आवश्यकता होती है और इसे सरल उपकला कहा जाता है। जहां निरंतर टूट-फूट होती है, वहां उपकला कोशिकाएं कई परतों में व्यवस्थित होती हैं, जो स्तरीकृत या यौगिक उपकला है। कवरिंग और लाइनिंग उपकला को कोशिकाओं के आकार के अनुसार भी वर्गीकृत किया जा सकता है जो स्क्वैमस, क्यूबोइडल और कॉलमर उपकला है।" },
+        { "type": "h5", "text": "(i) सरल उपकला:-" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>सरल स्क्वैमस उपकला:-</b> इसमें चपटी, पपड़ी जैसी कोशिकाओं की एक परत होती है। यह हृदय, रक्त वाहिकाओं, केशिकाओं की दीवार, आंत आदि को रेखांकित करती है। यह प्रसार, परासरण और निस्पंदन के लिए अत्यधिक अनुकूलित है।" },
+            { "type": "li", "text": "<b>सरल क्यूबोइडल उपकला:-</b> यह बलगम, पसीना और एंजाइम जैसे कई पदार्थों के स्राव और कोशिकाओं द्वारा तरल पदार्थ या अन्य पदार्थों के अवशोषण के कार्य करता है।" },
+            { "type": "li", "text": "<b>सरल कॉलमर उपकला:-</b> कोशिकाएं आकार में आयताकार होती हैं। यह सिलिअटेड या नॉनसिलिएटेड हो सकती है।" }
+        ]},
+        { "type": "h5", "text": "(ii) स्तरीकृत उपकला:-" },
+        { "type": "p", "text": "यह मजबूत है और अंतर्निहित ऊतकों की रक्षा कर सकता है।" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>स्तरीकृत स्क्वैमस उपकला:-</b> इस प्रकार की उपकला की सतही परत में कोशिकाएं चपटी होती हैं और लगातार प्रतिस्थापित होती रहती हैं क्योंकि आधारीय कोशिकाएं लगातार विभाजित होती रहती हैं। गहरी कोशिकाएं क्यूबोइडल से लेकर कॉलमर तक भिन्न होती हैं। यह केराटिनाइज्ड हो सकती है जहां केराटिन सतह कोशिकाओं में जमा होता है। यह नॉन-केराटिनाइज्ड भी हो सकती है। केराटिन ऊतकों को जलरोधक बनाता है और इसे घर्षण के प्रतिरोधी बनाता है। यह आंखों, त्वचा, अन्नप्रणाली, बाल और नाखून आदि में पाया जाता है।" },
+            { "type": "li", "text": "<b>संक्रमणकालीन उपकला:-</b> यह नाशपाती के आकार की कोशिकाओं से बना होता है जो आराम करने पर क्यूबोइडल उपकला जैसा दिखता है और खिंचने पर स्क्वैमस आकार का होता है। वे खोखले संरचनाओं को रेखांकित करते हैं जो अंदर से विस्तार के अधीन हैं, जैसे मूत्राशय।" }
+        ]},
+        { "type": "img", "src": "https://picsum.photos/seed/fig3-2/600/400", "alt": "Columnar Ciliated Columnar Epithelium", "width": 600, "height": 400, "hint": "columnar epithelium" },
+        { "type": "h5", "text": "(iii) ग्रंथियों संबंधी उपकला:-" },
+        { "type": "p", "text": "इसका मुख्य कार्य स्राव है। इन्हें दो भागों में बांटा गया है" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>बहिःस्रावी ग्रंथियां:-</b> ये अपने उत्पादों को एक वाहिनी के माध्यम से स्रावित करती हैं। बहिःस्रावी ग्रंथियों के स्राव पसीना, तेल, मोम और पाचन एंजाइम हैं।" },
+            { "type": "li", "text": "<b>अंतःस्रावी ग्रंथियां:-</b> ये वाहिनीहीन ग्रंथियां हैं और हार्मोन नामक पदार्थ स्रावित करती हैं।" }
+        ]},
+        { "type": "h3", "text": "18. संयोजी ऊतक:" },
+        { "type": "p", "text": "संयोजी ऊतकों के मुख्य कार्य हैं" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "बंधन और मजबूती" },
+            { "type": "li", "text": "सुरक्षा और इन्सुलेशन" },
+            { "type": "li", "text": "परिवहन प्रदान करना" },
+            { "type": "li", "text": "ऊर्जा भंडार" }
+        ]},
+        { "type": "p", "text": "19. संयोजी ऊतकों में जमीनी पदार्थ और उनकी कोशिकाओं के बाहर कुछ फाइबर होते हैं, जिसे मैट्रिक्स कहा जाता है। संयोजी ऊतक निम्नलिखित प्रकार के होते हैं: -" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>एरिओलर संयोजी ऊतक:</b> -ये कोशिकाएं शिथिल रूप से व्यवस्थित होती हैं। यह त्वचा की चमड़े के नीचे की परत, त्वचा के डर्मिस, श्लेष्म झिल्ली, रक्त वाहिकाओं, नसों और शरीर के अंगों के आसपास पाया जाता है। यह शक्ति, समर्थन और लोच प्रदान करता है।" },
+            { "type": "li", "text": "<b>वसा ऊतक:</b> -इस ऊतक में इसके मैट्रिक्स में वसा ग्लोब्यूल्स होते हैं। यह त्वचा के नीचे और अंगों और जोड़ों के आसपास पाया जाता है। यह शरीर का खाद्य भंडार बनाता है, जिसका उपयोग शरीर जरूरत के समय कर सकता है। यह गर्मी का एक बुरा संवाहक है; इसलिए यह शरीर की गर्मी को संरक्षित करता है। यह नाजुक अंगों की रक्षा करता है और उन्हें जगह पर रखता है।" },
+            { "type": "li", "text": "<b>लोचदार संयोजी ऊतक:</b> इसके मैट्रिक्स में लोचदार फाइबर का नेटवर्क होता है। यह शरीर की उन संरचनाओं में पाया जाता है जहां फेफड़ों और वायु मार्गों जैसी लोच की आवश्यकता होती है।" },
+            { "type": "li", "text": "<b>रेशेदार संयोजी ऊतक:</b> इसमें इसके मैट्रिक्स में कोलेजन फाइबर के सफेद घने पैक बंडल होते हैं। यह बहुत सख्त और मजबूत होता है। इस प्रकार का ऊतक लिगामेंट, फासिआ, शीथ और टेंडन बनाता है। लिगामेंट हड्डी को हड्डी से जोड़ता है; टेंडन मांसपेशियों को हड्डी से जोड़ता है। फासिआ त्वचा के नीचे एक खुरदरी परत है। शीथ मांसपेशियों का रेशेदार आवरण है।" },
+            { "type": "li", "text": "<b>उपास्थि:</b> यह संयोजी ऊतक का एक विशेष रूप है। यह सख्त, दृढ़ और लचीला होता है। यह बाहरी कान, नाक के कुछ हिस्सों, वायु मार्ग का ढांचा बनाता है और हड्डियों के सिरों को भी ढकता है। यह हड्डियों के सिरों को चिकना और नियमित बनाता है ताकि मुक्त हरकतें संभव हो सकें। उपास्थि की कोशिकाओं को चोंड्रोसाइट्स के रूप में जाना जाता है और इसके मैट्रिक्स में कोलेजन और लोचदार फाइबर होते हैं।" },
+            { "type": "li", "text": "<b>हड्डी:</b> यह संयोजी ऊतक का एक विशेष रूप है जिसमें मैट्रिक्स में कोलेजन फाइबर और कैल्शियम और फास्फोरस के लवण होते हैं। इसकी कोशिकाओं को ओस्टियोसाइट्स के रूप में जाना जाता है। खनिज लवणों की उपस्थिति हड्डी को कठोरता प्रदान करती है। यह शरीर का सबसे कठोर ऊतक है। यह दो प्रकार का होता है कैंसलस और कॉम्पैक्ट।" },
+            { "type": "li", "text": "<b>रक्त:</b> यह तरल संयोजी ऊतक है और रक्त वाहिकाओं के भीतर निहित है।" },
+            { "type": "li", "text": "<b>लिम्फोइड ऊतक:</b> यह शरीर के लगभग सभी भागों में थोड़ी मात्रा में पाया जाता है। लिम्फ नोड्यूल और लसीका अंग इस ऊतक से बने होते हैं। उनका प्राथमिक कार्य मृत कोशिकाओं और जीवाणुओं को नष्ट करके शरीर की रक्षा करना है।" }
+        ]},
+        { "type": "img", "src": "https://picsum.photos/seed/fig3-3/600/400", "alt": "Connective tissues", "width": 600, "height": 400, "hint": "connective tissue types" },
+        { "type": "h3", "text": "20. मांसपेशी ऊतक:" },
+        { "type": "p", "text": "शरीर का मुख्य मांस मांसपेशी ऊतक द्वारा बनता है। इस ऊतक की विशेष विशेषताएं सिकुड़न और लोच हैं। ये गुण अपनी आकृति बदलकर उत्तेजनाओं पर प्रतिक्रिया करने की शक्ति देते हैं। मांसपेशी ऊतक बेलनाकार फाइबर से बना होता है जो अन्य ऊतकों की कोशिकाओं के अनुरूप होता है। ये एक प्रकार के संयोजी ऊतक द्वारा फाइबर के छोटे बंडलों में एक साथ बंधे होते हैं, जिसमें एक अत्यधिक विशिष्ट सिकुड़ा हुआ तत्व होता है। मांसपेशी ऊतक को इसके कार्य के अनुसार वर्गीकृत किया गया है: -" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>स्वैच्छिक मांसपेशी (धारीदार) -</b> यह सचेत नियंत्रण में है और कंकाल से जुड़ी मांसपेशियों में पाई जाती है। इन्हें कंकाल की मांसपेशियां भी कहा जाता है।" },
+            { "type": "li", "text": "<b>अनैच्छिक मांसपेशी (सादा) -</b> इसे चिकनी या गैर धारीदार मांसपेशियां भी कहा जाता है। ये सचेत नियंत्रण में नहीं हैं और स्वायत्त तंत्रिका तंत्र द्वारा नियंत्रित होती हैं। वे विभिन्न आंतरिक अंगों में मौजूद हैं।" },
+            { "type": "li", "text": "<b>कार्डियक मांसपेशी-</b> यह एक विशेष प्रकार की मांसपेशी है जो केवल हृदय में पाई जाती है। सूक्ष्म रूप से यह धारीदार मांसपेशी फाइबर की तरह है लेकिन यह स्वैच्छिक नियंत्रण में नहीं है।" }
+        ]},
+        { "type": "h3", "text": "21. तंत्रिका ऊतक:" },
+        { "type": "p", "text": "यह एक विशेष ऊतक है, जो तंत्रिका तंत्र बनाता है। यानी मस्तिष्क और अन्य भाग जो शरीर के सभी कार्यों को नियंत्रित करते हैं। इसमें दो प्रकार की कोशिकाएं होती हैं जैसा कि नीचे दिया गया है" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "<b>तंत्रिका कोशिकाएं: -</b> यह छोटी-विशेष कोशिका है। सामान्य संरचना किसी भी साधारण कोशिका के समान है। इसमें एक कोशिका शरीर और शाखित छोटी प्रक्रियाएं होती हैं जिन्हें डेन्ड्राइट कहा जाता है, जो उत्तेजना को कोशिका शरीर तक पहुंचाती हैं। इसमें एक लंबी प्रक्रिया भी होती है, जो माइलिन शीथ से ढकी होती है जो इसे सफेद रंग देती है। इसे एक्सोन कहा जाता है और यह आवेग को कोशिका शरीर से दूर पहुंचाता है। तंत्रिका कोशिकाओं को न्यूरॉन्स भी कहा जाता है।" },
+            { "type": "li", "text": "<b>न्यूरोग्लिया-</b> ये तंत्रिका तंत्र में मौजूद सहायक कोशिकाएं हैं।" }
+        ]}
+    ]
+}

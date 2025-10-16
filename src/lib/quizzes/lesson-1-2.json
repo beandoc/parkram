@@ -1,0 +1,32 @@
+{
+  "default": {
+    "lessonId": "lesson-1-2",
+    "questions": [
+      {
+        "question": "What is the basic constructive unit of the human body?",
+        "options": ["Tissue", "Organ", "Cell", "System"],
+        "correctAnswer": "Cell"
+      },
+      {
+        "question": "Which organelle is known as the 'powerhouse of the cell'?",
+        "options": ["Nucleus", "Ribosome", "Mitochondria", "Golgi bodies"],
+        "correctAnswer": "Mitochondria"
+      },
+      {
+        "question": "What is the primary function of Ribosomes?",
+        "options": ["Energy production", "Protein synthesis", "Waste disposal", "Cell division"],
+        "correctAnswer": "Protein synthesis"
+      },
+      {
+        "question": "The ability of a cell to detect and respond to changes in its environment is called:",
+        "options": ["Nutrition", "Respiration", "Irritability", "Excretion"],
+        "correctAnswer": "Irritability"
+      },
+       {
+        "question": "Which part of the cell contains the genetic information (DNA)?",
+        "options": ["Cytoplasm", "Cell Membrane", "Mitochondria", "Nucleus"],
+        "correctAnswer": "Nucleus"
+      }
+    ]
+  }
+}

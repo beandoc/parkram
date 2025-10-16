@@ -1,0 +1,160 @@
+{
+  "en": [
+    { "type": "h2", "text": "Introduction to Anatomy and Physiology: Anatomical Terms and Planes" },
+    { "type": "p", "text": "1. The Human body is a very complicated machine, which consists of a large number of specialized parts. Detailed knowledge of body structure and body functions are essential for Nursing Assistants, for giving treatment to the sick and wounded." },
+    { "type": "p", "text": "2. Knowledge about the human body can be gained from various angles. One of them is detailed study of structure or construction of the body. The science that deals with the gross structure of the body is called Anatomy. It includes various parts of body, describes their exact situation and how they are related to other parts. In simple words it deals with the material with which the body is built and how this material is arranged to form the whole body." },
+    { "type": "p", "text": "3. The second important angle from which the body can be studied is to know about the function of various parts of the body. The science that tells us about the function of various parts is called Physiology. It tells us about the function or activity of each part individually and also in relation to each other." },
+    { "type": "p", "text": "4. Composition of Human Body: - The body of an average young adult male who weighs 65 kilograms is composed of liquids and solids as follows. (Average density of body is considered equivalent to that of water so that 1 Kg of body weight = 1 litre of water)." },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>Liquids:</b> - It comprises 60% of the body weight, which is about 39 litres. This total body water is divided into two major compartments, the intracellular fluid which is inside the cell and which comprises 40% of body weight (about 26 Litre) and the extra cellular fluid which comprises about 20% of the body weight (about 13 litres). The extra cellular fluid is further divided into two compartments. The interstitial fluid, which surrounds and bathes the tissues, comprises 15% of the body weight (equal to 9.5 litres) and the blood plasma which is contained within the circulatory system comprises 5% of the body weight (equals 3.5 litre). The lymphatic fluid is part of the plasma, which has been filtered and is contained within the lymphatic system." },
+      { "type": "li", "text": [
+        { "type": "p", "text": "<b>Solids:</b> - Solids contribute 40% of the body weight as follows: -" },
+        { "type": "ul", "items": [
+          { "type": "li", "text": "Proteins 17.5%" },
+          { "type": "li", "text": "Fat 15%" },
+          { "type": "li", "text": "Carbohydrates 1%" },
+          { "type": "li", "text": "Minerals 6.5%" }
+        ]}
+      ]}
+    ]},
+    { "type": "h3", "text": "5. Organs and Systems" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>Organ:</b> - A functional unit consisting of two or more different types of tissues, which performs some special function, is called an organ like liver, spleen, kidney, ear, nose, etc." },
+      { "type": "li", "text": [
+        {"type": "p", "text": "<b>System:</b> - A system is an arrangement of organs that are associated in performing a particular function of the body like digestion, excretion, etc. The human body has following systems"},
+        {"type": "ul", "items": [
+          { "type": "li", "text": "Skeletal System: It consists of bones and joints of the body." },
+          { "type": "li", "text": "Muscular System: It consists of voluntary, involuntary and cardiac muscles of the body. Their function is to produce movements." },
+          { "type": "li", "text": "Respiratory System: It consists of lungs and air passage. This system is meant to supply oxygen to the body and remove carbon-di-oxide from the body." },
+          { "type": "li", "text": "Nervous System: It consists of brain, spinal cord, and nerves. This system controls all the functions of the body." },
+          { "type": "li", "text": "Circulatory System: It consists of heart, blood vessels, and blood." },
+          { "type": "li", "text": "Excretory System: It consists of various organs like kidney, urinary bladder etc that help in getting rid of the waste products." },
+          { "type": "li", "text": "Endocrine System: It consists of ductless glands. The secretion of these glands is called hormone. Hormones are very essential for normal functioning of the body." },
+          { "type": "li", "text": "Digestive System: It consists of a number of organs, which help in making food simpler and fit for absorption by the body." },
+          { "type": "li", "text": "Reproductive System: This system consists of organs that help in reproduction." },
+          { "type": "li", "text": "Lymphatic system: This system consists of lymph vessels, lymph nodes, lymph and lymphatic organs." },
+          { "type": "li", "text": "Special sense organs like skin, eyes, nose tongue ears etc." }
+        ]}
+      ]}
+    ]},
+    { "type": "h3", "text": "6. Anatomical parts of the Body" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Head:</b> Upper portion of the head is called cranium and front portion is called face." },
+        { "type": "li", "text": "<b>Neck:</b> It is that part of the body that connects head with trunk." },
+        { "type": "li", "text": "<b>Trunk:</b> The main central part of the body from neck to buttock is called trunk. It has got three parts. Upper part is chest or thorax, middle part is abdomen and the lower part is pelvis." },
+        { "type": "li", "text": "<b>Limbs:</b> These are the extremities. There are two upper and two lower limbs." }
+    ]},
+    { "type": "h3", "text": "7. The upper limb is sub-divided into: -" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Arm:</b> It is the portion of upper limb from shoulder to elbow." },
+        { "type": "li", "text": "<b>Forearm:</b> It is the portion from elbow to wrist." },
+        { "type": "li", "text": "<b>Hand:</b> It is the portion from the wrist to the tips of the fingers." }
+    ]},
+    { "type": "h3", "text": "8. The lower limb is similarly sub-divided into: -" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Thigh:</b> It is the portion from hip to knee." },
+        { "type": "li", "text": "<b>Leg:</b> It is the portion from knee to ankle." },
+        { "type": "li", "text": "<b>Foot:</b> It is the portion from the ankle to the tips of the toes." }
+    ]},
+    { "type": "img", "src": "https://picsum.photos/seed/fig1-1/600/400", "alt": "Anatomical parts of the body", "width": 600, "height": 400, "hint": "human body anatomy" },
+    { "type": "h3", "text": "9. Common anatomical terms: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>Superior:</b> Towards the head or upper part of a structure." },
+      { "type": "li", "text": "<b>Inferior:</b> Away from the head or towards the lower part of a structure." },
+      { "type": "li", "text": "<b>Anterior or ventral:</b> Front of the body." },
+      { "type": "li", "text": "<b>Posterior or dorsal:</b> Back of the body." },
+      { "type": "li", "text": "<b>Medial:</b> Nearer to the midline of the body or a structure." },
+      { "type": "li", "text": "<b>Midline:</b> An imaginary vertical line that divides the body into two seemingly equal halves." },
+      { "type": "li", "text": "<b>Lateral:</b> Farther from the midline of the body or a structure." },
+      { "type": "li", "text": "<b>Proximal:</b> Nearer to the attachment of an extremity or limb, to the trunk or a structure; nearer to the point of origin." },
+      { "type": "li", "text": "<b>Distal:</b> Farther from the attachment of an extremity or limb, to the trunk or a structure; farther from the point of origin." },
+      { "type": "li", "text": "<b>Superficial:</b> Towards or on the surface of the body." },
+      { "type": "li", "text": "<b>Deep:</b> Away from the surface of the body." },
+      { "type": "li", "text": "<b>Parietal:</b> Pertaining to or forming the outer wall of a cavity." },
+      { "type": "li", "text": "<b>Visceral:</b> Pertaining to the covering of an organ within the body cavity." },
+      { "type": "li", "text": "<b>Saggital plane:</b> An imaginary plane that divides the body or organs into equal right or left halves." },
+      { "type": "li", "text": "<b>Coronal plane:</b> It divides the body or organ into an anterior and a posterior portion." },
+      { "type": "li", "text": "<b>Transverse plane:</b> Divides the body into superior and inferior portions" }
+    ]},
+    { "type": "img", "src": "https://picsum.photos/seed/fig1-2/600/400", "alt": "Different planes of body", "width": 600, "height": 400, "hint": "body planes medical" }
+  ],
+  "hi": [
+    { "type": "h2", "text": "शारीरिक रचना और शरीर क्रिया विज्ञान का परिचय: शारीरिक रचना शब्द और तल" },
+    { "type": "p", "text": "1. मानव शरीर एक बहुत ही जटिल मशीन है, जिसमें बड़ी संख्या में विशिष्ट भाग होते हैं। बीमार और घायलों के उपचार के लिए नर्सिंग सहायकों के लिए शरीर की संरचना और शरीर के कार्यों का विस्तृत ज्ञान आवश्यक है।" },
+    { "type": "p", "text": "2. मानव शरीर के बारे में ज्ञान विभिन्न कोणों से प्राप्त किया जा सकता है। उनमें से एक शरीर की संरचना या निर्माण का विस्तृत अध्ययन है। वह विज्ञान जो शरीर की स्थूल संरचना से संबंधित है, शरीर रचना विज्ञान कहलाता है। इसमें शरीर के विभिन्न अंग शामिल हैं, उनकी सटीक स्थिति का वर्णन करता है और वे अन्य भागों से कैसे संबंधित हैं। सरल शब्दों में यह उस सामग्री से संबंधित है जिससे शरीर का निर्माण होता है और यह सामग्री पूरे शरीर को बनाने के लिए कैसे व्यवस्थित होती है।" },
+    { "type": "p", "text": "3. शरीर का अध्ययन करने का दूसरा महत्वपूर्ण कोण शरीर के विभिन्न भागों के कार्य के बारे में जानना है। वह विज्ञान जो हमें विभिन्न भागों के कार्य के बारे में बताता है, शरीर क्रिया विज्ञान कहलाता है। यह हमें प्रत्येक भाग के कार्य या गतिविधि के बारे में व्यक्तिगत रूप से और एक दूसरे के संबंध में भी बताता है।" },
+    { "type": "p", "text": "4. मानव शरीर की संरचना: - 65 किलोग्राम वजन वाले एक औसत युवा वयस्क पुरुष का शरीर तरल और ठोस पदार्थों से निम्नानुसार बना होता है। (शरीर का औसत घनत्व पानी के बराबर माना जाता है ताकि 1 किलो शरीर का वजन = 1 लीटर पानी हो)।" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>तरल पदार्थ:</b> - इसमें शरीर के वजन का 60% शामिल है, जो लगभग 39 लीटर है। यह कुल शरीर का पानी दो प्रमुख डिब्बों में विभाजित है, इंट्रासेल्युलर द्रव जो कोशिका के अंदर होता है और जो शरीर के वजन का 40% (लगभग 26 लीटर) होता है और बाह्य कोशिकीय द्रव जिसमें शरीर के वजन का लगभग 20% (लगभग 13 लीटर) होता है। बाह्य कोशिकीय द्रव को आगे दो डिब्बों में विभाजित किया गया है। अंतरालीय द्रव, जो ऊतकों को घेरता और स्नान कराता है, शरीर के वजन का 15% (9.5 लीटर के बराबर) होता है और रक्त प्लाज्मा जो परिसंचरण तंत्र के भीतर निहित होता है, शरीर के वजन का 5% (3.5 लीटर के बराबर) होता है। लसीका द्रव प्लाज्मा का हिस्सा है, जिसे फ़िल्टर किया गया है और लसीका प्रणाली के भीतर समाहित है।" },
+      { "type": "li", "text": [
+        { "type": "p", "text": "<b>ठोस:</b> - ठोस पदार्थ शरीर के वजन का 40% योगदान करते हैं: -" },
+        { "type": "ul", "items": [
+            { "type": "li", "text": "प्रोटीन 17.5%" },
+            { "type": "li", "text": "वसा 15%" },
+            { "type": "li", "text": "कार्बोहाइड्रेट 1%" },
+            { "type": "li", "text": "खनिज 6.5%" }
+        ]}
+      ]}
+    ]},
+    { "type": "h3", "text": "5. अंग और प्रणालियाँ" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>अंग:</b> - दो या दो से अधिक विभिन्न प्रकार के ऊतकों से युक्त एक कार्यात्मक इकाई, जो कुछ विशेष कार्य करती है, यकृत, प्लीहा, गुर्दे, कान, नाक, आदि जैसे अंग कहलाती है।" },
+        { "type": "li", "text": [
+            {"type": "p", "text": "<b>प्रणाली:</b> - एक प्रणाली अंगों की एक व्यवस्था है जो शरीर के एक विशेष कार्य जैसे पाचन, उत्सर्जन, आदि को करने में संबद्ध हैं। मानव शरीर में निम्नलिखित प्रणालियाँ हैं"},
+            {"type": "ul", "items": [
+                { "type": "li", "text": "कंकाल प्रणाली: इसमें शरीर की हड्डियाँ और जोड़ होते हैं।" },
+                { "type": "li", "text": "मांसपेशी प्रणाली: इसमें शरीर की स्वैच्छिक, अनैच्छिक और हृदय की मांसपेशियाँ होती हैं। उनका कार्य हरकतें उत्पन्न करना है।" },
+                { "type": "li", "text": "श्वसन प्रणाली: इसमें फेफड़े और वायु मार्ग होते हैं। यह प्रणाली शरीर को ऑक्सीजन की आपूर्ति करने और शरीर से कार्बन-डाइ-ऑक्साइड को हटाने के लिए है।" },
+                { "type": "li", "text": "तंत्रिका तंत्र: इसमें मस्तिष्क, रीढ़ की हड्डी और नसें होती हैं। यह प्रणाली शरीर के सभी कार्यों को नियंत्रित करती है।" },
+                { "type": "li", "text": "परिसंचरण प्रणाली: इसमें हृदय, रक्त वाहिकाएं और रक्त होता है।" },
+                { "type": "li", "text": "उत्सर्जन प्रणाली: इसमें गुर्दे, मूत्राशय आदि जैसे विभिन्न अंग होते हैं जो अपशिष्ट उत्पादों से छुटकारा पाने में मदद करते हैं।" },
+                { "type": "li", "text": "अंतःस्रावी प्रणाली: इसमें वाहिनीहीन ग्रंथियां होती हैं। इन ग्रंथियों के स्राव को हार्मोन कहा जाता है। हार्मोन शरीर के सामान्य कामकाज के लिए बहुत आवश्यक हैं।" },
+                { "type": "li", "text": "पाचन तंत्र: इसमें कई अंग होते हैं, जो भोजन को सरल बनाने और शरीर द्वारा अवशोषण के लिए उपयुक्त बनाने में मदद करते हैं।" },
+                { "type": "li", "text": "प्रजनन प्रणाली: इस प्रणाली में ऐसे अंग होते हैं जो प्रजनन में मदद करते हैं।" },
+                { "type": "li", "text": "लसीका प्रणाली: इस प्रणाली में लसीका वाहिकाएं, लसीका नोड्स, लसीका और लसीका अंग होते हैं।" },
+                { "type": "li", "text": "विशेष इंद्रिय अंग जैसे त्वचा, आंखें, नाक, जीभ, कान आदि।" }
+            ]}
+        ]}
+    ]},
+    { "type": "h3", "text": "6. शरीर के शारीरिक अंग" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>सिर:</b> सिर के ऊपरी हिस्से को कपाल और सामने के हिस्से को चेहरा कहा जाता है।" },
+        { "type": "li", "text": "<b>गर्दन:</b> यह शरीर का वह हिस्सा है जो सिर को धड़ से जोड़ता है।" },
+        { "type": "li", "text": "<b>धड़:</b> गर्दन से नितंब तक शरीर का मुख्य मध्य भाग धड़ कहलाता है। इसके तीन भाग हैं। ऊपरी भाग छाती या वक्ष है, मध्य भाग पेट है और निचला भाग श्रोणि है।" },
+        { "type": "li", "text": "<b>अंग:</b> ये छोर हैं। दो ऊपरी और दो निचले अंग हैं।" }
+    ]},
+    { "type": "h3", "text": "7. ऊपरी अंग को उप-विभाजित किया गया है: -" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>बांह:</b> यह कंधे से कोहनी तक ऊपरी अंग का हिस्सा है।" },
+        { "type": "li", "text": "<b>प्रकोष्ठ:</b> यह कोहनी से कलाई तक का हिस्सा है।" },
+        { "type": "li", "text": "<b>हाथ:</b> यह कलाई से उंगलियों के सिरों तक का हिस्सा है।" }
+    ]},
+    { "type": "h3", "text": "8. निचले अंग को इसी तरह उप-विभाजित किया गया है: -" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>जांघ:</b> यह कूल्हे से घुटने तक का हिस्सा है।" },
+        { "type": "li", "text": "<b>पैर:</b> यह घुटने से टखने तक का हिस्सा है।" },
+        { "type": "li", "text": "<b>पैर:</b> यह टखने से पैर की उंगलियों के सिरों तक का हिस्सा है।" }
+    ]},
+    { "type": "img", "src": "https://picsum.photos/seed/fig1-1/600/400", "alt": "Anatomical parts of the body", "width": 600, "height": 400, "hint": "human body anatomy" },
+    { "type": "h3", "text": "9. सामान्य शारीरिक रचना शब्द: -" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>सुपीरियर:</b> सिर की ओर या किसी संरचना के ऊपरी भाग की ओर।" },
+        { "type": "li", "text": "<b>इन्फीरियर:</b> सिर से दूर या किसी संरचना के निचले हिस्से की ओर।" },
+        { "type": "li", "text": "<b>एंटीरियर या वेंट्रल:</b> शरीर का अगला भाग।" },
+        { "type": "li", "text": "<b>पोस्टीरियर या डोर्सल:</b> शरीर का पिछला भाग।" },
+        { "type": "li", "text": "<b>मीडियल:</b> शरीर या संरचना की मध्य रेखा के करीब।" },
+        { "type": "li", "text": "<b>मिडलाइन:</b> एक काल्पनिक ऊर्ध्वाधर रेखा जो शरीर को दो समान हिस्सों में विभाजित करती है।" },
+        { "type": "li", "text": "<b>लेटरल:</b> शरीर या संरचना की मध्य रेखा से दूर।" },
+        { "type": "li", "text": "<b>प्रॉक्सिमल:</b> किसी छोर या अंग के जुड़ाव के करीब, धड़ या संरचना के लिए; मूल बिंदु के करीब।" },
+        { "type": "li", "text": "<b>डिस्टल:</b> किसी छोर या अंग के जुड़ाव से दूर, धड़ या संरचना के लिए; मूल बिंदु से दूर।" },
+        { "type": "li", "text": "<b>सुपरफिशियल:</b> शरीर की सतह की ओर या उस पर।" },
+        { "type": "li", "text": "<b>डीप:</b> शरीर की सतह से दूर।" },
+        { "type": "li", "text": "<b>पैरिएटल:</b> किसी गुहा की बाहरी दीवार से संबंधित या उसका निर्माण करना।" },
+        { "type": "li", "text": "<b>विसेरल:</b> शरीर गुहा के भीतर किसी अंग के आवरण से संबंधित।" },
+        { "type": "li", "text": "<b>सैजिटल प्लेन:</b> एक काल्पनिक तल जो शरीर या अंगों को समान दाएं या बाएं हिस्सों में विभाजित करता है।" },
+        { "type": "li", "text": "<b>कोरोनल प्लेन:</b> यह शरीर या अंग को एक पूर्वकाल और एक पश्च भाग में विभाजित करता है।" },
+        { "type": "li", "text": "<b>ट्रांसवर्स प्लेन:</b> शरीर को बेहतर और निचले हिस्सों में विभाजित करता है" }
+    ]},
+    { "type": "img", "src": "https://picsum.photos/seed/fig1-2/600/400", "alt": "Different planes of body", "width": 600, "height": 400, "hint": "body planes medical" }
+  ]
+}
