@@ -506,6 +506,18 @@ export const modules = [
 ];
 
 export const userProgress = {
-  completion: {},
-  quizScores: {},
+  completion: {
+    'lesson-1-1': true,
+    'lesson-1-2': true,
+    'lesson-1-3': false,
+    'lesson-2-1': true,
+    'lesson-2-2': false,
+  },
+  quizScores: {
+    'lesson-1-1': 85,
+    'lesson-1-2': 92,
+    'lesson-2-1': 65,
+  },
 };
+
+    

@@ -81,7 +81,7 @@ export default function DashboardPage() {
           className="border-r border-sidebar-border"
         >
           <SidebarHeader>
-            <Link href="#" className="flex items-center gap-2">
+            <Link href="/" className="flex items-center gap-2">
               <Icons.logo className="size-8 text-primary" />
               <span className="text-lg font-semibold font-headline text-foreground group-data-[collapsible=icon]:hidden">
                 Parakram
@@ -272,8 +272,8 @@ export default function DashboardPage() {
                       <AccordionContent>
                         <ul className="space-y-2 pl-8 pr-4 py-2 border-l ml-6">
                           {module.lessons.map((lesson) => {
-                            const isCompleted = userProgress.completion[lesson.id];
-                            const quizScore = userProgress.quizScores[lesson.id];
+                            const isCompleted = userProgress.completion[lesson.id as keyof typeof userProgress.completion];
+                            const quizScore = userProgress.quizScores[lesson.id as keyof typeof userProgress.quizScores];
 
                             return (
                               <li key={lesson.id} className="flex items-center justify-between p-2 rounded-md hover:bg-muted/50">
@@ -291,8 +291,10 @@ export default function DashboardPage() {
                                   <Badge variant={isCompleted ? "default" : "secondary"}>
                                     {isCompleted ? "Completed" : "Not Started"}
                                   </Badge>
-                                  <Button variant="outline" size="sm">
-                                    {isCompleted ? "Review" : "Start"}
+                                  <Button variant="outline" size="sm" asChild>
+                                    <Link href={`/lessons/${lesson.id}`}>
+                                      {isCompleted ? "Review" : "Start"}
+                                    </Link>
                                   </Button>
                                 </div>
                               </li>
@@ -311,3 +313,5 @@ export default function DashboardPage() {
     </SidebarProvider>
   );
 }
+
+    
