@@ -1,4 +1,408 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "Gangrene and Haemorrhage"
+    },
+    { "type": "p", "text": "120. Gas gangrene: - It is a condition which is caused by Anaerobic bacilli (a particular type of gas producing organism)." },
+    { "type": "p", "text": "121. Clostridium Welchie: - These organisms can thrive in the absence of oxygen in the tissues. These organisms spread along the muscle sheath and compress the neighboring blood vessels thus causing further death of tissues produce the gas." },
+    { "type": "p", "text": "122. Causes of gangrene: - Loss of blood supply is the outstanding cause. This may be due to" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Embolism or thrombosis." },
+        { "type": "li", "text": "Immobilization of a limb due to a P.O.P., which is too tight" },
+        { "type": "li", "text": "Arterio sclerosis – In this the walls of the arteries harden and the lumen is narrowed." },
+        { "type": "li", "text": "Reynaud’s disease – This is a disease, which causes the spasm of blood vessels." },
+        { "type": "li", "text": "Ergot poisoning." },
+        { "type": "li", "text": "Chemical and physical violence – Carbolic acid, Tourniquet, Frost bites" },
+        { "type": "li", "text": "Extensive burns." },
+        { "type": "li", "text": "Infection (Gas gangrene)" }
+    ]},
+    { "type": "p", "text": "123. Types of gangrene are as following:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Dry gangrene." },
+        { "type": "li", "text": "Moist gangrene." },
+        { "type": "li", "text": "Other types." }
+    ]},
+    { "type": "p", "text": "124. Classification" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>Dry gangrene:</b> - In this the part affected is dried and mummified. Thus arteries to the parts are obstructed but not the veins so that the blood can get out of the tissues. As a rule, a limb is affected and this form of gangrene is usually seen in cases of diabetics’ and arteriosclerosis. In many cases, toes are first affected and then the condition slowly spreads up to the limb until it becomes gangrenous up to knee or above."},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "The limb is shriveled and dry, often black in colour, mousy in smell"},
+                {"type": "li", "text": "A line of demarcation appears at the junction of gangrenous and healthy tissue."}
+            ]}
+        ]},
+        { "type": "li", "text": "<b>Moist gangrene:</b> - In this form of gangrene the tissues are moist and putrefaction due to bacteria takes place. Veins are blocked by thrombosis and venous return is affected resulting in swelling and discoloration and line demarcation is more easily seen. In this type bacteria from the affected site get into the blood stream and cause severe toxemia and septicemia." },
+        { "type": "li", "text": "<b>Infective gangrene:</b> - Examples of this variety are Carbuncle and Cancrumoris" },
+        { "type": "li", "text": "<b>Traumatic gangrene:</b> - This is due to injuries which may cause obstruction to arteries or veins e.g. tourniquet left for too long, strangulation of guts and too tight plaster." }
+    ]},
+    { "type": "p", "text": "125. Signs and Symptoms:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Extremely severe pain in the wound." },
+        { "type": "li", "text": "Mousy odour." },
+        { "type": "li", "text": "Wound may be green or black in colour." },
+        { "type": "li", "text": "Bleeding is not present." },
+        { "type": "li", "text": "Small bubbles of air are seen escaping." },
+        { "type": "li", "text": "Swelling in surrounding tissue produces cracking noise when touched (crepitus)." },
+        { "type": "li", "text": "Headache, vomiting and general malaise can be severe in the later stages." },
+        { "type": "li", "text": "Tongue is dry and furred" },
+        { "type": "li", "text": "Temperature will be raised and the pulse is rapid." }
+    ]},
+    { "type": "p", "text": "126. Treatment:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Prophylactic - A.G.G. to be administered in contaminated wounds." },
+        { "type": "li", "text": "Excision and exposure." },
+        { "type": "li", "text": "Chemotherapy - Antibiotics are given in massive doses." },
+        { "type": "li", "text": "Dressing - Must be carried out with great care to prevent cross infection in the ward." }
+    ]},
+    { "type": "p", "text": "127. Nursing Management: - Treatment varies according to the type and cause" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Keep the affected part clean and dry" },
+        { "type": "li", "text": "Avoid pressure of bed linen by use of bed cradle." },
+        { "type": "li", "text": "No dressing should be applied if the gangrene is dry." },
+        { "type": "li", "text": "Special attention must be given for providing good nourishing diet to the patient." }
+    ]},
+    { "type": "p", "text": "128. General nursing care as that of any other acutely ill patients such as:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Rest and sufficient sleep." },
+        { "type": "li", "text": "Liberal fluid intake by mouth or by infusion in febrile stage." },
+        { "type": "li", "text": "Easily digestible nutritive diets with sufficient vitamins as the condition improve." },
+        { "type": "li", "text": "Fluid balance chart to be maintained carefully." },
+        { "type": "li", "text": "As the patient is generally constipated, laxative should be given as per instruction." },
+        { "type": "li", "text": "Special care of mouth and skin should be taken - Patient’s clothes and linen should be changed daily if not more often. Position should be changed frequently." },
+        { "type": "li", "text": "Record of all the observations made should be kept carefully." }
+    ]},
+    { "type": "p", "text": "129. Haemorrhage:- Haemorrhage is the escape of blood from vessel, which may be due to trauma injury or some disease." },
+    { "type": "img", "src": "https://picsum.photos/seed/fig12-1/600/400", "alt": "Bleeding from finger", "width": 600, "height": 400, "hint": "bleeding finger" },
+    { "type": "p", "text": "130. Haemorrhage is classified:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>According to blood vessel:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "Arterial bleeding is bright red in colour and spurts out of the vessel. The blood escapes from the proximal end of the artery."},
+                {"type": "li", "text": "Venous bleeding is dark purplish in colour, flows out in an even stream. The blood escapes from the distal end of the vein."},
+                {"type": "li", "text": "Capillary bleeding."}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>According to the time:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "Primary Haemorrhage occurs at the time of injury."},
+                {"type": "li", "text": "Reactionary haemorrhage occurs within few hours after injury or operation usually 12-24 hours."},
+                {"type": "li", "text": "Secondary hemorrhage - Occurs within 10 days of injury or operation due to sepsis."}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>According to visibility:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "External or revealed haemorrhage is bleeding from wound or surface in which case blood is visible"},
+                {"type": "li", "text": "Internal or concealed haemorrhage is bleeding from an internal cavity which is not visible."}
+            ]}
+        ]}
+    ]},
+    { "type": "p", "text": "131. Signs and Symptoms" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Blood coming from an open wound" },
+        { "type": "li", "text": "Bruising" },
+        { "type": "li", "text": "Shock" },
+        { "type": "li", "text": [
+            {"type": "p", "text":"Symptoms of internal bleeding may also include:"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "Abdominal pain and swelling"},
+                {"type": "li", "text": "Chest pain"}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"External bleeding through a natural opening"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "Blood in the stool (appears black, maroon, or bright red)"},
+                {"type": "li", "text": "Blood in the urine (appears red, pink, or tea-colored)"},
+                {"type": "li", "text": "Blood in the vomit (looks bright red, or brown like coffee-grounds)"},
+                {"type": "li", "text": "Vaginal bleeding (heavier than usual or after menopause)"}
+            ]}
+        ]},
+        { "type": "li", "text": "Skin color changes that occur several days after an injury (skin may be black, blue, purple, yellowish green)" }
+    ]},
+    { "type": "p", "text": "132. First Aid: - First aid is appropriate for external bleeding. If bleeding is severe, or if shock or internal bleeding is suspected, get emergency help immediately." },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Calm and reassure the person. The sight of blood can be very frightening." },
+        { "type": "li", "text": "If the wound is superficial, wash it with soap and warm water and pat dry. Lay the person down. This reduces the chances of fainting by increasing blood flow to the brain. When possible, raise up the part of the body that is bleeding." },
+        { "type": "li", "text": "Remove any obvious loose debris or dirt from a wound. If an object such as a knife, stick, or arrow becomes stuck in the body, DO NOT remove it. Doing so may cause more damage and may increase bleeding. Place pads and bandages around the object and tape the object in place." },
+        { "type": "li", "text": "Put pressure directly on an outer wound with a sterile bandage, clean cloth, or even a piece of clothing. If nothing else is available, use your hand. Direct pressure is best for external bleeding, except for an eye injury." },
+        { "type": "li", "text": "Maintain pressure until the bleeding stops. When it has stopped, tightly wrap the wound dressing with adhesive tape or a piece of clean clothing. Place a cold pack over the dressing. Do not peel the dressing to see if the bleeding has stopped." },
+        { "type": "li", "text": "If bleeding continues and seeps through the material being held on the wound, do not remove it. Simply place another cloth over the first one. Be sure to seek medical attention." },
+        { "type": "li", "text": "If the bleeding is severe, get medical help and take steps to prevent shock. Keep the injured body part completely still. Lay the person flat, raise the feet about 12 inches, and cover the person with a coat or blanket. DO NOT move the person if there has been a head, neck, back, or leg injury, as doing so may make the injury worse. Get medical help as soon as possible." }
+    ]}
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "गैंग्रीन और रक्तस्राव"
+    },
+    { "type": "p", "text": "120. गैस गैंग्रीन: - यह एक ऐसी स्थिति है जो एनारोबिक बेसिली (एक विशेष प्रकार का गैस उत्पादक जीव) के कारण होती है।" },
+    { "type": "p", "text": "121. क्लोस्ट्रीडियम वेल्ची: - ये जीव ऊतकों में ऑक्सीजन की अनुपस्थिति में पनप सकते हैं। ये जीव मांसपेशियों के म्यान के साथ फैलते हैं और पड़ोसी रक्त वाहिकाओं को संकुचित करते हैं जिससे ऊतकों की और मृत्यु हो जाती है और गैस का उत्पादन होता है।" },
+    { "type": "p", "text": "122. गैंग्रीन के कारण: - रक्त की आपूर्ति का नुकसान उत्कृष्ट कारण है। यह निम्न के कारण हो सकता है" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "एम्बोलिज्म या घनास्त्रता।" },
+        { "type": "li", "text": "एक पी.ओ.पी. के कारण एक अंग का स्थिरीकरण, जो बहुत तंग है" },
+        { "type": "li", "text": "धमनी काठिन्य - इसमें धमनियों की दीवारें कठोर हो जाती हैं और लुमेन संकुचित हो जाता है।" },
+        { "type": "li", "text": "रेनॉड रोग - यह एक ऐसी बीमारी है, जो रक्त वाहिकाओं की ऐंठन का कारण बनती है।" },
+        { "type": "li", "text": "एर्गोट विषाक्तता।" },
+        { "type": "li", "text": "रासायनिक और शारीरिक हिंसा - कार्बोलिक एसिड, टूर्निकेट, फ्रॉस्ट बाइट्स" },
+        { "type": "li", "text": "व्यापक जलन।" },
+        { "type": "li", "text": "संक्रमण (गैस गैंग्रीन)" }
+    ]},
+    { "type": "p", "text": "123. गैंग्रीन के प्रकार इस प्रकार हैं:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "सूखा गैंग्रीन।" },
+        { "type": "li", "text": "नम गैंग्रीन।" },
+        { "type": "li", "text": "अन्य प्रकार।" }
+    ]},
+    { "type": "p", "text": "124. वर्गीकरण" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>सूखा गैंग्रीन:</b> - इसमें प्रभावित हिस्सा सूख जाता है और ममीकृत हो जाता है। इस प्रकार भागों की धमनियां बाधित होती हैं लेकिन नसें नहीं ताकि रक्त ऊतकों से बाहर निकल सके। एक नियम के रूप में, एक अंग प्रभावित होता है और गैंग्रीन का यह रूप आमतौर पर मधुमेह और धमनीकाठिन्य के मामलों में देखा जाता है। कई मामलों में, पैर की उंगलियां पहले प्रभावित होती हैं और फिर स्थिति धीरे-धीरे अंग तक फैल जाती है जब तक कि यह घुटने या उससे ऊपर तक गैंग्रीनस न हो जाए।"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "अंग सिकुड़ा हुआ और सूखा होता है, अक्सर रंग में काला, गंध में चूहे जैसा होता है"},
+                {"type": "li", "text": "गैंग्रीनस और स्वस्थ ऊतक के जंक्शन पर एक सीमांकन रेखा दिखाई देती है।"}
+            ]}
+        ]},
+        { "type": "li", "text": "<b>नम गैंग्रीन:</b> - गैंग्रीन के इस रूप में ऊतक नम होते हैं और बैक्टीरिया के कारण सड़न होती है। नसें घनास्त्रता द्वारा अवरुद्ध हो जाती हैं और शिरापरक वापसी प्रभावित होती है जिसके परिणामस्वरूप सूजन और मलिनकिरण होता है और रेखा सीमांकन अधिक आसानी से देखा जाता है। इस प्रकार में प्रभावित स्थल से बैक्टीरिया रक्त प्रवाह में प्रवेश करते हैं और गंभीर टोक्सिमिया और सेप्टीसीमिया का कारण बनते हैं।" },
+        { "type": "li", "text": "<b>संक्रामक गैंग्रीन:</b> - इस किस्म के उदाहरण कार्बुनकल और कैंक्रमोरिस हैं" },
+        { "type": "li", "text": "<b>दर्दनाक गैंग्रीन:</b> - यह चोटों के कारण होता है जो धमनियों या नसों में रुकावट पैदा कर सकता है जैसे कि बहुत लंबे समय तक टूर्निकेट छोड़ दिया जाता है, हिम्मत का गला घोंटना और बहुत तंग प्लास्टर।" }
+    ]},
+    { "type": "p", "text": "125. संकेत और लक्षण:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "घाव में अत्यधिक गंभीर दर्द।" },
+        { "type": "li", "text": "चूहे जैसी गंध।" },
+        { "type": "li", "text": "घाव हरे या काले रंग का हो सकता है।" },
+        { "type": "li", "text": "रक्तस्राव मौजूद नहीं है।" },
+        { "type": "li", "text": "हवा के छोटे बुलबुले निकलते हुए देखे जाते हैं।" },
+        { "type": "li", "text": "आसपास के ऊतक में सूजन छूने पर कर्कश आवाज पैदा करती है (क्रेपिटस)।" },
+        { "type": "li", "text": "बाद के चरणों में सिरदर्द, उल्टी और सामान्य बेचैनी गंभीर हो सकती है।" },
+        { "type": "li", "text": "जीभ सूखी और झुर्रीदार होती है" },
+        { "type": "li", "text": "तापमान बढ़ जाएगा और नाड़ी तेज होगी।" }
+    ]},
+    { "type": "p", "text": "126. उपचार:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "प्रोफिलैक्टिक - दूषित घावों में ए.जी.जी. दिया जाना है।" },
+        { "type": "li", "text": "उच्छेदन और अनावरण।" },
+        { "type": "li", "text": "कीमोथेरेपी - एंटीबायोटिक्स भारी मात्रा में दी जाती हैं।" },
+        { "type": "li", "text": "ड्रेसिंग - वार्ड में क्रॉस संक्रमण को रोकने के लिए बहुत सावधानी से किया जाना चाहिए।" }
+    ]},
+    { "type": "p", "text": "127. नर्सिंग प्रबंधन: - उपचार प्रकार और कारण के अनुसार भिन्न होता है" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "प्रभावित हिस्से को साफ और सूखा रखें" },
+        { "type": "li", "text": "बिस्तर के पालने का उपयोग करके बिस्तर के लिनन के दबाव से बचें।" },
+        { "type": "li", "text": "यदि गैंग्रीन सूखा है तो कोई ड्रेसिंग नहीं लगाई जानी चाहिए।" },
+        { "type": "li", "text": "रोगी को अच्छा पौष्टिक आहार प्रदान करने पर विशेष ध्यान दिया जाना चाहिए।" }
+    ]},
+    { "type": "p", "text": "128. सामान्य नर्सिंग देखभाल किसी भी अन्य गंभीर रूप से बीमार रोगियों की तरह जैसे:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "आराम और पर्याप्त नींद।" },
+        { "type": "li", "text": "बुखार की अवस्था में मुंह से या जलसेक द्वारा उदार तरल पदार्थ का सेवन।" },
+        { "type": "li", "text": "आसानी से पचने योग्य पौष्टिक आहार पर्याप्त विटामिन के साथ स्थिति में सुधार होने पर।" },
+        { "type": "li", "text": "द्रव संतुलन चार्ट सावधानी से बनाए रखा जाना है।" },
+        { "type": "li", "text": "चूंकि रोगी आमतौर पर कब्ज से ग्रस्त होता है, इसलिए निर्देश के अनुसार रेचक दिया जाना चाहिए।" },
+        { "type": "li", "text": "मुंह और त्वचा की विशेष देखभाल की जानी चाहिए - रोगी के कपड़े और लिनन को रोजाना बदला जाना चाहिए यदि अधिक बार नहीं। स्थिति को बार-बार बदलना चाहिए।" },
+        { "type": "li", "text": "किए गए सभी अवलोकनों का रिकॉर्ड सावधानी से रखा जाना चाहिए।" }
+    ]},
+    { "type": "p", "text": "129. रक्तस्राव: - रक्तस्राव वाहिका से रक्त का निकलना है, जो आघात की चोट या किसी बीमारी के कारण हो सकता है।" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig12-1/600/400", "alt": "Bleeding from finger", "width": 600, "height": 400, "hint": "bleeding finger" },
+    { "type": "p", "text": "130. रक्तस्राव को वर्गीकृत किया गया है:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>रक्त वाहिका के अनुसार:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "धमनी से रक्तस्राव चमकीले लाल रंग का होता है और वाहिका से बाहर निकलता है। रक्त धमनी के समीपस्थ सिरे से निकलता है।"},
+                {"type": "li", "text": "शिरापरक रक्तस्राव गहरे बैंगनी रंग का होता है, एक समान धारा में बहता है। रक्त शिरा के बाहर के सिरे से निकलता है।"},
+                {"type": "li", "text": "केशिका रक्तस्राव।"}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>समय के अनुसार:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "प्राथमिक रक्तस्राव चोट के समय होता है।"},
+                {"type": "li", "text": "प्रतिक्रियात्मक रक्तस्राव चोट या ऑपरेशन के कुछ घंटों के भीतर होता है, आमतौर पर 12-24 घंटे।"},
+                {"type": "li", "text": "द्वितीयक रक्तस्राव - सेप्सिस के कारण चोट या ऑपरेशन के 10 दिनों के भीतर होता है।"}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>दृश्यता के अनुसार:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "बाहरी या प्रकट रक्तस्राव घाव या सतह से रक्तस्राव है जिसमें रक्त दिखाई देता है"},
+                {"type": "li", "text": "आंतरिक या छिपा हुआ रक्तस्राव एक आंतरिक गुहा से रक्तस्राव है जो दिखाई नहीं देता है।"}
+            ]}
+        ]}
+    ]},
+    { "type": "p", "text": "131. संकेत और लक्षण" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "एक खुले घाव से खून आना" },
+        { "type": "li", "text": "खरोंच" },
+        { "type": "li", "text": "सदमा" },
+        { "type": "li", "text": [
+            {"type": "p", "text":"आंतरिक रक्तस्राव के लक्षणों में यह भी शामिल हो सकता है:"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "पेट दर्द और सूजन"},
+                {"type": "li", "text": "सीने में दर्द"}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"एक प्राकृतिक उद्घाटन के माध्यम से बाहरी रक्तस्राव"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "मल में रक्त (काला, मैरून, या चमकीला लाल दिखाई देता है)"},
+                {"type": "li", "text": "मूत्र में रक्त (लाल, गुलाबी, या चाय के रंग का दिखाई देता है)"},
+                {"type": "li", "text": "उल्टी में रक्त (चमकीला लाल, या कॉफी-ग्राउंड की तरह भूरा दिखता है)"},
+                {"type": "li", "text": "योनि से रक्तस्राव (सामान्य से अधिक भारी या रजोनिवृत्ति के बाद)"}
+            ]}
+        ]},
+        { "type": "li", "text": "त्वचा के रंग में परिवर्तन जो चोट के कई दिनों बाद होता है (त्वचा काली, नीली, बैंगनी, पीली हरी हो सकती है)" }
+    ]},
+    { "type": "p", "text": "132. प्राथमिक उपचार: - बाहरी रक्तस्राव के लिए प्राथमिक उपचार उपयुक्त है। यदि रक्तस्राव गंभीर है, या यदि सदमे या आंतरिक रक्तस्राव का संदेह है, तो तुरंत आपातकालीन सहायता प्राप्त करें।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "व्यक्ति को शांत करें और आश्वस्त करें। रक्त का दृश्य बहुत भयावह हो सकता है।" },
+        { "type": "li", "text": "यदि घाव सतही है, तो इसे साबुन और गर्म पानी से धो लें और थपथपा कर सुखा लें। व्यक्ति को लेटा दें। यह मस्तिष्क में रक्त के प्रवाह को बढ़ाकर बेहोश होने की संभावना को कम करता है। जब संभव हो, तो शरीर के उस हिस्से को ऊपर उठाएं जिससे खून बह रहा है।" },
+        { "type": "li", "text": "एक घाव से किसी भी स्पष्ट ढीले मलबे या गंदगी को हटा दें। यदि कोई वस्तु जैसे चाकू, छड़ी, या तीर शरीर में फंस जाती है, तो उसे न हटाएं। ऐसा करने से अधिक नुकसान हो सकता है और रक्तस्राव बढ़ सकता है। वस्तु के चारों ओर पैड और पट्टियाँ रखें और वस्तु को जगह पर टेप करें।" },
+        { "type": "li", "text": "एक बाँझ पट्टी, साफ कपड़े, या कपड़े के एक टुकड़े के साथ एक बाहरी घाव पर सीधे दबाव डालें। यदि और कुछ उपलब्ध नहीं है, तो अपने हाथ का उपयोग करें। आंखों की चोट को छोड़कर, बाहरी रक्तस्राव के लिए सीधा दबाव सबसे अच्छा है।" },
+        { "type": "li", "text": "रक्तस्राव बंद होने तक दबाव बनाए रखें। जब यह बंद हो जाए, तो घाव की ड्रेसिंग को चिपकने वाली टेप या साफ कपड़े के टुकड़े से कसकर लपेट दें। ड्रेसिंग पर एक ठंडा पैक रखें। यह देखने के लिए ड्रेसिंग को न छीलें कि रक्तस्राव बंद हो गया है या नहीं।" },
+        { "type": "li", "text": "यदि रक्तस्राव जारी रहता है और घाव पर रखी सामग्री से रिसता है, तो उसे न हटाएं। बस पहले वाले के ऊपर एक और कपड़ा रखें। चिकित्सकीय सहायता लेना सुनिश्चित करें।" },
+        { "type": "li", "text": "यदि रक्तस्राव गंभीर है, तो चिकित्सकीय सहायता लें और सदमे को रोकने के लिए कदम उठाएं। घायल शरीर के हिस्से को पूरी तरह से स्थिर रखें। व्यक्ति को सपाट लेटाएं, पैरों को लगभग 12 इंच ऊपर उठाएं, और व्यक्ति को एक कोट या कंबल से ढक दें। यदि सिर, गर्दन, पीठ, या पैर में चोट लगी है तो व्यक्ति को न हिलाएं, क्योंकि ऐसा करने से चोट और खराब हो सकती है। जितनी जल्दी हो सके चिकित्सकीय सहायता लें।" }
+    ]}
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "गैंग्रीन और रक्तस्राव"
+    },
+    { "type": "p", "text": "120. गैस गैंग्रीन: - यह एक ऐसी स्थिति है जो एनारोबिक बेसिली (एक विशेष प्रकार का गैस उत्पादक जीव) के कारण होती है।" },
+    { "type": "p", "text": "121. क्लोस्ट्रीडियम वेल्ची: - ये जीव ऊतकों में ऑक्सीजन की अनुपस्थिति में पनप सकते हैं। ये जीव मांसपेशियों के म्यान के साथ फैलते हैं और पड़ोसी रक्त वाहिकाओं को संकुचित करते हैं जिससे ऊतकों की और मृत्यु हो जाती है और गैस का उत्पादन होता है।" },
+    { "type": "p", "text": "122. गैंग्रीन के कारण: - रक्त की आपूर्ति का नुकसान उत्कृष्ट कारण है। यह निम्न के कारण हो सकता है" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "एम्बोलिज्म या घनास्त्रता।" },
+        { "type": "li", "text": "एक पी.ओ.पी. के कारण एक अंग का स्थिरीकरण, जो बहुत तंग है" },
+        { "type": "li", "text": "धमनी काठिन्य - इसमें धमनियों की दीवारें कठोर हो जाती हैं और लुमेन संकुचित हो जाता है।" },
+        { "type": "li", "text": "रेनॉड रोग - यह एक ऐसी बीमारी है, जो रक्त वाहिकाओं की ऐंठन का कारण बनती है।" },
+        { "type": "li", "text": "एर्गोट विषाक्तता।" },
+        { "type": "li", "text": "रासायनिक और शारीरिक हिंसा - कार्बोलिक एसिड, टूर्निकेट, फ्रॉस्ट बाइट्स" },
+        { "type": "li", "text": "व्यापक जलन।" },
+        { "type": "li", "text": "संक्रमण (गैस गैंग्रीन)" }
+    ]},
+    { "type": "p", "text": "123. गैंग्रीन के प्रकार इस प्रकार हैं:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "सूखा गैंग्रीन।" },
+        { "type": "li", "text": "नम गैंग्रीन।" },
+        { "type": "li", "text": "अन्य प्रकार।" }
+    ]},
+    { "type": "p", "text": "124. वर्गीकरण" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>सूखा गैंग्रीन:</b> - इसमें प्रभावित हिस्सा सूख जाता है और ममीकृत हो जाता है। इस प्रकार भागों की धमनियां बाधित होती हैं लेकिन नसें नहीं ताकि रक्त ऊतकों से बाहर निकल सके। एक नियम के रूप में, एक अंग प्रभावित होता है और गैंग्रीन का यह रूप आमतौर पर मधुमेह और धमनीकाठिन्य के मामलों में देखा जाता है। कई मामलों में, पैर की उंगलियां पहले प्रभावित होती हैं और फिर स्थिति धीरे-धीरे अंग तक फैल जाती है जब तक कि यह घुटने या उससे ऊपर तक गैंग्रीनस न हो जाए।"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "अंग सिकुड़ा हुआ और सूखा होता है, अक्सर रंग में काला, गंध में चूहे जैसा होता है"},
+                {"type": "li", "text": "गैंग्रीनस और स्वस्थ ऊतक के जंक्शन पर एक सीमांकन रेखा दिखाई देती है।"}
+            ]}
+        ]},
+        { "type": "li", "text": "<b>नम गैंग्रीन:</b> - गैंग्रीन के इस रूप में ऊतक नम होते हैं और बैक्टीरिया के कारण सड़न होती है। नसें घनास्त्रता द्वारा अवरुद्ध हो जाती हैं और शिरापरक वापसी प्रभावित होती है जिसके परिणामस्वरूप सूजन और मलिनकिरण होता है और रेखा सीमांकन अधिक आसानी से देखा जाता है। इस प्रकार में प्रभावित स्थल से बैक्टीरिया रक्त प्रवाह में प्रवेश करते हैं और गंभीर टोक्सिमिया और सेप्टीसीमिया का कारण बनते हैं।" },
+        { "type": "li", "text": "<b>संक्रामक गैंग्रीन:</b> - इस किस्म के उदाहरण कार्बुनकल और कैंक्रमोरिस हैं" },
+        { "type": "li", "text": "<b>दर्दनाक गैंग्रीन:</b> - यह चोटों के कारण होता है जो धमनियों या नसों में रुकावट पैदा कर सकता है जैसे कि बहुत लंबे समय तक टूर्निकेट छोड़ दिया जाता है, हिम्मत का गला घोंटना और बहुत तंग प्लास्टर।" }
+    ]},
+    { "type": "p", "text": "125. संकेत और लक्षण:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "घाव में अत्यधिक गंभीर दर्द।" },
+        { "type": "li", "text": "चूहे जैसी गंध।" },
+        { "type": "li", "text": "घाव हरे या काले रंग का हो सकता है।" },
+        { "type": "li", "text": "रक्तस्राव मौजूद नहीं है।" },
+        { "type": "li", "text": "हवा के छोटे बुलबुले निकलते हुए देखे जाते हैं।" },
+        { "type": "li", "text": "आसपास के ऊतक में सूजन छूने पर कर्कश आवाज पैदा करती है (क्रेपिटस)।" },
+        { "type": "li", "text": "बाद के चरणों में सिरदर्द, उल्टी और सामान्य बेचैनी गंभीर हो सकती है।" },
+        { "type": "li", "text": "जीभ सूखी और झुर्रीदार होती है" },
+        { "type": "li", "text": "तापमान बढ़ जाएगा और नाड़ी तेज होगी।" }
+    ]},
+    { "type": "p", "text": "126. उपचार:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "प्रोफिलैक्टिक - दूषित घावों में ए.जी.जी. दिया जाना है।" },
+        { "type": "li", "text": "उच्छेदन और अनावरण।" },
+        { "type": "li", "text": "कीमोथेरेपी - एंटीबायोटिक्स भारी मात्रा में दी जाती हैं।" },
+        { "type": "li", "text": "ड्रेसिंग - वार्ड में क्रॉस संक्रमण को रोकने के लिए बहुत सावधानी से किया जाना चाहिए।" }
+    ]},
+    { "type": "p", "text": "127. नर्सिंग प्रबंधन: - उपचार प्रकार और कारण के अनुसार भिन्न होता है" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "प्रभावित हिस्से को साफ और सूखा रखें" },
+        { "type": "li", "text": "बिस्तर के पालने का उपयोग करके बिस्तर के लिनन के दबाव से बचें।" },
+        { "type": "li", "text": "यदि गैंग्रीन सूखा है तो कोई ड्रेसिंग नहीं लगाई जानी चाहिए।" },
+        { "type": "li", "text": "रोगी को अच्छा पौष्टिक आहार प्रदान करने पर विशेष ध्यान दिया जाना चाहिए।" }
+    ]},
+    { "type": "p", "text": "128. सामान्य नर्सिंग देखभाल किसी भी अन्य गंभीर रूप से बीमार रोगियों की तरह जैसे:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "आराम और पर्याप्त नींद।" },
+        { "type": "li", "text": "बुखार की अवस्था में मुंह से या जलसेक द्वारा उदार तरल पदार्थ का सेवन।" },
+        { "type": "li", "text": "आसानी से पचने योग्य पौष्टिक आहार पर्याप्त विटामिन के साथ स्थिति में सुधार होने पर।" },
+        { "type": "li", "text": "द्रव संतुलन चार्ट सावधानी से बनाए रखा जाना है।" },
+        { "type": "li", "text": "चूंकि रोगी आमतौर पर कब्ज से ग्रस्त होता है, इसलिए निर्देश के अनुसार रेचक दिया जाना चाहिए।" },
+        { "type": "li", "text": "मुंह और त्वचा की विशेष देखभाल की जानी चाहिए - रोगी के कपड़े और लिनन को रोजाना बदला जाना चाहिए यदि अधिक बार नहीं। स्थिति को बार-बार बदलना चाहिए।" },
+        { "type": "li", "text": "किए गए सभी अवलोकनों का रिकॉर्ड सावधानी से रखा जाना चाहिए।" }
+    ]},
+    { "type": "p", "text": "129. रक्तस्राव: - रक्तस्राव वाहिका से रक्त का निकलना है, जो आघात की चोट या किसी बीमारी के कारण हो सकता है।" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig12-1/600/400", "alt": "Bleeding from finger", "width": 600, "height": 400, "hint": "bleeding finger" },
+    { "type": "p", "text": "130. रक्तस्राव को वर्गीकृत किया गया है:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>रक्त वाहिका के अनुसार:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "धमनी से रक्तस्राव चमकीले लाल रंग का होता है और वाहिका से बाहर निकलता है। रक्त धमनी के समीपस्थ सिरे से निकलता है।"},
+                {"type": "li", "text": "शिरापरक रक्तस्राव गहरे बैंगनी रंग का होता है, एक समान धारा में बहता है। रक्त शिरा के बाहर के सिरे से निकलता है।"},
+                {"type": "li", "text": "केशिका रक्तस्राव।"}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>समय के अनुसार:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "प्राथमिक रक्तस्राव चोट के समय होता है।"},
+                {"type": "li", "text": "प्रतिक्रियात्मक रक्तस्राव चोट या ऑपरेशन के कुछ घंटों के भीतर होता है, आमतौर पर 12-24 घंटे।"},
+                {"type": "li", "text": "द्वितीयक रक्तस्राव - सेप्सिस के कारण चोट या ऑपरेशन के 10 दिनों के भीतर होता है।"}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>दृश्यता के अनुसार:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "बाहरी या प्रकट रक्तस्राव घाव या सतह से रक्तस्राव है जिसमें रक्त दिखाई देता है"},
+                {"type": "li", "text": "आंतरिक या छिपा हुआ रक्तस्राव एक आंतरिक गुहा से रक्तस्राव है जो दिखाई नहीं देता है।"}
+            ]}
+        ]}
+    ]},
+    { "type": "p", "text": "131. संकेत और लक्षण" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "एक खुले घाव से खून आना" },
+        { "type": "li", "text": "खरोंच" },
+        { "type": "li", "text": "सदमा" },
+        { "type": "li", "text": [
+            {"type": "p", "text":"आंतरिक रक्तस्राव के लक्षणों में यह भी शामिल हो सकता है:"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "पेट दर्द और सूजन"},
+                {"type": "li", "text": "सीने में दर्द"}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"एक प्राकृतिक उद्घाटन के माध्यम से बाहरी रक्तस्राव"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "मल में रक्त (काला, मैरून, या चमकीला लाल दिखाई देता है)"},
+                {"type": "li", "text": "मूत्र में रक्त (लाल, गुलाबी, या चाय के रंग का दिखाई देता है)"},
+                {"type": "li", "text": "उल्टी में रक्त (चमकीला लाल, या कॉफी-ग्राउंड की तरह भूरा दिखता है)"},
+                {"type": "li", "text": "योनि से रक्तस्राव (सामान्य से अधिक भारी या रजोनिवृत्ति के बाद)"}
+            ]}
+        ]},
+        { "type": "li", "text": "त्वचा के रंग में परिवर्तन जो चोट के कई दिनों बाद होता है (त्वचा काली, नीली, बैंगनी, पीली हरी हो सकती है)" }
+    ]},
+    { "type": "p", "text": "132. प्राथमिक उपचार: - बाहरी रक्तस्राव के लिए प्राथमिक उपचार उपयुक्त है। यदि रक्तस्राव गंभीर है, या यदि सदमे या आंतरिक रक्तस्राव का संदेह है, तो तुरंत आपातकालीन सहायता प्राप्त करें।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "व्यक्ति को शांत करें और आश्वस्त करें। रक्त का दृश्य बहुत भयावह हो सकता है।" },
+        { "type": "li", "text": "यदि घाव सतही है, तो इसे साबुन और गर्म पानी से धो लें और थपथपा कर सुखा लें। व्यक्ति को लेटा दें। यह मस्तिष्क में रक्त के प्रवाह को बढ़ाकर बेहोश होने की संभावना को कम करता है। जब संभव हो, तो शरीर के उस हिस्से को ऊपर उठाएं जिससे खून बह रहा है।" },
+        { "type": "li", "text": "एक घाव से किसी भी स्पष्ट ढीले मलबे या गंदगी को हटा दें। यदि कोई वस्तु जैसे चाकू, छड़ी, या तीर शरीर में फंस जाती है, तो उसे न हटाएं। ऐसा करने से अधिक नुकसान हो सकता है और रक्तस्राव बढ़ सकता है। वस्तु के चारों ओर पैड और पट्टियाँ रखें और वस्तु को जगह पर टेप करें।" },
+        { "type": "li", "text": "एक बाँझ पट्टी, साफ कपड़े, या कपड़े के एक टुकड़े के साथ एक बाहरी घाव पर सीधे दबाव डालें। यदि और कुछ उपलब्ध नहीं है, तो अपने हाथ का उपयोग करें। आंखों की चोट को छोड़कर, बाहरी रक्तस्राव के लिए सीधा दबाव सबसे अच्छा है।" },
+        { "type": "li", "text": "रक्तस्राव बंद होने तक दबाव बनाए रखें। जब यह बंद हो जाए, तो घाव की ड्रेसिंग को चिपकने वाली टेप या साफ कपड़े के टुकड़े से कसकर लपेट दें। ड्रेसिंग पर एक ठंडा पैक रखें। यह देखने के लिए ड्रेसिंग को न छीलें कि रक्तस्राव बंद हो गया है या नहीं।" },
+        { "type": "li", "text": "यदि रक्तस्राव जारी रहता है और घाव पर रखी सामग्री से रिसता है, तो उसे न हटाएं। बस पहले वाले के ऊपर एक और कपड़ा रखें। चिकित्सकीय सहायता लेना सुनिश्चित करें।" },
+        { "type": "li", "text": "यदि रक्तस्राव गंभीर है, तो चिकित्सकीय सहायता लें और सदमे को रोकने के लिए कदम उठाएं। घायल शरीर के हिस्से को पूरी तरह से स्थिर रखें। व्यक्ति को सपाट लेटाएं, पैरों को लगभग 12 इंच ऊपर उठाएं, और व्यक्ति को एक कोट या कंबल से ढक दें। यदि सिर, गर्दन, पीठ, या पैर में चोट लगी है तो व्यक्ति को न हिलाएं, क्योंकि ऐसा करने से चोट और खराब हो सकती है। जितनी जल्दी हो सके चिकित्सकीय सहायता लें।" }
+    ]}
+  ]
 }

@@ -1,4 +1,173 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "DESTRUCTION OF BACTERIA"
+    },
+    {
+      "type": "p",
+      "text": "29. Important definitions:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        { "type": "li", "text": "<b>Cleaning:</b> - Cleaning is a process that removes foreign material (e.g. soil, organic material, micro-organisms) from an object." },
+        { "type": "li", "text": "<b>Antiseptic:</b> -An agent which inhibits growth and development of micro-organisms" },
+        { "type": "li", "text": "<b>Asepsis:</b> - It can be defined as freedom from microorganisms." },
+        { "type": "li", "text": "<b>Autoclaving:</b> - It is sterilisation by steam under pressure." },
+        { "type": "li", "text": "<b>Bacteriostatic:</b> - It is an agent that inhibits growth of bacteria." },
+        { "type": "li", "text": "<b>Bactericidal:</b> - An agent that can kill the bacteria." },
+        { "type": "li", "text": "<b>Contamination:</b> - It is act of soiling or making dirty." },
+        { "type": "li", "text": "<b>Concurrent disinfection:</b>- It is the immediate disinfection of all contaminated articles and body discharge during the course of illness." },
+        { "type": "li", "text": "<b>Terminal disinfection:</b> - It means disinfection of the patient’s room with all the articles used by the patient, after his discharge, transfer or death." },
+        { "type": "li", "text": "<b>Disinfectant:</b> - Agent which kills pathogenic micro-organisms." },
+        { "type": "li", "text": "<b>Sterilisation:</b> - Means destruction of all micro-organisms, both pathogenic and non-pathogenic, including their spores." },
+        { "type": "li", "text": "<b>Disinfection:</b> - Disinfection is a process that reduces the number of pathogenic microorganisms, but not necessarily bacterial spores, from inanimate objects or skin, to a level which is not harmful to health." },
+        { "type": "li", "text": "<b>High level disinfection:</b> - High level disinfection is often used for a process which kills Mycobacterium tuberculosis and enteroviruses in addition to other vegatative bacteria, fungi and more sensitive viruses." }
+      ]
+    },
+    { "type": "p", "text": "30. The level of decontamination should be such that there is no risk for infection when using the equipment. The choice of the method depends of a number of factors, including type of material of object, number and type of organisms involved and risk of infection to patients or staff." },
+    { "type": "p", "text": "31. Classification of infection risk:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Low risk:</b>- Items in contact with normal and intact skin, or the inanimate environment not in contact with the patient (e.g. walls, floors, ceilings, furniture, sinks and drains). Cleaning and drying is usually adequate." },
+        { "type": "li", "text": "<b>Intermediate risk:</b>- Equipment that does not penetrate the skin or enter sterile areas of the body but is in contact with intact mucous membranes or non-intact skin; or other items contaminated with virulent or transmissible organisms e.g. respiratory equipment, gastrointestinal endoscopes, vaginal instruments, thermometers. Cleaning followed by disinfection is usually adequate." },
+        { "type": "li", "text": "<b>High risk:</b>- Items that penetrate sterile tissues, including body cavities and the vascular system, e.g. surgical instruments, intra-uterine devices, vascular catheters. Cleaning followed by sterilization is required." }
+    ]},
+    { "type": "p", "text": "32. Cleaning methods:- Thorough cleaning and drying will remove most organisms from a surface and should always precede disinfection and sterilization procedures. Cleaning is normally accomplished by the use of water, mechanical action and detergents. It may be manual or mechanical, using ultrasonic cleaners or washer/disinfectors that may facilitate cleaning and decontamination of some items and reduce the need for handling." },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>Manual Cleaning:-</b>"},
+            {"type": "ul", "items": [
+                {"type": "li", "text": "All items requiring disinfection or sterilization should be dismantled before cleaning. Cold water is preferred for cleaning as it will remove most of the protein materials (blood, sputum, etc.) that would be coagulated by heat or disinfectants and would subsequently be difficult to remove. The most simple, cost effective method is to thoroughly brush the item, keeping the brush below the surface of the water to prevent the release of aerosols. The brush should be decontaminated after use and dried."},
+                {"type": "li", "text": "Rinse items finally in clean, warm water and dry. Items are then ready for use or disinfection or sterilization. Personnel handling contaminated items should wear good quality gloves for personal protection."},
+                {"type": "li", "text": "Additional recommendations have recently been published:- Association for the Advancement of Medical Instrumentation (AAMI) suggests initial rinse in cold water followed by warm water/ detergent solution and final rinse. JHPIEGO, an agency that is usually involved in very resource-poor settings, suggests soaking instruments and other soiled materials in cold water with bleach to 0.5% to decontaminate, followed by cold water wash and rinse."}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>Environmental cleaning:-</b>"},
+            {"type": "ul", "items": [
+                {"type": "li", "text": "Floors, surfaces, sinks and drains should be cleaned with water and detergent. Routine use of disinfectants is unnecessary."},
+                {"type": "li", "text": "If there is spillage, e.g. blood, sputum, although cleaning is preferred, disinfection before cleaning is sometimes recommended. Clean/wipe wearing gloves using 0.5-1% sodium hypochlorite (5,000-10,000 ppm of Cl) (household bleach) or a disinfectant with appropriate activity. Gloves should be worn. Release of chlorine gas from disinfection of large spillage can be hazardous to staff."},
+                {"type": "li", "text": "If spillage is immediately removed, general disinfection of the room is not necessary; thorough cleaning will suffice."}
+            ]}
+        ]}
+    ]},
+    { "type": "p", "text": "33. Disinfection: - Disinfection can be carried out by either thermal or chemical processes. Thermal disinfection is preferred whenever possible. It is generally more reliable than chemical processes, leaves no residues, is more easily controlled and is non-toxic.Organic matter (serum, blood, pus or faecal material) interferes with the antimicrobial efficiency of either method. The larger the numbers of microbes present the longer it takes to disinfect. Thus scrupulous cleaning before disinfection is of the greatest importance." },
+    { "type": "p", "text": "34. Thermal methods: - Although not necessary for disinfection, autoclaving or steam sterilization (or a pressure cooker) may be preferred if available for the decontamination of certain items, e.g. vaginal speculae." },
+    { "type": "p", "text": "35. Moist heat at 70-100°C:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Boiling (100°C)</b> for at least 5 minutes (holding time) is a simple and very reliable method for the inactivation of microorganisms including hepatitis B virus, human immunodeficiency virus and mycobacteria. Provided it is carefully carried out, it is a high-level disinfection procedure.The items should be thoroughly cleaned, placed in a container and covered with water. The water is heated until it reaches boiling point. Disinfection should be timed (at least 5 min) from when boiling commences. Addition of a 2% solution of sodium bicarbonate helps to prevent corrosion of the instruments and utensils. If cheatle forceps are used these should be boiled (or autoclaved) with the holder at least daily and stored dry. The boiler should be emptied and dried daily." },
+        { "type": "li", "text": "Disinfection at lower temperatures is possible (e.g. 80°C for 5 min) for items damaged by boiling, if suitable temperature controlling equipment is available." },
+        { "type": "li", "text": "Disinfection by hot water can also be performed in specially constructed washing machines e.g. for linen, bedpans, dishes and cutlery, respiratory circuits, laboratory glassware and used surgical instruments before autoclaving. In these machines the process of cleaning,hot water disinfection and drying are combined in a very effective procedure, providing some items ready for use, e.g. respiratory circuits, or safe to handle e.g. surgical instruments. The thorough initial rinsing and washing removes most of the microorganisms and shorter disinfection times may be appropriate, e.g. 70°C for 3 min, 80°C for 1 minute. If machines are used they should be regularly maintained and checked for efficacy. Low to high level disinfection is achieved depending on type of machine and complexity of the items." }
+    ]},
+    { "type": "p", "text": "36. Chemical Methods:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Before deciding to use a disinfectant, consider whether a more appropriate method is available. The main use of chemical disinfection is for heat-labile equipment where single use is not cost effective." },
+        { "type": "li", "text": "Some of these items (e.g. bronchoscopes) require high-level disinfection. A limited number of disinfectants (e.g. glutaraldehyde 2%, 6% hydrogen peroxide, 0.2-0.3% peracetic acid) can be used for this purpose. If a sporicidal action is required, immersion in 2% glutaraldehyde for at least 3 hours is required." },
+        { "type": "li", "text": "Chemical disinfectants must be made up freshly to the correct concentrations according to the manufactures’ instructions and discarded after the correct period of time or number of uses. They should be stored in clean bottles with plastic stoppers. When the bottle is empty it should be thoroughly cleaned before re-filling. Partially empty bottles should not be topped up since this will encourage contamination with and multiplication of disinfectant resistant organisms." },
+        { "type": "li", "text": "The object must be thoroughly rinsed with sterile water after disinfection. If sterile water is not available, freshly boiled water can be used. After rinsing, items must be kept dry and well protected from being recontaminated." }
+    ]},
+    { "type": "p", "text": "37. Disinfection of surfaces: - Soiled surfaces may be cleaned of visible soilage and disinfected with a chemical agent suitable for the task. On a clean surface alcohol is rapidly bactericidal and rinsing is not required." },
+    { "type": "p", "text": "38. Sterilization: - Sterilization is accomplished principally by steam under pressure (autoclaving), dry heat, by ethylene oxide gas or low temperature steam and formaldehyde." },
+    { "type": "p", "text": "39. Steam Sterilization: - Steam sterilization is the most common and preferred method employed for sterilization of all items that penetrate the skin and mucosa, provided they are not damaged by heat and moisture. Steam sterilization is dependable, non toxic, inexpensive, sporicidal, with rapid heating and good penetration of fabrics." },
+    { "type": "p", "text": "<b>Method:</b> - The steam must be applied for a specified time so that the items reach a specified temperature." },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "121°C for 20 min for unwrapped items, 30 minutes for packaged items at 1.036 bar (15.03 psi) above atmospheric pressure." },
+        { "type": "li", "text": "134°C for 4 min for unwrapped items in a gravity sterilizer or wrapped items in a vacuum assisted sterilizer at 2.026 Bar (29.41 psi) above atmospheric pressure. As a possible alternative for unwrapped instruments or utensils, a domestic pressure cooker may be used. Holding time is at least 30 min." }
+    ]},
+    { "type": "p", "text": "40. Dry heat: - Dry heat is preferred for reusable glass syringes, and ointments, powders, oils etc." },
+    { "type": "p", "text": "<b>Method:</b>- A hot air oven equipped with fan or conveyor, which will ensure even distribution of heat. The recommended temperature and time for sterilisation of medicalequipment is as follows:" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "170°C for 2 hours" },
+        { "type": "li", "text": "180°C for 1 hour" }
+    ]},
+    { "type": "p", "text": "Sterile items should be protected against recontamination." },
+    { "type": "p", "text": "41. Ethylene oxide gas: - This is used for low temperature sterilization of selected items in hospitals. Ethylene oxide gas is toxic so the manufacturers’ instructions for installation and use should be followed. There are four parameters that must be maintained to ensure EO sterilization: gas concentration, temperature, humidity, and exposure time. Gas concentration should be 450 to 1200 mg/l, temperature ranges 29° to 65°C, humidity from 45% to 85% and exposure times from two to five hours. The process has a long cycle as aeration of the items is required. Microbiological control of the process is recommended." }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "जीवाणुओं का विनाश"
+    },
+    {
+      "type": "p",
+      "text": "29. महत्वपूर्ण परिभाषाएँ:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        { "type": "li", "text": "<b>सफाई:</b> - सफाई एक ऐसी प्रक्रिया है जो किसी वस्तु से विदेशी सामग्री (जैसे मिट्टी, कार्बनिक पदार्थ, सूक्ष्म जीव) को हटाती है।" },
+        { "type": "li", "text": "<b>एंटीसेप्टिक:</b> - एक एजेंट जो सूक्ष्म जीवों की वृद्धि और विकास को रोकता है" },
+        { "type": "li", "text": "<b>एसेप्सिस:</b> - इसे सूक्ष्मजीवों से मुक्ति के रूप में परिभाषित किया जा सकता है।" },
+        { "type": "li", "text": "<b>ऑटोक्लेविंग:</b> - यह दबाव में भाप द्वारा नसबंदी है।" },
+        { "type": "li", "text": "<b>जीवाणुनाशक:</b> - यह एक एजेंट है जो बैक्टीरिया के विकास को रोकता है।" },
+        { "type": "li", "text": "<b>जीवाणुनाशक:</b> - एक एजेंट जो बैक्टीरिया को मार सकता है।" },
+        { "type": "li", "text": "<b>संदूषण:</b> - यह मिट्टी या गंदा करने का कार्य है।" },
+        { "type": "li", "text": "<b>समवर्ती कीटाणुशोधन:</b>- यह बीमारी के दौरान सभी दूषित लेखों और शरीर के निर्वहन का तत्काल कीटाणुशोधन है।" },
+        { "type": "li", "text": "<b>टर्मिनल कीटाणुशोधन:</b> - इसका अर्थ है रोगी के कमरे का उसके निर्वहन, स्थानांतरण या मृत्यु के बाद रोगी द्वारा उपयोग किए जाने वाले सभी लेखों के साथ कीटाणुशोधन।" },
+        { "type": "li", "text": "<b>कीटाणुनाशक:</b> - एजेंट जो रोगजनक सूक्ष्म जीवों को मारता है।" },
+        { "type": "li", "text": "<b>नसबंदी:</b> - इसका अर्थ है रोगजनक और गैर-रोगजनक दोनों, सभी सूक्ष्म जीवों का विनाश, जिसमें उनके बीजाणु भी शामिल हैं।" },
+        { "type": "li", "text": "<b>कीटाणुशोधन:</b> - कीटाणुशोधन एक ऐसी प्रक्रिया है जो निर्जीव वस्तुओं या त्वचा से रोगजनक सूक्ष्मजीवों की संख्या को कम करती है, लेकिन जरूरी नहीं कि जीवाणु बीजाणु, एक ऐसे स्तर तक जो स्वास्थ्य के लिए हानिकारक नहीं है।" },
+        { "type": "li", "text": "<b>उच्च स्तरीय कीटाणुशोधन:</b> - उच्च स्तरीय कीटाणुशोधन का उपयोग अक्सर एक ऐसी प्रक्रिया के लिए किया जाता है जो अन्य वनस्पति बैक्टीरिया, कवक और अधिक संवेदनशील वायरस के अलावा माइकोबैक्टीरियम ट्यूबरकुलोसिस और एंटरोवायरस को मारता है।" }
+      ]
+    },
+    { "type": "p", "text": "30. परिशोधन का स्तर ऐसा होना चाहिए कि उपकरण का उपयोग करते समय संक्रमण का कोई खतरा न हो। विधि का चुनाव कई कारकों पर निर्भर करता है, जिसमें वस्तु की सामग्री का प्रकार, शामिल जीवों की संख्या और प्रकार और रोगियों या कर्मचारियों के लिए संक्रमण का खतरा शामिल है।" },
+    { "type": "p", "text": "31. संक्रमण जोखिम का वर्गीकरण:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>कम जोखिम:</b>- सामान्य और बरकरार त्वचा के संपर्क में आने वाली वस्तुएं, या निर्जीव वातावरण जो रोगी के संपर्क में नहीं है (जैसे दीवारें, फर्श, छत, फर्नीचर, सिंक और नालियां)। सफाई और सुखाने आमतौर पर पर्याप्त होता है।" },
+        { "type": "li", "text": "<b>मध्यवर्ती जोखिम:</b>- उपकरण जो त्वचा में प्रवेश नहीं करते हैं या शरीर के बाँझ क्षेत्रों में प्रवेश नहीं करते हैं, लेकिन बरकरार श्लेष्मा झिल्ली या गैर-बरकरार त्वचा के संपर्क में हैं; या अन्य वस्तुएं जो विषैले या पारगम्य जीवों से दूषित हैं जैसे श्वसन उपकरण, जठरांत्र संबंधी एंडोस्कोप, योनि उपकरण, थर्मामीटर। कीटाणुशोधन के बाद सफाई आमतौर पर पर्याप्त होती है।" },
+        { "type": "li", "text": "<b>उच्च जोखिम:</b>- शरीर के गुहाओं और संवहनी प्रणाली सहित बाँझ ऊतकों में प्रवेश करने वाली वस्तुएं, जैसे सर्जिकल उपकरण, अंतर्गर्भाशयी उपकरण, संवहनी कैथेटर। नसबंदी के बाद सफाई की आवश्यकता होती है।" }
+    ]},
+    { "type": "p", "text": "32. सफाई के तरीके:- पूरी तरह से सफाई और सुखाने से सतह से अधिकांश जीव निकल जाएंगे और हमेशा कीटाणुशोधन और नसबंदी प्रक्रियाओं से पहले होना चाहिए। सफाई सामान्य रूप से पानी, यांत्रिक क्रिया और डिटर्जेंट के उपयोग से पूरी होती है। यह मैनुअल या मैकेनिकल हो सकता है, अल्ट्रासोनिक क्लीनर या वॉशर/डिसइंफेक्टर का उपयोग करके जो कुछ वस्तुओं की सफाई और परिशोधन की सुविधा प्रदान कर सकता है और हैंडलिंग की आवश्यकता को कम कर सकता है।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>मैनुअल सफाई:-</b>"},
+            {"type": "ul", "items": [
+                {"type": "li", "text": "कीटाणुशोधन या नसबंदी की आवश्यकता वाली सभी वस्तुओं को सफाई से पहले विघटित किया जाना चाहिए। सफाई के लिए ठंडे पानी को प्राथमिकता दी जाती है क्योंकि यह अधिकांश प्रोटीन सामग्री (रक्त, थूक, आदि) को हटा देगा जो गर्मी या कीटाणुनाशक द्वारा जमा हो जाएंगे और बाद में निकालना मुश्किल होगा। सबसे सरल, लागत प्रभावी तरीका वस्तु को अच्छी तरह से ब्रश करना है, एयरोसोल की रिहाई को रोकने के लिए ब्रश को पानी की सतह से नीचे रखना। उपयोग के बाद ब्रश को परिशोधित और सुखाया जाना चाहिए।"},
+                {"type": "li", "text": "वस्तुओं को अंत में साफ, गर्म पानी में धो लें और सुखा लें। वस्तुएं तब उपयोग या कीटाणुशोधन या नसबंदी के लिए तैयार हैं। दूषित वस्तुओं को संभालने वाले कर्मियों को व्यक्तिगत सुरक्षा के लिए अच्छी गुणवत्ता वाले दस्ताने पहनने चाहिए।"},
+                {"type": "li", "text": "अतिरिक्त सिफारिशें हाल ही में प्रकाशित हुई हैं: - एसोसिएशन फॉर द एडवांसमेंट ऑफ मेडिकल इंस्ट्रूमेंटेशन (एएएमआई) गर्म पानी / डिटर्जेंट समाधान और अंतिम कुल्ला के बाद ठंडे पानी में प्रारंभिक कुल्ला का सुझाव देता है। जेएचपीआईईजीओ, एक एजेंसी जो आमतौर पर बहुत संसाधन-गरीब सेटिंग्स में शामिल होती है, परिशोधन के लिए 0.5% तक ब्लीच के साथ ठंडे पानी में उपकरणों और अन्य गंदे सामग्रियों को भिगोने का सुझाव देती है, इसके बाद ठंडे पानी से धोना और कुल्ला करना होता है।"}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>पर्यावरणीय सफाई:-</b>"},
+            {"type": "ul", "items": [
+                {"type": "li", "text": "फर्श, सतहों, सिंक और नालियों को पानी और डिटर्जेंट से साफ किया जाना चाहिए। कीटाणुनाशकों का नियमित उपयोग अनावश्यक है।"},
+                {"type": "li", "text": "यदि रिसाव होता है, जैसे रक्त, थूक, हालांकि सफाई को प्राथमिकता दी जाती है, सफाई से पहले कीटाणुशोधन की कभी-कभी सिफारिश की जाती है। 0.5-1% सोडियम हाइपोक्लोराइट (5,000-10,000 पीपीएम सीएल) (घरेलू ब्लीच) या उचित गतिविधि वाले कीटाणुनाशक का उपयोग करके दस्ताने पहनकर साफ/पोंछें। दस्ताने पहनने चाहिए। बड़े रिसाव के कीटाणुशोधन से क्लोरीन गैस का निकलना कर्मचारियों के लिए खतरनाक हो सकता है।"},
+                {"type": "li", "text": "यदि रिसाव तुरंत हटा दिया जाता है, तो कमरे का सामान्य कीटाणुशोधन आवश्यक नहीं है; पूरी तरह से सफाई पर्याप्त होगी।"}
+            ]}
+        ]}
+    ]},
+    { "type": "p", "text": "33. कीटाणुशोधन: - कीटाणुशोधन थर्मल या रासायनिक प्रक्रियाओं द्वारा किया जा सकता है। जब भी संभव हो थर्मल कीटाणुशोधन को प्राथमिकता दी जाती है। यह आम तौर पर रासायनिक प्रक्रियाओं की तुलना में अधिक विश्वसनीय है, कोई अवशेष नहीं छोड़ता है, अधिक आसानी से नियंत्रित होता है और गैर-विषाक्त होता है। कार्बनिक पदार्थ (सीरम, रक्त, मवाद या मल सामग्री) किसी भी विधि की रोगाणुरोधी दक्षता में हस्तक्षेप करते हैं। जितने अधिक रोगाणु मौजूद होते हैं, कीटाणुरहित होने में उतना ही अधिक समय लगता है। इस प्रकार कीटाणुशोधन से पहले सावधानीपूर्वक सफाई सबसे महत्वपूर्ण है।" },
+    { "type": "p", "text": "34. थर्मल तरीके: - हालांकि कीटाणुशोधन के लिए आवश्यक नहीं है, कुछ वस्तुओं, जैसे योनि स्पेक्युला के परिशोधन के लिए उपलब्ध होने पर ऑटोक्लेविंग या भाप नसबंदी (या एक प्रेशर कुकर) को प्राथमिकता दी जा सकती है।" },
+    { "type": "p", "text": "35. 70-100°C पर नम गर्मी:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>उबालना (100°C)</b> कम से कम 5 मिनट (होल्डिंग टाइम) के लिए हेपेटाइटिस बी वायरस, मानव इम्यूनोडेफिशिएंसी वायरस और माइकोबैक्टीरिया सहित सूक्ष्मजीवों के निष्क्रियण के लिए एक सरल और बहुत विश्वसनीय तरीका है। बशर्ते इसे सावधानीपूर्वक किया जाए, यह एक उच्च स्तरीय कीटाणुशोधन प्रक्रिया है। वस्तुओं को अच्छी तरह से साफ किया जाना चाहिए, एक कंटेनर में रखा जाना चाहिए और पानी से ढका होना चाहिए। पानी को तब तक गर्म किया जाता है जब तक कि यह क्वथनांक तक नहीं पहुंच जाता। कीटाणुशोधन को तब से समयबद्ध किया जाना चाहिए (कम से कम 5 मिनट) जब उबालना शुरू हो। सोडियम बाइकार्बोनेट के 2% घोल का जोड़ उपकरणों और बर्तनों के क्षरण को रोकने में मदद करता है। यदि चीटल संदंश का उपयोग किया जाता है तो इन्हें कम से कम दैनिक धारक के साथ उबाला (या ऑटोक्लेव किया) जाना चाहिए और सूखा संग्रहीत किया जाना चाहिए। बॉयलर को खाली किया जाना चाहिए और दैनिक सुखाया जाना चाहिए।" },
+        { "type": "li", "text": "उबालने से क्षतिग्रस्त वस्तुओं के लिए कम तापमान पर कीटाणुशोधन संभव है (जैसे 80 डिग्री सेल्सियस 5 मिनट के लिए), यदि उपयुक्त तापमान नियंत्रण उपकरण उपलब्ध है।" },
+        { "type": "li", "text": "गर्म पानी से कीटाणुशोधन विशेष रूप से निर्मित वाशिंग मशीनों में भी किया जा सकता है जैसे लिनन, बेडपैन, व्यंजन और कटलरी, श्वसन सर्किट, प्रयोगशाला कांच के बने पदार्थ और ऑटोक्लेविंग से पहले इस्तेमाल किए गए सर्जिकल उपकरण। इन मशीनों में सफाई, गर्म पानी कीटाणुशोधन और सुखाने की प्रक्रिया को एक बहुत ही प्रभावी प्रक्रिया में संयोजित किया जाता है, जो उपयोग के लिए तैयार कुछ वस्तुएं प्रदान करती है, जैसे श्वसन सर्किट, या संभालने के लिए सुरक्षित जैसे सर्जिकल उपकरण। पूरी तरह से प्रारंभिक rinsing और धोने से अधिकांश सूक्ष्मजीव निकल जाते हैं और कम कीटाणुशोधन समय उपयुक्त हो सकता है, जैसे 70 डिग्री सेल्सियस 3 मिनट के लिए, 80 डिग्री सेल्सियस 1 मिनट के लिए। यदि मशीनों का उपयोग किया जाता है तो उन्हें नियमित रूप से बनाए रखा जाना चाहिए और प्रभावकारिता के लिए जांचा जाना चाहिए। मशीन के प्रकार और वस्तुओं की जटिलता के आधार पर निम्न से उच्च स्तर की कीटाणुशोधन प्राप्त की जाती है।" }
+    ]},
+    { "type": "p", "text": "36. रासायनिक तरीके:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "एक कीटाणुनाशक का उपयोग करने का निर्णय लेने से पहले, विचार करें कि क्या कोई अधिक उपयुक्त तरीका उपलब्ध है। रासायनिक कीटाणुशोधन का मुख्य उपयोग गर्मी-अस्थिर उपकरणों के लिए है जहां एकल उपयोग लागत प्रभावी नहीं है।" },
+        { "type": "li", "text": "इनमें से कुछ वस्तुओं (जैसे ब्रोंकोस्कोप) को उच्च-स्तरीय कीटाणुशोधन की आवश्यकता होती है। इस उद्देश्य के लिए सीमित संख्या में कीटाणुनाशक (जैसे ग्लूटरल्डिहाइड 2%, 6% हाइड्रोजन पेरोक्साइड, 0.2-0.3% पेरासिटिक एसिड) का उपयोग किया जा सकता है। यदि एक स्पोरिसाइडल क्रिया की आवश्यकता होती है, तो कम से कम 3 घंटे के लिए 2% ग्लूटरल्डिहाइड में विसर्जन की आवश्यकता होती है।" },
+        { "type": "li", "text": "रासायनिक कीटाणुनाशकों को निर्माताओं के निर्देशों के अनुसार सही सांद्रता में ताजा बनाया जाना चाहिए और सही अवधि या उपयोग की संख्या के बाद त्याग दिया जाना चाहिए। उन्हें प्लास्टिक स्टॉपर्स के साथ साफ बोतलों में संग्रहीत किया जाना चाहिए। जब बोतल खाली हो जाए तो इसे फिर से भरने से पहले अच्छी तरह से साफ किया जाना चाहिए। आंशिक रूप से खाली बोतलों को ऊपर नहीं उठाया जाना चाहिए क्योंकि इससे कीटाणुनाशक प्रतिरोधी जीवों के साथ संदूषण और गुणन को बढ़ावा मिलेगा।" },
+        { "type": "li", "text": "कीटाणुशोधन के बाद वस्तु को बाँझ पानी से अच्छी तरह से धोना चाहिए। यदि बाँझ पानी उपलब्ध नहीं है, तो ताजे उबले हुए पानी का उपयोग किया जा सकता है। धोने के बाद, वस्तुओं को सूखा रखना चाहिए और पुन: दूषित होने से अच्छी तरह से संरक्षित किया जाना चाहिए।" }
+    ]},
+    { "type": "p", "text": "37. सतहों का कीटाणुशोधन: - गंदी सतहों को दृश्य मिट्टी से साफ किया जा सकता है और कार्य के लिए उपयुक्त रासायनिक एजेंट से कीटाणुरहित किया जा सकता है। एक साफ सतह पर शराब तेजी से जीवाणुनाशक होती है और धोने की आवश्यकता नहीं होती है।" },
+    { "type": "p", "text": "38. नसबंदी: - नसबंदी मुख्य रूप से दबाव में भाप (ऑटोक्लेविंग), शुष्क गर्मी, एथिलीन ऑक्साइड गैस या कम तापमान वाली भाप और फॉर्मलाडेहाइड द्वारा पूरी की जाती है।" },
+    { "type": "p", "text": "39. भाप नसबंदी: - भाप नसबंदी त्वचा और श्लेष्मा में प्रवेश करने वाली सभी वस्तुओं के नसबंदी के लिए नियोजित सबसे आम और पसंदीदा तरीका है, बशर्ते कि वे गर्मी और नमी से क्षतिग्रस्त न हों। भाप नसबंदी भरोसेमंद, गैर-विषाक्त, सस्ती, स्पोरिसाइडल है, जिसमें तेजी से हीटिंग और कपड़ों का अच्छा प्रवेश होता है।" },
+    { "type": "p", "text": "<b>विधि:</b> - भाप को एक निर्दिष्ट समय के लिए लागू किया जाना चाहिए ताकि वस्तुएं एक निर्दिष्ट तापमान तक पहुंच जाएं।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "बिना लपेटी वस्तुओं के लिए 121°C 20 मिनट के लिए, पैकेज की गई वस्तुओं के लिए 30 मिनट 1.036 बार (15.03 psi) वायुमंडलीय दबाव से ऊपर।" },
+        { "type": "li", "text": "एक गुरुत्वाकर्षण स्टेरलाइज़र में बिना लपेटी वस्तुओं के लिए 134°C 4 मिनट के लिए या वैक्यूम असिस्टेड स्टेरलाइज़र में लिपटी हुई वस्तुओं के लिए 2.026 बार (29.41 psi) वायुमंडलीय दबाव से ऊपर। बिना लपेटी उपकरणों या बर्तनों के लिए एक संभावित विकल्प के रूप में, एक घरेलू प्रेशर कुकर का उपयोग किया जा सकता है। होल्डिंग समय कम से कम 30 मिनट है।" }
+    ]},
+    { "type": "p", "text": "40. शुष्क गर्मी: - पुन: प्रयोज्य ग्लास सीरिंज, और मलहम, पाउडर, तेल आदि के लिए शुष्क गर्मी को प्राथमिकता दी जाती है।" },
+    { "type": "p", "text": "<b>विधि:</b>- एक गर्म हवा का ओवन जो पंखे या कन्वेयर से सुसज्जित है, जो गर्मी का समान वितरण सुनिश्चित करेगा। चिकित्सा उपकरणों के नसबंदी के लिए अनुशंसित तापमान और समय इस प्रकार है:" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "2 घंटे के लिए 170°C" },
+        { "type": "li", "text": "1 घंटे के लिए 180°C" }
+    ]},
+    { "type": "p", "text": "बाँझ वस्तुओं को पुन: संदूषण से बचाया जाना चाहिए।" },
+    { "type": "p", "text": "41. एथिलीन ऑक्साइड गैस: - इसका उपयोग अस्पतालों में चयनित वस्तुओं के कम तापमान वाले नसबंदी के लिए किया जाता है। एथिलीन ऑक्साइड गैस विषाक्त है इसलिए स्थापना और उपयोग के लिए निर्माताओं के निर्देशों का पालन किया जाना चाहिए। ईओ नसबंदी सुनिश्चित करने के लिए चार पैरामीटर हैं जिन्हें बनाए रखा जाना चाहिए: गैस एकाग्रता, तापमान, आर्द्रता और एक्सपोजर समय। गैस की सघनता 450 से 1200 मिलीग्राम/लीटर, तापमान 29° से 65°C, आर्द्रता 45% से 85% और एक्सपोजर का समय दो से पांच घंटे तक होना चाहिए। प्रक्रिया में एक लंबा चक्र होता है क्योंकि वस्तुओं के वातन की आवश्यकता होती है। प्रक्रिया के सूक्ष्मजीवविज्ञानी नियंत्रण की सिफारिश की जाती है।" }
+  ]
 }

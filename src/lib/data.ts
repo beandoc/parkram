@@ -520,5 +520,3 @@ export const userProgress = {
     'lesson-2-1': 65,
   },
 };
-
-    

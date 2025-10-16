@@ -1,4 +1,165 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "Sputum and Vomit"
+    },
+    { "type": "p", "text": "155. Sputum:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Quantity:</b> - Normally no sputum is expectorated and its amount varies as per diseases." },
+        { "type": "li", "text": "<b>Consistency:</b> - Classified into various types according to consistency like serous, frothy, mucoid, purulent, seropurulent and hemorrhagic." },
+        { "type": "li", "text": "<b>Odour:</b> - Normally it is odourless. In chronic infection it smells foul and also in lung abscess, carcinoma and bronchiectasis." },
+        { "type": "li", "text": "<b>Colour:</b> - Presence of pus – yellow colour, Black sputum – carbon pigments is seen in excessive smoking, Presence of blood (haemoptysis)- appears as bright or dark red. Bright red and frothy sputum indicates fresh bleeding." }
+    ]},
+    { "type": "p", "text": "156. Examination of sputum:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Sputum for AFB (Acid-fast bacilli)" },
+        { "type": "li", "text": "Sputum for culture" }
+    ]},
+    { "type": "p", "text": "Method of collecting sputum specimen" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Waterproof disposable sputum mug or wide mouthed containers are used to collect sputum specimen." },
+        { "type": "li", "text": "The patient should be given the container on the previous evening and is instructed to raise the material from the lungs by coughing and not simply expectorating the saliva or discharges from the nose or throat." },
+        { "type": "li", "text": "The sputum should be collected in the morning before brushing the teeth and taking the food." },
+        { "type": "li", "text": "Mouth can be rinsed with plain water and not with any antiseptic mouthwashes." }
+    ]},
+    { "type": "p", "text": "157. Vomitus:-" },
+    { "type": "p", "text": "158. Vomiting is the forceful expulsion of the contents of one’s stomach through the mouth and sometimes the nose." },
+    { "type": "p", "text": "159. Observation of vomitus:- Vomitus is the material, which is excreted through a forcible ejection of the contents of stomach. Emesis or vomiting is due to GI tract disorders, poisoning, anesthetics and irritation of vomiting center etc." },
+    { "type": "p", "text": "160. Points to be observed are:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Relationship to the intake of food." },
+        { "type": "li", "text": "Whether it causes pain or relieves pain" },
+        { "type": "li", "text": "The number and the amount of vomit in 24 hrs." },
+        { "type": "li", "text": "Manner of ejection." },
+        { "type": "li", "text": "Effortless seen in intestinal obstruction and in pyloric stenosis." }
+    ]},
+    { "type": "p", "text": "161. Contents:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Gastric secretions and likewise vomit are highly acidic." },
+        { "type": "li", "text": "Fresh blood in the vomit is termed hematemesis (“blood vomiting”)." },
+        { "type": "li", "text": "Altered blood bears resemblance to coffee grounds (as the iron in the blood is oxidized) and, when this matter is identified, the term “coffee ground vomiting” is used." },
+        { "type": "li", "text": "Bile can enter the vomit during subsequent heaves due to duodenal contraction if the vomiting is severe." },
+        { "type": "li", "text": "Faecal vomiting is often a consequence of intestinal obstruction or a gastrocolic fistula and is treated as a warning sign of this potentially serious problem (“signum mali ominis”)." }
+    ]},
+    { "type": "p", "text": "161. Colour of vomit:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Bright red in the vomit suggests bleeding from the esophagus" },
+        { "type": "li", "text": "Dark red vomit with liver-like clots suggests profuse bleeding in the stomach, such as from a perforated ulcer" },
+        { "type": "li", "text": "Coffee ground-like vomit suggests less severe bleeding in the stomach, because the gastric acid has had time to change the composition of the blood" },
+        { "type": "li", "text": "Yellow vomit suggests bile. This indicates that the pyloric valve is open and bile is flowing into the stomach from the duodenum. (This is more common in older people.)" }
+    ]},
+    { "type": "p", "text": "162. General Instructions for Vomitus Collection:-" },
+    { "type": "p", "text": "Labels on vomitus collection tubes must be completed as thoroughly as possible and should include:" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Patient’s name, rank, P.NO" },
+        { "type": "li", "text": "Date of specimen collection" },
+        { "type": "li", "text": "Each vomitus specimen submitted to lab must be accompanied by a Lab Form" }
+    ]},
+    { "type": "p", "text": "163. The Lab Form must be filled out as completely as possible and should include:" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Patient information- first and last name, age, sex" },
+        { "type": "li", "text": "Specimen information- Date of specimen collection, Specimen type" },
+        { "type": "li", "text": "Outbreak Name- write the name of the outbreak somewhere on the form- in the future new submission forms will have a field for outbreak information Each vomitus specimen container must be placed in its individual plastic bag Microbiology" }
+    ]},
+    { "type": "p", "text": "164. Vomitus kits:- The kits should contain:" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "One pair of gloves" },
+        { "type": "li", "text": "One plastic spoon" },
+        { "type": "li", "text": "One screw-top specimen cup or specimen bottle." },
+        { "type": "li", "text": "One plastic biohazard bags or zip-lock bags" },
+        { "type": "li", "text": "Absorbent sheets to place in the bag with specimens" },
+        { "type": "li", "text": "Lab Form" }
+    ]},
+    { "type": "p", "text": "165. Specific instructions:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "The ill person should vomit directly into a sterile screw-top specimen cup" },
+        { "type": "li", "text": "If this is not possible, the ill person should vomit in a container, bowl or plastic bag and then transfer the vomitus to the screw capped container with a clean spoon" },
+        { "type": "li", "text": "Place the cap securely on the container and tape the lid in place" },
+        { "type": "li", "text": "Place the tube into a plastic bag and refrigerate until shipped" },
+        { "type": "li", "text": "The local health department should arrange for pick up or have the specimens mailed as soon as possible" }
+    ]}
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "थूक और उल्टी"
+    },
+    { "type": "p", "text": "155. थूक:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>मात्रा:</b> - सामान्य रूप से कोई थूक नहीं निकलता है और इसकी मात्रा बीमारियों के अनुसार बदलती रहती है।" },
+        { "type": "li", "text": "<b>स्थिरता:</b> - स्थिरता के अनुसार विभिन्न प्रकारों में वर्गीकृत किया गया है जैसे सीरस, झागदार, म्यूकॉइड, प्यूरुलेंट, सेरोप्यूरुलेंट और रक्तस्रावी।" },
+        { "type": "li", "text": "<b>गंध:</b> - सामान्य रूप से यह गंधहीन होता है। पुरानी संक्रमण में यह दुर्गंधयुक्त होता है और फेफड़ों के फोड़े, कार्सिनोमा और ब्रोन्किइक्टेसिस में भी।" },
+        { "type": "li", "text": "<b>रंग:</b> - मवाद की उपस्थिति - पीला रंग, काला थूक - कार्बन पिगमेंट अत्यधिक धूम्रपान में देखा जाता है, रक्त की उपस्थिति (हेमोप्टाइसिस) - चमकीले या गहरे लाल रंग के रूप में दिखाई देती है। चमकीला लाल और झागदार थूक ताजा रक्तस्राव का संकेत देता है।" }
+    ]},
+    { "type": "p", "text": "156. थूक की जांच:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "एएफबी (एसिड-फास्ट बेसिली) के लिए थूक" },
+        { "type": "li", "text": "कल्चर के लिए थूक" }
+    ]},
+    { "type": "p", "text": "थूक का नमूना एकत्र करने की विधि" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "थूक का नमूना एकत्र करने के लिए वाटरप्रूफ डिस्पोजेबल थूक मग या चौड़े मुंह वाले कंटेनरों का उपयोग किया जाता है।" },
+        { "type": "li", "text": "रोगी को पिछली शाम को कंटेनर दिया जाना चाहिए और उसे खांसकर फेफड़ों से सामग्री उठाने का निर्देश दिया जाता है, न कि केवल लार या नाक या गले से निकलने वाले स्राव को थूकने का।" },
+        { "type": "li", "text": "थूक को सुबह दांतों को ब्रश करने और भोजन करने से पहले एकत्र किया जाना चाहिए।" },
+        { "type": "li", "text": "मुंह को सादे पानी से धोया जा सकता है, न कि किसी एंटीसेप्टिक माउथवॉश से।" }
+    ]},
+    { "type": "p", "text": "157. उल्टी:-" },
+    { "type": "p", "text": "158. उल्टी मुंह और कभी-कभी नाक के माध्यम से किसी के पेट की सामग्री का forceful निष्कासन है।" },
+    { "type": "p", "text": "159. उल्टी का अवलोकन:- उल्टी वह सामग्री है, जो पेट की सामग्री के एक जबरदस्त इजेक्शन के माध्यम से उत्सर्जित होती है। उल्टी या उल्टी जीआई पथ विकारों, विषाक्तता, एनेस्थेटिक्स और उल्टी केंद्र की जलन आदि के कारण होती है।" },
+    { "type": "p", "text": "160. देखे जाने वाले बिंदु हैं:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "भोजन के सेवन से संबंध।" },
+        { "type": "li", "text": "क्या यह दर्द का कारण बनता है या दर्द से राहत देता है" },
+        { "type": "li", "text": "24 घंटे में उल्टी की संख्या और मात्रा।" },
+        { "type": "li", "text": "इजेक्शन का तरीका।" },
+        { "type": "li", "text": "आंतों की रुकावट और पाइलोरिक स्टेनोसिस में सहजता से देखा गया।" }
+    ]},
+    { "type": "p", "text": "161. सामग्री:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "गैस्ट्रिक स्राव और इसी तरह की उल्टी अत्यधिक अम्लीय होती है।" },
+        { "type": "li", "text": "उल्टी में ताजा खून को हेमाटेमेसिस ('खून की उल्टी') कहा जाता है।" },
+        { "type": "li", "text": "बदला हुआ खून कॉफी के मैदान जैसा दिखता है (क्योंकि खून में लोहा ऑक्सीकृत हो जाता है) और, जब इस मामले की पहचान की जाती है, तो 'कॉफी ग्राउंड उल्टी' शब्द का प्रयोग किया जाता है।" },
+        { "type": "li", "text": "यदि उल्टी गंभीर हो तो ग्रहणी के संकुचन के कारण बाद के उबकाई के दौरान पित्त उल्टी में प्रवेश कर सकता है।" },
+        { "type": "li", "text": "मल की उल्टी अक्सर आंतों की रुकावट या गैस्ट्रोकोलिक फिस्टुला का परिणाम होती है और इसे इस संभावित गंभीर समस्या ('सिग्नम माली ओमिनिस') के चेतावनी संकेत के रूप में माना जाता है।" }
+    ]},
+    { "type": "p", "text": "161. उल्टी का रंग:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "उल्टी में चमकीला लाल अन्नप्रणाली से रक्तस्राव का सुझाव देता है" },
+        { "type": "li", "text": "जिगर जैसे थक्कों के साथ गहरे लाल रंग की उल्टी पेट में प्रचुर मात्रा में रक्तस्राव का सुझाव देती है, जैसे कि एक छिद्रित अल्सर से" },
+        { "type": "li", "text": "कॉफी के मैदान जैसी उल्टी पेट में कम गंभीर रक्तस्राव का सुझाव देती है, क्योंकि गैस्ट्रिक एसिड को रक्त की संरचना को बदलने का समय मिला है" },
+        { "type": "li", "text": "पीली उल्टी पित्त का सुझाव देती है। यह इंगित करता है कि पाइलोरिक वाल्व खुला है और पित्त ग्रहणी से पेट में बह रहा है। (यह वृद्ध लोगों में अधिक आम है।)" }
+    ]},
+    { "type": "p", "text": "162. उल्टी संग्रह के लिए सामान्य निर्देश:-" },
+    { "type": "p", "text": "उल्टी संग्रह ट्यूबों पर लेबल यथासंभव पूरी तरह से पूरे किए जाने चाहिए और इसमें शामिल होना चाहिए:" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "रोगी का नाम, रैंक, पी.एनओ" },
+        { "type": "li", "text": "नमूना संग्रह की तिथि" },
+        { "type": "li", "text": "प्रयोगशाला में प्रस्तुत प्रत्येक उल्टी का नमूना एक लैब फॉर्म के साथ होना चाहिए" }
+    ]},
+    { "type": "p", "text": "163. लैब फॉर्म को यथासंभव पूरी तरह से भरा जाना चाहिए और इसमें शामिल होना चाहिए:" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "रोगी की जानकारी- पहला और अंतिम नाम, आयु, लिंग" },
+        { "type": "li", "text": "नमूना जानकारी- नमूना संग्रह की तिथि, नमूना प्रकार" },
+        { "type": "li", "text": "प्रकोप का नाम- फॉर्म पर कहीं प्रकोप का नाम लिखें- भविष्य में नए सबमिशन फॉर्म में प्रकोप की जानकारी के लिए एक फ़ील्ड होगी प्रत्येक उल्टी नमूना कंटेनर को उसके अलग प्लास्टिक बैग में रखा जाना चाहिए माइक्रोबायोलॉजी" }
+    ]},
+    { "type": "p", "text": "164. उल्टी किट:- किट में होना चाहिए:" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "एक जोड़ी दस्ताने" },
+        { "type": "li", "text": "एक प्लास्टिक का चम्मच" },
+        { "type": "li", "text": "एक स्क्रू-टॉप नमूना कप या नमूना बोतल।" },
+        { "type": "li", "text": "एक प्लास्टिक बायोहाजार्ड बैग या ज़िप-लॉक बैग" },
+        { "type": "li", "text": "नमूनों के साथ बैग में रखने के लिए शोषक चादरें" },
+        { "type": "li", "text": "लैब फॉर्म" }
+    ]},
+    { "type": "p", "text": "165. विशिष्ट निर्देश:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "बीमार व्यक्ति को सीधे एक बाँझ स्क्रू-टॉप नमूना कप में उल्टी करनी चाहिए" },
+        { "type": "li", "text": "यदि यह संभव नहीं है, तो बीमार व्यक्ति को एक कंटेनर, कटोरे या प्लास्टिक की थैली में उल्टी करनी चाहिए और फिर एक साफ चम्मच के साथ उल्टी को स्क्रू कैप्ड कंटेनर में स्थानांतरित करना चाहिए" },
+        { "type": "li", "text": "कैप को कंटेनर पर सुरक्षित रूप से रखें और ढक्कन को जगह पर टेप करें" },
+        { "type": "li", "text": "ट्यूब को प्लास्टिक की थैली में रखें और शिप किए जाने तक रेफ्रिजरेट करें" },
+        { "type": "li", "text": "स्थानीय स्वास्थ्य विभाग को पिक-अप की व्यवस्था करनी चाहिए या जितनी जल्दी हो सके नमूनों को मेल करवाना चाहिए" }
+    ]}
+  ]
 }

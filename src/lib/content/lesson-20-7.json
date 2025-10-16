@@ -1,4 +1,319 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "Urine"
+    },
+    { "type": "p", "text": "133. Normal urine characteristics" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Volume:</b> - 1000-2000 ml/24 hrs, which depends upon water intake. In cold weather it is increased and hot weather it is decreased." },
+        { "type": "li", "text": "<b>Colour:</b>- Amber coloured. When the quantity is increased the colour becomes pale yellow and when the quantity is decreased, the colour becomes deep yellow." },
+        { "type": "li", "text": "<b>Appearance:</b> - Normal urine is clear with no deposit." },
+        { "type": "li", "text": "<b>Odour:</b>- Normal urine has aromatic odour. When it is collected and kept for a long time, strong ammonical smell comes due to decomposition of urea." },
+        { "type": "li", "text": "<b>Reaction:</b> - Normal urine is slightly acidic." },
+        { "type": "li", "text": "<b>Specific gravity:</b> - Varies due to the substance dissolved in the urine from 1.016-1.025." },
+        { "type": "li", "text": [
+            {"type": "p", "text": "<b>Constituents of the urine:</b>- Normal urine contains:"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "Water – 96%"},
+                {"type": "li", "text": "Urea – 2%"},
+                {"type": "li", "text": "Uric acid"},
+                {"type": "li", "text": "Creatine chlorides"},
+                {"type": "li", "text": "Phosphates"},
+                {"type": "li", "text": "Sulphates"},
+                {"type": "li", "text": "Oxalates"}
+            ]}
+        ]}
+    ]},
+    { "type": "p", "text": "134. Uric acids and urates are formed from tissue breakdown; chlorides from Nacl intake in the food. Oxalates, phosphates and sulphates are derived from vegetable." },
+    { "type": "p", "text": "135. Articles required for urine testing" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Test tubes 4 to 6 on a test tube rack- to test urine" },
+        { "type": "li", "text": "Test tube holder" },
+        { "type": "li", "text": "Sprit lamp" },
+        { "type": "li", "text": "Match box" },
+        { "type": "li", "text": "Kidney tray - to discard waste" },
+        { "type": "li", "text": "Duster/rag pieces - to wipe the outside of tube before heating" },
+        { "type": "li", "text": "Acetic acid - to test albumin" },
+        { "type": "li", "text": "Nitric acid or sulphosalicylic acid- to test urine for albumin" },
+        { "type": "li", "text": "Red and blue litmus paper- to test reaction of urine" },
+        { "type": "li", "text": "Urinometer - to measure the specific gravity of urine" },
+        { "type": "li", "text": "Benedicts solution- to test urine for sugar" },
+        { "type": "li", "text": "Glass jar- to measure amount of urine" },
+        { "type": "li", "text": "Pipettes-2 - to measure drops of urine or reagent" }
+    ]},
+    { "type": "p", "text": "Method: - Testing sugar in urine: -" },
+    { "type": "p", "text": "Take 5 ml Benedict solution in a test tube." },
+    { "type": "p", "text": "Boil it for 5 min if there is no change in the colour adds 8-10 drops of urine and boil again." },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Blue = no deposit - no sugar" },
+        { "type": "li", "text": "Green = no deposit - 1% + sugar" },
+        { "type": "li", "text": "Green = yellow deposit - 2% ++ sugar" },
+        { "type": "li", "text": "Orange = 3% +++ sugar" },
+        { "type": "li", "text": "Red = 5% ++++ sugar" }
+    ]},
+    { "type": "p", "text": "136. Abnormalities of Urine:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Polyuria- increased output/volume of urine." },
+        { "type": "li", "text": "Oliguria- decreases in urinary output." },
+        { "type": "li", "text": "Anuria-absence/cessation of urinary output." },
+        { "type": "li", "text": "Retention of urine-inability to pass urine." }
+    ]},
+    { "type": "p", "text": "137. Characteristics of abnormal urine:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Volume:</b> - Abnormal increase in the volume is known as polyuria. It is found in diabetes mellitus or diabetes insipidus. Decreased quantity of urine is called oliguria and is found in the heart, Kidney disease, shock etc. Total absence of urine is known as anuria" },
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>Colour:</b> -"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "Green or yellow- Bile salts and bile pigment"},
+                {"type": "li", "text": "Reddish brown- Urobilinogen"},
+                {"type": "li", "text": "Bright red- A large amount of fresh blood"},
+                {"type": "li", "text": "Smokey or pink- Small amount of fresh blood/few drops of blood"},
+                {"type": "li", "text": "Intake of medicine can cause abnormal colours of urine when the kidney excretes it. Blood in the urine is termed as haematuria."}
+            ]}
+        ]},
+        { "type": "li", "text": "<b>Odour:</b> - Sweetish or fruity odour is due to the presence of ketone bodies in diabetic patients." },
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>Appearance:</b> - Cloudy appearance due to the presence of amorphous phosphates, which disappears with dilution of acetic acid."},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "Urates give a cloudy appearance, which disappear on heating."},
+                {"type": "li", "text": "Turbidity is due to presence of pus."},
+                {"type": "li", "text": "Deposits are due to presence of pus, stones, mucus, or uric acid."}
+            ]}
+        ]},
+        { "type": "li", "text": "<b>Reaction:</b> when there is cystitis reaction may be alkaline." },
+        { "type": "li", "text": "<b>Specific gravity:</b> May be high in diabetes and low in kidney diseases when urine is not concentrated." }
+    ]},
+    { "type": "p", "text": "138. Types of examination:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Urine for RE/ME" },
+        { "type": "li", "text": "Urine for culture" },
+        { "type": "li", "text": "Urine collection for 24 hrs" }
+    ]},
+    { "type": "p", "text": "139. Collection of Urine Specimen." },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>Method of collecting single urine specimen:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "Morning specimens are collected."},
+                {"type": "li", "text": "100 ml to 120 ml of urine will be sufficient for the usual tests."},
+                {"type": "li", "text": "After cleaning the genital area, the patient passes urine into a clean urinal or a clean kidney tray or directly into the specimen bottle, taking care not to spill the urine on the outside of the container."},
+                {"type": "li", "text": "Condom drainage for unconscious patient and babies."}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>Method of collecting midstream specimen for culture:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "Ask the patient to clean the genital area thoroughly."},
+                {"type": "li", "text": "The patient begins to void into the toilet, commode or bedpan. Then the patient stops the stream of urine, the sterile container is positioned and continues to void into the container. When enough urine has been voided, for the specimen, the patient stops the stream again. Then removes the container."},
+                {"type": "li", "text": "Catheterization may be necessary to get specimens from unconscious patient."}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>Method of collecting 24 hours urine specimen:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "The collection of urine begins at 6 am."},
+                {"type": "li", "text": "Ask the patient to void at 6 am and discard the whole urine."},
+                {"type": "li", "text": "All the subsequent voiding should be measured and collected in the bottle, which is labeled. Continue to collect till next morning."},
+                {"type": "li", "text": "Ask the patient to void at 6 am on next day and add it to the urine previously collected."},
+                {"type": "li", "text": "It is necessary to add preservatives to the urine to prevent decomposition and multiplication of bacteria."}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>Collecting a Specimen from a Foley Catheter:</b> - Sterile urine specimens can be obtained from closed drainage systems by inserting a sterile needle attached to a 3-ml syringe through a drainage port in the tubing. Aspiration of urine from catheters can be done only with self-sealing rubber catheters-not plastic, silicone, or silastic catheters. When self-sealing rubber catheters are used, the needle is inserted just above the place where the catheter is attached to the drainage tubing. The area from which to obtain urine may be marked by a patch on the catheter. To collect a specimen from a Foley (retention) catheter or a drainage tube, the nursing staff follows these steps:"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "Use disposable gloves."},
+                {"type": "li", "text": "Wipe the area where the needle will be inserted with a disinfectant swab. The site should be remote from the tube leading to the balloon to avoid puncturing this tube. Disinfecting the needle insertion site removes or destroys any microorganisms on the surface of the catheter thereby avoiding contamination of the needle and the entrance of microorganisms into the catheter."},
+                {"type": "li", "text": "If there is no urine in the catheter, clamp the drainage tubing for about 30 minutes. This allows fresh urine to collect in the catheter."},
+                {"type": "li", "text": "Unclamp the catheter."},
+                {"type": "li", "text": "Insert the needle at a 30- to 45-degree angle (Figure). This angle of entrance facilitates self-sealing the rubber."},
+                {"type": "li", "text": "Withdraw the required amount of urine, for example 3 ml for a urine culture or 30 ml for a routine urinalysis."},
+                {"type": "li", "text": "Transfer the urine to the specimen container. Make sure the needle does not touch the outside of the container, if a sterile culture tube is used."},
+                {"type": "li", "text": "Cap the container."},
+                {"type": "li", "text": "Remove gloves and discard appropriately."},
+                {"type": "li", "text": "Label the container, and send the urine to the laboratory immediately for analysis or refrigeration."},
+                {"type": "li", "text": "Record collection of the specimen and any pertinent observations of the urine on the appropriate records."}
+            ]}
+        ]}
+    ]},
+    { "type": "p", "text": "140. Measuring Urinary Output: - Urine volume depends on fluid intake, the amount of solutes to be excreted, loss of fluid in perspiration and exhaled air, the cardiac status and renal status of the client, hormonal influences, and the amount of fluid ingested. Normally, the kidneys produce urine continuously at the rate of 60 to 120 ml per hour (720 to 1440 ml per day) in the adult, but the rate may be as high as 2000 ml per day if fluid intake is high. Urine outputs below 30 ml per hour may indicate kidney malfunction and must be reported. Urine production of more than 2000 ml per day or 55 ml per hr constitutes polyuria. In children, normal values for urine volumes are 300 to 1500 ml per day. To measure fluid output, the nursing staff follows these steps: -" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Wear disposable gloves to prevent contact with microorganisms or blood in urine." },
+        { "type": "li", "text": "Ask the client to void in a urinal or bedpan." },
+        { "type": "li", "text": "If the client needs to defecate, collect the specimen separately or, for a female client who uses a bedpan, collect it at another time." },
+        { "type": "li", "text": "Pour the voided urine into a calibrated container." },
+        { "type": "li", "text": "Holding the container at eye level, read the amount in the container. Containers usually have a measuring scale on the inside." },
+        { "type": "li", "text": "If a specimen is required, pour some urine into the specimen container and discard the remainder unless all urine is to be saved" },
+        { "type": "li", "text": "Record the amount on the fluid intake and output sheet, which may be at the bedside or in the bathroom." },
+        { "type": "li", "text": "Remove gloves, and wash hands." },
+        { "type": "li", "text": "Total and document the amount of output at the end of each shift and at the end of 24 hours on the client’s chart." }
+    ]},
+    { "type": "p", "text": "141. Many clients can measure and record their own urine output when it is explained to them. When measuring urine from a client who has an indwelling catheter, the nursing staff follows these steps: -" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Use disposable gloves." },
+        { "type": "li", "text": "Take the calibrated container to the bedside." },
+        { "type": "li", "text": "Place the container under the urine collection bag so that the spout of the bag is above the container but not touching it. The calibrated container is not sterile, but the inside of the collection bag is sterile." },
+        { "type": "li", "text": "Open the spout and permit the urine to flow into the container." },
+        { "type": "li", "text": "Close the spout, then proceed as above." }
+    ]}
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "मूत्र"
+    },
+    { "type": "p", "text": "133. सामान्य मूत्र विशेषताएँ" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>मात्रा:</b> - 1000-2000 मिली/24 घंटे, जो पानी के सेवन पर निर्भर करता है। ठंडे मौसम में यह बढ़ जाता है और गर्म मौसम में यह घट जाता है।" },
+        { "type": "li", "text": "<b>रंग:</b>- एम्बर रंग का। जब मात्रा बढ़ जाती है तो रंग हल्का पीला हो जाता है और जब मात्रा घट जाती है, तो रंग गहरा पीला हो जाता है।" },
+        { "type": "li", "text": "<b>दिखावट:</b> - सामान्य मूत्र साफ होता है और इसमें कोई जमाव नहीं होता है।" },
+        { "type": "li", "text": "<b>गंध:</b>- सामान्य मूत्र में सुगंधित गंध होती है। जब इसे इकट्ठा करके लंबे समय तक रखा जाता है, तो यूरिया के अपघटन के कारण तेज अमोनिया की गंध आती है।" },
+        { "type": "li", "text": "<b>प्रतिक्रिया:</b> - सामान्य मूत्र थोड़ा अम्लीय होता है।" },
+        { "type": "li", "text": "<b>विशिष्ट गुरुत्व:</b> - मूत्र में घुले पदार्थ के कारण 1.016-1.025 से भिन्न होता है।" },
+        { "type": "li", "text": [
+            {"type": "p", "text": "<b>मूत्र के घटक:</b>- सामान्य मूत्र में होता है:"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "पानी – 96%"},
+                {"type": "li", "text": "यूरिया – 2%"},
+                {"type": "li", "text": "यूरिक एसिड"},
+                {"type": "li", "text": "क्रिएटिन क्लोराइड"},
+                {"type": "li", "text": "फॉस्फेट"},
+                {"type": "li", "text": "सल्फेट"},
+                {"type": "li", "text": "ऑक्सालेट"}
+            ]}
+        ]}
+    ]},
+    { "type": "p", "text": "134. यूरिक एसिड और यूरेट्स ऊतक के टूटने से बनते हैं; भोजन में Nacl के सेवन से क्लोराइड। ऑक्सालेट, फॉस्फेट और सल्फेट सब्जी से प्राप्त होते हैं।" },
+    { "type": "p", "text": "135. मूत्र परीक्षण के लिए आवश्यक लेख" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "टेस्ट ट्यूब 4 से 6 एक टेस्ट ट्यूब रैक पर- मूत्र का परीक्षण करने के लिए" },
+        { "type": "li", "text": "टेस्ट ट्यूब धारक" },
+        { "type": "li", "text": "स्प्रिट लैंप" },
+        { "type": "li", "text": "माचिस की डिब्बी" },
+        { "type": "li", "text": "गुर्दे की ट्रे - कचरे को त्यागने के लिए" },
+        { "type": "li", "text": "डस्टर/चिथड़े के टुकड़े - गर्म करने से पहले ट्यूब के बाहर पोंछने के लिए" },
+        { "type": "li", "text": "एसिटिक एसिड - एल्ब्यूमिन का परीक्षण करने के लिए" },
+        { "type": "li", "text": "नाइट्रिक एसिड या सल्फोसैलिसिलिक एसिड- एल्ब्यूमिन के लिए मूत्र का परीक्षण करने के लिए" },
+        { "type": "li", "text": "लाल और नीला लिटमस पेपर- मूत्र की प्रतिक्रिया का परीक्षण करने के लिए" },
+        { "type": "li", "text": "यूरिनोमीटर - मूत्र के विशिष्ट गुरुत्व को मापने के लिए" },
+        { "type": "li", "text": "बेनेडिक्ट्स समाधान- चीनी के लिए मूत्र का परीक्षण करने के लिए" },
+        { "type": "li", "text": "ग्लास जार- मूत्र की मात्रा मापने के लिए" },
+        { "type": "li", "text": "पिपेट्स-2 - मूत्र या अभिकर्मक की बूंदों को मापने के लिए" }
+    ]},
+    { "type": "p", "text": "विधि: - मूत्र में चीनी का परीक्षण: -" },
+    { "type": "p", "text": "एक टेस्ट ट्यूब में 5 मिलीलीटर बेनेडिक्ट घोल लें।" },
+    { "type": "p", "text": "इसे 5 मिनट तक उबालें यदि रंग में कोई बदलाव नहीं होता है तो 8-10 बूंद मूत्र डालें और फिर से उबालें।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "नीला = कोई जमाव नहीं - कोई चीनी नहीं" },
+        { "type": "li", "text": "हरा = कोई जमाव नहीं - 1% + चीनी" },
+        { "type": "li", "text": "हरा = पीला जमाव - 2% ++ चीनी" },
+        { "type": "li", "text": "नारंगी = 3% +++ चीनी" },
+        { "type": "li", "text": "लाल = 5% ++++ चीनी" }
+    ]},
+    { "type": "p", "text": "136. मूत्र की असामान्यताएं:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "पॉलीयूरिया- मूत्र का बढ़ा हुआ उत्पादन/मात्रा।" },
+        { "type": "li", "text": "ओलिगुरिया- मूत्र उत्पादन में कमी।" },
+        { "type": "li", "text": "एनुरिया-मूत्र उत्पादन की अनुपस्थिति/समाप्ति।" },
+        { "type": "li", "text": "मूत्र का प्रतिधारण-मूत्र पारित करने में असमर्थता।" }
+    ]},
+    { "type": "p", "text": "137. असामान्य मूत्र की विशेषताएं:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>मात्रा:</b> - मात्रा में असामान्य वृद्धि को पॉलीयूरिया के रूप में जाना जाता है। यह मधुमेह मेलेटस या मधुमेह इन्सिपिडस में पाया जाता है। मूत्र की घटी हुई मात्रा को ओलिगुरिया कहा जाता है और यह हृदय, गुर्दे की बीमारी, सदमे आदि में पाया जाता है। मूत्र की कुल अनुपस्थिति को एनुरिया के रूप में जाना जाता है" },
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>रंग:</b> -"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "हरा या पीला- पित्त लवण और पित्त वर्णक"},
+                {"type": "li", "text": "लाल भूरा- यूरोबिलिनोजेन"},
+                {"type": "li", "text": "चमकीला लाल- बड़ी मात्रा में ताजा खून"},
+                {"type": "li", "text": "धुएँ के रंग का या गुलाबी- थोड़ी मात्रा में ताजा खून/खून की कुछ बूँदें"},
+                {"type": "li", "text": "दवा का सेवन मूत्र के असामान्य रंगों का कारण बन सकता है जब गुर्दे इसे उत्सर्जित करते हैं। मूत्र में रक्त को हेमट्यूरिया कहा जाता है।"}
+            ]}
+        ]},
+        { "type": "li", "text": "<b>गंध:</b> - मधुमेह के रोगियों में कीटोन बॉडी की उपस्थिति के कारण मीठी या फल जैसी गंध होती है।" },
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>दिखावट:</b> - अनाकार फॉस्फेट की उपस्थिति के कारण बादल जैसा दिखना, जो एसिटिक एसिड के कमजोर पड़ने से गायब हो जाता है।"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "यूरेट्स एक बादल जैसा रूप देते हैं, जो गर्म करने पर गायब हो जाता है।"},
+                {"type": "li", "text": "मैलापन मवाद की उपस्थिति के कारण होता है।"},
+                {"type": "li", "text": "जमाव मवाद, पथरी, बलगम, या यूरिक एसिड की उपस्थिति के कारण होता है।"}
+            ]}
+        ]},
+        { "type": "li", "text": "<b>प्रतिक्रिया:</b> जब सिस्टिटिस होता है तो प्रतिक्रिया क्षारीय हो सकती है।" },
+        { "type": "li", "text": "<b>विशिष्ट गुरुत्व:</b> मधुमेह में अधिक हो सकता है और गुर्दे की बीमारियों में कम हो सकता है जब मूत्र केंद्रित नहीं होता है।" }
+    ]},
+    { "type": "p", "text": "138. परीक्षा के प्रकार:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "आरई/एमई के लिए मूत्र" },
+        { "type": "li", "text": "कल्चर के लिए मूत्र" },
+        { "type": "li", "text": "24 घंटे के लिए मूत्र संग्रह" }
+    ]},
+    { "type": "p", "text": "139. मूत्र नमूना का संग्रह।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>एकल मूत्र नमूना एकत्र करने की विधि:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "सुबह के नमूने एकत्र किए जाते हैं।"},
+                {"type": "li", "text": "100 मिली से 120 मिली मूत्र सामान्य परीक्षणों के लिए पर्याप्त होगा।"},
+                {"type": "li", "text": "जननांग क्षेत्र को साफ करने के बाद, रोगी एक साफ मूत्रालय या एक साफ गुर्दे की ट्रे में या सीधे नमूना बोतल में मूत्र त्याग करता है, इस बात का ध्यान रखते हुए कि मूत्र कंटेनर के बाहर न गिरे।"},
+                {"type": "li", "text": "बेहोश रोगी और बच्चों के लिए कंडोम जल निकासी।"}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>कल्चर के लिए मध्यधारा नमूना एकत्र करने की विधि:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "रोगी से जननांग क्षेत्र को अच्छी तरह से साफ करने के लिए कहें।"},
+                {"type": "li", "text": "रोगी शौचालय, कमोड या बेडपैन में पेशाब करना शुरू कर देता है। फिर रोगी मूत्र की धारा को रोकता है, बाँझ कंटेनर को रखा जाता है और कंटेनर में पेशाब करना जारी रखता है। जब नमूने के लिए पर्याप्त मूत्र निकल जाता है, तो रोगी फिर से धारा को रोकता है। फिर कंटेनर को हटा देता है।"},
+                {"type": "li", "text": "बेहोश रोगी से नमूने प्राप्त करने के लिए कैथीटेराइजेशन आवश्यक हो सकता है।"}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>24 घंटे मूत्र नमूना एकत्र करने की विधि:-</b>"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "मूत्र का संग्रह सुबह 6 बजे शुरू होता है।"},
+                {"type": "li", "text": "रोगी को सुबह 6 बजे पेशाब करने के लिए कहें और पूरे मूत्र को त्याग दें।"},
+                {"type": "li", "text": "सभी बाद के पेशाब को मापा जाना चाहिए और बोतल में एकत्र किया जाना चाहिए, जिस पर लेबल लगा हो। अगली सुबह तक इकट्ठा करना जारी रखें।"},
+                {"type": "li", "text": "रोगी को अगले दिन सुबह 6 बजे पेशाब करने के लिए कहें और इसे पहले से एकत्र किए गए मूत्र में जोड़ें।"},
+                {"type": "li", "text": "अपघटन और बैक्टीरिया के गुणन को रोकने के लिए मूत्र में परिरक्षक जोड़ना आवश्यक है।"}
+            ]}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>फोली कैथेटर से एक नमूना एकत्र करना:</b> - एक 3-मिलीलीटर सिरिंज से जुड़ी एक बाँझ सुई को टयूबिंग में एक जल निकासी बंदरगाह के माध्यम से डालकर बंद जल निकासी प्रणालियों से बाँझ मूत्र के नमूने प्राप्त किए जा सकते हैं। कैथेटर से मूत्र की आकांक्षा केवल स्व-सीलिंग रबर कैथेटर के साथ की जा सकती है-प्लास्टिक, सिलिकॉन या सिलैस्टिक कैथेटर के साथ नहीं। जब स्व-सीलिंग रबर कैथेटर का उपयोग किया जाता है, तो सुई को उस स्थान के ठीक ऊपर डाला जाता है जहां कैथेटर जल निकासी टयूबिंग से जुड़ा होता है। जिस क्षेत्र से मूत्र प्राप्त करना है, उसे कैथेटर पर एक पैच द्वारा चिह्नित किया जा सकता है। फोली (अवधारण) कैथेटर या जल निकासी ट्यूब से एक नमूना एकत्र करने के लिए, नर्सिंग स्टाफ इन चरणों का पालन करता है:"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "डिस्पोजेबल दस्ताने का उपयोग करें।"},
+                {"type": "li", "text": "उस क्षेत्र को पोंछें जहां सुई को कीटाणुनाशक स्वैब से डाला जाएगा। साइट को इस ट्यूब को पंचर करने से बचने के लिए गुब्बारे की ओर जाने वाली ट्यूब से दूर होना चाहिए। सुई डालने वाली जगह को कीटाणुरहित करने से कैथेटर की सतह पर किसी भी सूक्ष्मजीव को हटा या नष्ट कर दिया जाता है, जिससे सुई के संदूषण और कैथेटर में सूक्ष्मजीवों के प्रवेश से बचा जाता है।"},
+                {"type": "li", "text": "यदि कैथेटर में कोई मूत्र नहीं है, तो जल निकासी टयूबिंग को लगभग 30 मिनट के लिए क्लैंप करें। यह ताजा मूत्र को कैथेटर में इकट्ठा करने की अनुमति देता है।"},
+                {"type": "li", "text": "कैथेटर को अनक्लैंप करें।"},
+                {"type": "li", "text": "सुई को 30- से 45-डिग्री के कोण पर डालें (चित्र)। प्रवेश का यह कोण रबर को स्वयं-सील करने की सुविधा प्रदान करता है।"},
+                {"type": "li", "text": "आवश्यक मात्रा में मूत्र निकालें, उदाहरण के लिए मूत्र कल्चर के लिए 3 मिलीलीटर या नियमित मूत्रालय के लिए 30 मिलीलीटर।"},
+                {"type": "li", "text": "मूत्र को नमूना कंटेनर में स्थानांतरित करें। सुनिश्चित करें कि यदि एक बाँझ कल्चर ट्यूब का उपयोग किया जाता है तो सुई कंटेनर के बाहर को नहीं छूती है।"},
+                {"type": "li", "text": "कंटेनर को कैप करें।"},
+                {"type": "li", "text": "दस्ताने निकालें और उचित रूप से त्याग दें।"},
+                {"type": "li", "text": "कंटेनर को लेबल करें, और विश्लेषण या प्रशीतन के लिए तुरंत प्रयोगशाला में मूत्र भेजें।"},
+                {"type": "li", "text": "उपयुक्त रिकॉर्ड पर नमूने के संग्रह और मूत्र के किसी भी प्रासंगिक अवलोकन को रिकॉर्ड करें।"}
+            ]}
+        ]}
+    ]},
+    { "type": "p", "text": "140. मूत्र उत्पादन को मापना: - मूत्र की मात्रा द्रव के सेवन, उत्सर्जित किए जाने वाले विलेय की मात्रा, पसीने और साँस छोड़ी गई हवा में द्रव की हानि, ग्राहक की हृदय स्थिति और गुर्दे की स्थिति, हार्मोनल प्रभाव और निगले गए द्रव की मात्रा पर निर्भर करती है। आम तौर पर, गुर्दे वयस्क में 60 से 120 मिली प्रति घंटे (720 से 1440 मिली प्रति दिन) की दर से लगातार मूत्र का उत्पादन करते हैं, लेकिन यदि द्रव का सेवन अधिक हो तो दर 2000 मिली प्रति दिन तक हो सकती है। प्रति घंटे 30 मिली से कम मूत्र उत्पादन गुर्दे की खराबी का संकेत दे सकता है और इसकी सूचना दी जानी चाहिए। प्रति दिन 2000 मिली से अधिक या 55 मिली प्रति घंटे का मूत्र उत्पादन पॉलीयूरिया का गठन करता है। बच्चों में, मूत्र की मात्रा के लिए सामान्य मान 300 से 1500 मिली प्रति दिन है। द्रव उत्पादन को मापने के लिए, नर्सिंग स्टाफ इन चरणों का पालन करता है: -" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "मूत्र में सूक्ष्मजीवों या रक्त के संपर्क को रोकने के लिए डिस्पोजेबल दस्ताने पहनें।" },
+        { "type": "li", "text": "ग्राहक को मूत्रालय या बेडपैन में पेशाब करने के लिए कहें।" },
+        { "type": "li", "text": "यदि ग्राहक को शौच करने की आवश्यकता है, तो नमूना अलग से एकत्र करें या, एक महिला ग्राहक के लिए जो बेडपैन का उपयोग करती है, इसे किसी अन्य समय एकत्र करें।" },
+        { "type": "li", "text": "निकाले गए मूत्र को एक कैलिब्रेटेड कंटेनर में डालें।" },
+        { "type": "li", "text": "कंटेनर को आंखों के स्तर पर पकड़कर, कंटेनर में मात्रा पढ़ें। कंटेनरों में आमतौर पर अंदर एक मापने वाला पैमाना होता है।" },
+        { "type": "li", "text": "यदि एक नमूने की आवश्यकता है, तो कुछ मूत्र को नमूना कंटेनर में डालें और शेष को तब तक त्याग दें जब तक कि सभी मूत्र को सहेजा न जाए" },
+        { "type": "li", "text": "द्रव सेवन और उत्पादन पत्रक पर मात्रा रिकॉर्ड करें, जो बिस्तर के पास या बाथरूम में हो सकता है।" },
+        { "type": "li", "text": "दस्ताने निकालें, और हाथ धो लें।" },
+        { "type": "li", "text": "प्रत्येक शिफ्ट के अंत में और ग्राहक के चार्ट पर 24 घंटे के अंत में उत्पादन की मात्रा को कुल और दस्तावेज़ करें।" }
+    ]},
+    { "type": "p", "text": "141. कई ग्राहक अपने स्वयं के मूत्र उत्पादन को माप और रिकॉर्ड कर सकते हैं जब उन्हें यह समझाया जाता है। एक ऐसे ग्राहक से मूत्र मापते समय जिसके पास एक स्थायी कैथेटर है, नर्सिंग स्टाफ इन चरणों का पालन करता है: -" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "डिस्पोजेबल दस्ताने का उपयोग करें।" },
+        { "type": "li", "text": "कैलिब्रेटेड कंटेनर को बिस्तर के पास ले जाएं।" },
+        { "type": "li", "text": "कंटेनर को मूत्र संग्रह बैग के नीचे रखें ताकि बैग का टोंटी कंटेनर के ऊपर हो लेकिन उसे छू न रहा हो। कैलिब्रेटेड कंटेनर बाँझ नहीं है, लेकिन संग्रह बैग के अंदर बाँझ है।" },
+        { "type": "li", "text": "टोंटी खोलें और मूत्र को कंटेनर में बहने दें।" },
+        { "type": "li", "text": "टोंटी बंद करें, फिर ऊपर की तरह आगे बढ़ें।" }
+    ]}
+  ]
 }

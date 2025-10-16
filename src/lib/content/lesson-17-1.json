@@ -1,4 +1,137 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "MODE OF SPREAD"
+    },
+    {
+      "type": "p",
+      "text": "27. The micro organisms can be transmitted to human being directly or indirectly."
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": [
+            { "type": "p", "text": "<b>Direct transmission occurs through:-</b>" },
+            {
+              "type": "ul",
+              "items": [
+                { "type": "li", "text": "<b>Direct Contact:</b> Here the infections are transmitted by direct contact from skin to skin, mucosa to mucosa or mucosa to skin of same or any other person. Diseases transmitted by direct contact include STD, AIDS, and eye and skin infections." },
+                { "type": "li", "text": "<b>Droplet infections:</b> - This is direct projection of a spray of droplets of saliva and naso-pharyngeal secretions during coughing, sneezing, spitting or speaking. This infection is usually limited to 30-60 cm between source and host. Diseases spread through droplet infection include respiratory infections like common cold, influenza, measles, whooping cough, diphtheria etc. Chances of droplet spread are increased with overcrowding, close proximity and lack of ventilation." },
+                { "type": "li", "text": "<b>Contacts with soil:</b> -The disease agent may be acquired through direct exposure of susceptible tissues to contaminated soil e.g. hookworm infestation, tetanus and mycosis." },
+                { "type": "li", "text": "<b>Inoculation into skin or mucosa:</b> - The disease agent may be directly inoculated into the skin or mucosa e.g. rabies virus by dog bite, hepatitis B virus through contaminated needles and syringes etc." },
+                { "type": "li", "text": "<b>Transplacental (vertical) transmission:</b> - Disease agent can be transmitted from mother to foetus. Examples of these include rubella virus, herpes virus, syphilis, AIDS and hepatitis B virus etc." }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": [
+            { "type": "p", "text": "<b>Indirect transmission:</b> - This includes a variety of mechanisms. An essential requirement for indirect transmission is that the disease agent must be capable of survivingoutside the human host in the external environment and retain its basic properties of pathogenicity till it finds new host. Indirect transmission can occur in following conditions-" },
+            {
+              "type": "ul",
+              "items": [
+                { "type": "li", "text": "<b>Vehicle borne:</b> -This implies transmission of disease agent through the agency of water, food, ice, blood, serum, plasma, or other biological products like tissues or organs of these food and water are the most common. Through food and water, mostly infections of alimentary tract like diarrhoea, typhoid, cholera, polio, hepatitis and intestinal parasites may spread. Through blood, hepatitis B, AIDS, syphilis etc may spread. Tissues and organs can cause infection in host if transplanted." },
+                { "type": "li", "text": "<b>Vector borne:</b> - A vector is an arthropod or any living carrier that transports an infectious agent to a susceptible host. Transmission by vector may be mechanical or biological. In biological vector, the disease agent passes through a developmental cycle or multiplies in the vector. Some common vectors are mosquito (malaria, filaria and dengue fever), housefly (alimentary tract infections) etc." },
+                { "type": "li", "text": [
+                    {"type": "p", "text":"<b>Airborne</b>"},
+                    {"type": "ul", "items": [
+                        {"type": "li", "text": "<b>Droplet nuclei:</b>- They are tiny particles that represent the dried residue of a droplet. These may be formed due to evaporation of droplet coughed or sneezed in the air. Diseases caused by droplet include tuberculosis, influenza, chicken pox, measles and many other respiratory infections."},
+                        {"type": "li", "text": "<b>Dust:</b> - Some of the larger droplets settle down on objects in their immediate environment like linen, furniture etc and become part of the dust. A variety of infections can be transmitted through this method. During sweeping this dust becomes airborne and the micro organism is inhaled."}
+                    ]}
+                ]},
+                { "type": "li", "text": "<b>Fomite borne:</b> -Fomites are inanimate objects or substances other than food and water that are capable of harbouring and transferring the infectious agent to a healthy person. Fomites include soiled clothes, linen, articles used by the patient, lavatory chains, syringes, instruments, dressing etc. Diseases transmitted through fomites include diphtheria, typhoid, skin and eye infections etc." },
+                { "type": "li", "text": "<b>Unclean hand and fingers:</b>- Hands are most common medium by which pathogenic agents are transferred to food from the skin, nose, bowel, etc as well as from other foods. The transmission takes place both directly that is hand to mouth or site and indirectly that is through contamination of articles and materials by unclean fingers and hands. Through this method, streptococcal and staphylococcal infections, typhoid, dysentery and hepatitis etc can be transmitted." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "28. Routes of infection: - There are following routes of infection in a human being: -"
+    },
+    {
+      "type": "ul",
+      "items": [
+        { "type": "li", "text": "<b>Skin and mucous membrane.</b> Here the micro-organism enters the host through skin or mucous membrane whenever there is a break in it and is transmitted through skin. Through this route, skin diseases, wound infections and sexually transmitted diseases can be transmitted." },
+        { "type": "li", "text": "<b>Respiratory tract.</b> In this route, the microorganism enters through respiratory tract and exit through respiratory tract while talking, sneezing, coughing or through spitting. The microorganisms that travel through respiratory tract include diseases like mumps, influenza, measles, and chicken pox, TB etc." },
+        { "type": "li", "text": "<b>Gastrointestinal tract.</b> Where the route of infection is gastrointestinal tract, the micro-organism enters the body through mouth and exit through rectum. Organisms that cause diseases like polio, diarrhoea, dysentery, enter the body through mouth and exit through rectum. It can occur through various methods like ingestion of contaminated food and water, fingers, unclean utensils etc." },
+        { "type": "li", "text": "<b>Genitourinary tract.</b> Through this route STD and urinary infections enter and leave the body. The sexually transmitted diseases and urinary tract infections travel from source to host by this route. This can occur due to direct transmission i.e. by sexual contacts or by indirect transmissions like use of public lavatories etc." },
+        { "type": "li", "text": "<b>Apart from these, the infections can also enter or exit the body via blood and blood pro duct s.</b> Through this route, infections like AIDS, hepatitis etc may be transmitted. It can occur due to transfusion of blood or blood products, and use of contaminated needles and syringes." }
+      ]
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "प्रसार का तरीका"
+    },
+    {
+      "type": "p",
+      "text": "27. सूक्ष्म जीव सीधे या परोक्ष रूप से मानव में प्रेषित किए जा सकते हैं।"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": [
+            { "type": "p", "text": "<b>प्रत्यक्ष संचरण के माध्यम से होता है:-</b>" },
+            {
+              "type": "ul",
+              "items": [
+                { "type": "li", "text": "<b>प्रत्यक्ष संपर्क:</b> यहाँ संक्रमण एक ही या किसी अन्य व्यक्ति की त्वचा से त्वचा, श्लेष्मा से श्लेष्मा या श्लेष्मा से त्वचा के सीधे संपर्क से फैलता है। प्रत्यक्ष संपर्क से फैलने वाले रोगों में एसटीडी, एड्स, और आंख और त्वचा के संक्रमण शामिल हैं।" },
+                { "type": "li", "text": "<b>बूंदों का संक्रमण:</b> - यह खांसने, छींकने, थूकने या बोलने के दौरान लार और नासो-ग्रसनी स्राव की बूंदों के स्प्रे का सीधा प्रक्षेपण है। यह संक्रमण आमतौर पर स्रोत और मेजबान के बीच 30-60 सेमी तक सीमित होता है। बूंदों के संक्रमण से फैलने वाले रोगों में सामान्य सर्दी, इन्फ्लूएंजा, खसरा, काली खांसी, डिप्थीरिया आदि जैसे श्वसन संक्रमण शामिल हैं। भीड़भाड़, निकटता और वेंटिलेशन की कमी के साथ बूंदों के प्रसार की संभावना बढ़ जाती है।" },
+                { "type": "li", "text": "<b>मिट्टी से संपर्क:</b> - दूषित मिट्टी के लिए अतिसंवेदनशील ऊतकों के सीधे संपर्क के माध्यम से रोग एजेंट का अधिग्रहण किया जा सकता है जैसे हुकवर्म संक्रमण, टेटनस और माइकोसिस।" },
+                { "type": "li", "text": "<b>त्वचा या श्लेष्मा में टीकाकरण:</b> - रोग एजेंट को सीधे त्वचा या श्लेष्मा में टीका लगाया जा सकता है जैसे कुत्ते के काटने से रेबीज वायरस, दूषित सुइयों और सीरिंज आदि के माध्यम से हेपेटाइटिस बी वायरस।" },
+                { "type": "li", "text": "<b>ट्रांसप्लासेंटल (ऊर्ध्वाधर) संचरण:</b> - रोग एजेंट को मां से भ्रूण में प्रेषित किया जा सकता है। इनमें रूबेला वायरस, दाद वायरस, सिफलिस, एड्स और हेपेटाइटिस बी वायरस आदि शामिल हैं।" }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": [
+            { "type": "p", "text": "<b>अप्रत्यक्ष संचरण:</b> - इसमें विभिन्न प्रकार के तंत्र शामिल हैं। अप्रत्यक्ष संचरण के लिए एक आवश्यक आवश्यकता यह है कि रोग एजेंट को बाहरी वातावरण में मानव मेजबान के बाहर जीवित रहने में सक्षम होना चाहिए और जब तक वह नया मेजबान नहीं ढूंढ लेता तब तक रोगजनकता के अपने मूल गुणों को बनाए रखना चाहिए। अप्रत्यक्ष संचरण निम्नलिखित स्थितियों में हो सकता है-" },
+            {
+              "type": "ul",
+              "items": [
+                { "type": "li", "text": "<b>वाहन जनित:</b> - इसका तात्पर्य पानी, भोजन, बर्फ, रक्त, सीरम, प्लाज्मा, या अन्य जैविक उत्पादों जैसे ऊतकों या इन भोजन और पानी के अंगों के माध्यम से रोग एजेंट के संचरण से है। भोजन और पानी के माध्यम से, ज्यादातर दस्त, टाइफाइड, हैजा, पोलियो, हेपेटाइटिस और आंतों के परजीवी जैसे पाचन तंत्र के संक्रमण फैल सकते हैं। रक्त के माध्यम से, हेपेटाइटिस बी, एड्स, सिफलिस आदि फैल सकते हैं। यदि प्रत्यारोपित किया जाता है तो ऊतक और अंग मेजबान में संक्रमण का कारण बन सकते हैं।" },
+                { "type": "li", "text": "<b>वेक्टर जनित:</b> - एक वेक्टर एक आर्थ्रोपॉड या कोई भी जीवित वाहक है जो एक संक्रामक एजेंट को एक अतिसंवेदनशील मेजबान तक पहुंचाता है। वेक्टर द्वारा संचरण यांत्रिक या जैविक हो सकता है। जैविक वेक्टर में, रोग एजेंट एक विकासात्मक चक्र से गुजरता है या वेक्टर में गुणा करता है। कुछ सामान्य वैक्टर मच्छर (मलेरिया, फाइलेरिया और डेंगू बुखार), घरेलू मक्खी (पाचन तंत्र के संक्रमण) आदि हैं।" },
+                { "type": "li", "text": [
+                    {"type": "p", "text":"<b>वायुवाहित</b>"},
+                    {"type": "ul", "items": [
+                        {"type": "li", "text": "<b>बूंदों के नाभिक:</b>- वे छोटे कण होते हैं जो एक बूंद के सूखे अवशेष का प्रतिनिधित्व करते हैं। ये हवा में खांसने या छींकने वाली बूंदों के वाष्पीकरण के कारण बन सकते हैं। बूंदों के कारण होने वाली बीमारियों में तपेदिक, इन्फ्लूएंजा, चिकन पॉक्स, खसरा और कई अन्य श्वसन संक्रमण शामिल हैं।"},
+                        {"type": "li", "text": "<b>धूल:</b> - कुछ बड़ी बूंदें अपने तत्काल वातावरण में वस्तुओं जैसे लिनन, फर्नीचर आदि पर बस जाती हैं और धूल का हिस्सा बन जाती हैं। इस विधि से कई तरह के संक्रमण फैल सकते हैं। झाडू लगाने के दौरान यह धूल हवा में फैल जाती है और सूक्ष्म जीव सांस के साथ अंदर चला जाता है।"}
+                    ]}
+                ]},
+                { "type": "li", "text": "<b>फोमाइट जनित:</b> -फोमाइट्स भोजन और पानी के अलावा निर्जीव वस्तुएं या पदार्थ हैं जो एक स्वस्थ व्यक्ति को संक्रामक एजेंट को शरण देने और स्थानांतरित करने में सक्षम हैं। फोमाइट्स में गंदे कपड़े, लिनन, रोगी द्वारा उपयोग किए जाने वाले लेख, शौचालय की जंजीर, सीरिंज, उपकरण, ड्रेसिंग आदि शामिल हैं। फोमाइट्स के माध्यम से फैलने वाली बीमारियों में डिप्थीरिया, टाइफाइड, त्वचा और आंखों के संक्रमण आदि शामिल हैं।" },
+                { "type": "li", "text": "<b>गंदे हाथ और उंगलियां:</b>- हाथ सबसे आम माध्यम हैं जिनके द्वारा रोगजनक एजेंट त्वचा, नाक, आंत आदि से भोजन में स्थानांतरित होते हैं और साथ ही अन्य खाद्य पदार्थों से भी। संचरण सीधे हाथ से मुंह या साइट पर और परोक्ष रूप से गंदे उंगलियों और हाथों द्वारा लेखों और सामग्रियों के संदूषण के माध्यम से होता है। इस विधि के माध्यम से, स्ट्रेप्टोकोकल और स्टेफिलोकोकल संक्रमण, टाइफाइड, पेचिश और हेपेटाइटिस आदि प्रेषित किए जा सकते हैं।" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "28. संक्रमण के मार्ग: - एक मानव में संक्रमण के निम्नलिखित मार्ग हैं: -"
+    },
+    {
+      "type": "ul",
+      "items": [
+        { "type": "li", "text": "<b>त्वचा और श्लेष्मा झिल्ली।</b> यहाँ सूक्ष्म जीव त्वचा या श्लेष्मा झिल्ली के माध्यम से मेजबान में प्रवेश करता है जब भी इसमें कोई टूट-फूट होती है और त्वचा के माध्यम से फैलता है। इस मार्ग से त्वचा रोग, घाव संक्रमण और यौन संचारित रोग फैल सकते हैं।" },
+        { "type": "li", "text": "<b>श्वसन पथ।</b> इस मार्ग में, सूक्ष्म जीव श्वसन पथ के माध्यम से प्रवेश करता है और बात करते समय, छींकते, खांसते या थूकते समय श्वसन पथ के माध्यम से बाहर निकलता है। श्वसन पथ से यात्रा करने वाले सूक्ष्मजीवों में कण्ठमाला, इन्फ्लूएंजा, खसरा, और चिकन पॉक्स, टीबी आदि जैसे रोग शामिल हैं।" },
+        { "type": "li", "text": "<b>जठरांत्र संबंधी मार्ग।</b> जहां संक्रमण का मार्ग जठरांत्र संबंधी मार्ग है, सूक्ष्म जीव मुंह के माध्यम से शरीर में प्रवेश करता है और मलाशय के माध्यम से बाहर निकलता है। पोलियो, दस्त, पेचिश जैसे रोगों का कारण बनने वाले जीव मुंह के माध्यम से शरीर में प्रवेश करते हैं और मलाशय के माध्यम से बाहर निकलते हैं। यह दूषित भोजन और पानी के सेवन, उंगलियों, गंदे बर्तनों आदि जैसे विभिन्न तरीकों से हो सकता है।" },
+        { "type": "li", "text": "<b>जननांग-मूत्र पथ।</b> इस मार्ग से एसटीडी और मूत्र संक्रमण शरीर में प्रवेश करते हैं और छोड़ देते हैं। यौन संचारित रोग और मूत्र पथ के संक्रमण इस मार्ग से स्रोत से मेजबान तक जाते हैं। यह प्रत्यक्ष संचरण यानी यौन संपर्क या अप्रत्यक्ष संचरण जैसे सार्वजनिक शौचालयों के उपयोग आदि के कारण हो सकता है।" },
+        { "type": "li", "text": "<b>इनके अलावा, संक्रमण रक्त और रक्त उत्पादों के माध्यम से भी शरीर में प्रवेश या निकास कर सकते हैं।</b> इस मार्ग से एड्स, हेपेटाइटिस आदि जैसे संक्रमण फैल सकते हैं। यह रक्त या रक्त उत्पादों के आधान, और दूषित सुइयों और सीरिंज के उपयोग के कारण हो सकता है।" }
+      ]
+    }
+  ]
 }

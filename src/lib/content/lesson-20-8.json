@@ -1,4 +1,129 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "Faeces"
+    },
+    { "type": "p", "text": "142. Characteristics of faeces:- The client’s stool is inspected for color, consistency, shape, amount, odour, and the presence of abnormal constituents." },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Colour:</b> - Light to dark brown due to the presence of bile pigments." },
+        { "type": "li", "text": "<b>Odour:</b> - Has a pungent smell. It is affected by the bacterial flora, the food and medication ingested." },
+        { "type": "li", "text": "<b>Frequency:</b> - Once or twice a day and it is painless." },
+        { "type": "li", "text": "<b>Consistency and form:</b>- In adult, the stool is well formed and the consistency is semisolid." },
+        { "type": "li", "text": "<b>Quantity:</b> - varies from 4-5-ounces/ day." },
+        { "type": "li", "text": "<b>Consistency:</b>- 30% content is water; shed epithelium of intestine, considerable quantity of bacteria, small amount of nitrogenous matter mainly mucin, salts of calcium phosphates, little iron and cellulose if present in the diet" }
+    ]},
+    { "type": "p", "text": "143. Characteristic of abnormal stool:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>Colour:</b> -"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "Tarry black: - Bleeding in the upper G I tract. This stool is termed as malena."},
+                {"type": "li", "text": "Black stool may be due to the presence of iron."},
+                {"type": "li", "text": "Clay coloured: - Absence of bile. It is due to the obstruction to the flow of bile"}
+            ]}
+        ]},
+        { "type": "li", "text": "<b>Odour:</b> - In malena/dysentery it smells foul." },
+        { "type": "li", "text": "<b>Frequency:</b> - Increased in diarrhea, and decreased in constipation." },
+        { "type": "li", "text": "<b>Consistency:</b> - Watery stool – diarrhoea, bacterial invasion after taking purgatives, rice water stool is found in cholera while pea soup stool is typical of typhoid fever." },
+        { "type": "li", "text": "<b>Appearance:</b> - Fresh blood is due to piles/ bleeding from large colon. It can also be due to amoebic or bacillary dysentery. Worms and cysts are due to Helminthiasis" }
+    ]},
+    { "type": "p", "text": "144. Stool investigation:- Stool for RE, Stool for occult blood, Stool for hanging drop and culture." },
+    { "type": "p", "text": "145. Diagnostic studies: - Diagnostic studies of the gastrointestinal tract include direct visualization techniques, indirect visualization techniques, and laboratory tests for abnormal constituents." },
+    { "type": "p", "text": "146. Visualization Studies: -Direct visualization techniques include anoscopy, the viewing of the anal canal; proctoscopy, the viewing of the rectum; proctosigmoidoscopy, the viewing of the rectum and sigmoid colon; and colonoscopy, the viewing of the large intestine. Indirect visualization of the gastrointestinal tract is achieved by roentgenography. Roentgenography of the large intestine requires the introduction into the colon of barium, a radiopaque substance. Barium permits the viewing of the outline of the colon by either fluoroscopy or roentgenography." },
+    { "type": "p", "text": "147. Collecting Stool Specimens: -The nursing staff is responsible for collecting stool specimens ordered for laboratory analysis. Before obtaining a specimen, the nursing staff needs to determine the reason for collecting the stool specimen and the correct method of obtaining and handling it (ie, how much stool to obtain, whether a preservative needs to be added to the stool, and whether it needs to be sent immediately to the laboratory). It may be necessary to confirm this information by checking with the agency laboratory. In many situations, only a single specimen is required; in others, timed specimens are necessary, and every stool passed is collected within a designated time period. Nursing staffs need to give clients the following instructions" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Defaecate in a clean bedpan or bedside commode." },
+        { "type": "li", "text": "Do not contaminate the specimen, if possible, by urine or menstrual discharge. Void before the specimen collection." },
+        { "type": "li", "text": "Do not place toilet tissue in the bedpan after defaecation. Contents of the paper can affect the laboratory analysis." },
+        { "type": "li", "text": "Notify the nursing staff as soon as possible after defaecation, particularly for specimens that need to be sent to the laboratory immediately." },
+        { "type": "li", "text": "To secure a stool specimen from a baby or young child who is not toilet trained, the nursing staff obtains newly passed faeces from the diaper." }
+    ]},
+    { "type": "p", "text": "148. When obtaining stool samples, that is, when handling the client’s bedpan, when transferring the stool sample to a specimen container, and when disposing of the bedpan contents, the nursing staff follows medical aseptic technique meticulously. Wear disposable gloves to prevent hand contamination and take care not to contaminate the outside of the specimen container. Use one or two clean tongue blades to transfer the specimen." },
+    { "type": "p", "text": "149. Testing Faeces for Occult Blood: -Several test products are available to test stool specimens for occult blood: the guaiac test, Hematest, and Hemaoccult slide." },
+    { "type": "p", "text": "150. Testing Faeces for Bacteria: - Collect stool specimens as soon as possible, since delay may impede identification of the causative agent. Ideally, swabs of fresh stool or rectal swabs should be collected for bacteriological examination, large volumes of diarrhoeal stool (at least 30g) for viral examination, and fresh bulk stool (with preservative) for parasite examination. Collect at least two rectal swabs or swabs of fresh stools (less than one hour old) from each case:" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "If possible refrigerate Cary-Blair transport medium in advance, so that the swabs can be placed into a cool medium." },
+        { "type": "li", "text": "Insert swab into Cary-Blair medium to moisten it." },
+        { "type": "li", "text": "Insert swab 3–5 cm into rectum and rotate gently." },
+        { "type": "li", "text": "Remove swab and examine it to ensure that the cotton tip is stained with faeces." },
+        { "type": "li", "text": "Insert swab immediately into tube of transport medium." },
+        { "type": "li", "text": "Push the swab to the bottom of the tube." },
+        { "type": "li", "text": "Repeat procedure with the second swab and place in same tube as the first." },
+        { "type": "li", "text": "Break off top parts of sticks, tighten screw-cap firmly." }
+    ]},
+    { "type": "p", "text": "151. If specimens will arrive at the laboratory within the 48 hours after collection, they can be refrigerated at 4°C. Pathogens can still be recovered from refrigerated samples up to 7 days after collection, although the yield decreases after the first 2 days. During transport, refrigeration for up to 36 hours can be achieved by shipping in a well-insulated box with frozen refrigerant packs or wet ice." },
+    { "type": "p", "text": "152. If it is impossible for specimens to reach a laboratory within 2 days, they can be frozen at–20°C (home-type freezer) although freezing at –70°C (ultra-low freezer) is preferable.Frozen specimens should be shipped with dry ice, observing the following precautions:" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Protect specimens from direct contact with dry ice, as intense cold can crack the glass tubes." },
+        { "type": "li", "text": "Protect specimens from carbon dioxide by sealing screw-caps with tape or by sealing tubes in plastic bags." },
+        { "type": "li", "text": "Ensure that container is at least one-third full of dry ice." }
+    ]},
+    { "type": "p", "text": "153. Viruses: - Obtain a large quantity (as much as possible but at least 10 ml) of diarrhoeal stool that has not been mixed with urine in a clean, dry, leak-proof container. To permit diagnosis of certain viral agents, specimens must be collected during the first 48 hours of illness. Immediately refrigerate the specimen at 4 °C (do not freeze) and send as soon as possible to the laboratory." },
+    { "type": "p", "text": "154. Parasites: - Obtain fresh bulk-stool that has not been mixed with urine and place in a clean container. Then add preservative solution (10% formalin or 10% polyvinyl alcohol) at a ratio of 1 part stool to 3 parts preservative. If there is a delay in obtaining the preservatives, refrigerate untreated stool specimens at 4 °C (do not freeze) for up to 48 hours. Once preserved, the specimens can be stored and transported at room temperature or refrigerated." }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "मल"
+    },
+    { "type": "p", "text": "142. मल की विशेषताएं:- ग्राहक के मल का रंग, स्थिरता, आकार, मात्रा, गंध और असामान्य घटकों की उपस्थिति के लिए निरीक्षण किया जाता है।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>रंग:</b> - पित्त रंजकों की उपस्थिति के कारण हल्का से गहरा भूरा।" },
+        { "type": "li", "text": "<b>गंध:</b> - तीखी गंध होती है। यह जीवाणु वनस्पति, भोजन और दवा से प्रभावित होता है।" },
+        { "type": "li", "text": "<b>आवृत्ति:</b> - दिन में एक या दो बार और यह दर्द रहित होता है।" },
+        { "type": "li", "text": "<b>स्थिरता और रूप:</b>- वयस्क में, मल अच्छी तरह से बनता है और स्थिरता अर्ध-ठोस होती है।" },
+        { "type": "li", "text": "<b>मात्रा:</b> - 4-5-औंस/दिन से भिन्न होता है।" },
+        { "type": "li", "text": "<b>स्थिरता:</b>- 30% सामग्री पानी है; आंत के उपकला, बैक्टीरिया की काफी मात्रा, मुख्य रूप से म्यूसिन की थोड़ी मात्रा, कैल्शियम फॉस्फेट के लवण, थोड़ा लोहा और सेलूलोज़ यदि आहार में मौजूद हो" }
+    ]},
+    { "type": "p", "text": "143. असामान्य मल की विशेषता:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>रंग:</b> -"},
+            {"type": "ul", "items":[
+                {"type": "li", "text": "तारकोल काला: - ऊपरी जीआई पथ में रक्तस्राव। इस मल को मेलेना कहा जाता है।"},
+                {"type": "li", "text": "लोहे की उपस्थिति के कारण काला मल हो सकता है।"},
+                {"type": "li", "text": "मिट्टी के रंग का: - पित्त की अनुपस्थिति। यह पित्त के प्रवाह में रुकावट के कारण होता है"}
+            ]}
+        ]},
+        { "type": "li", "text": "<b>गंध:</b> - मेलेना/पेचिश में यह दुर्गंधयुक्त होता है।" },
+        { "type": "li", "text": "<b>आवृत्ति:</b> - दस्त में वृद्धि, और कब्ज में कमी।" },
+        { "type": "li", "text": "<b>स्थिरता:</b> - पानी जैसा मल - दस्त, जुलाब लेने के बाद जीवाणु आक्रमण, चावल के पानी का मल हैजा में पाया जाता है जबकि मटर का सूप मल टाइफाइड बुखार का विशिष्ट है।" },
+        { "type": "li", "text": "<b>दिखावट:</b> - ताजा खून बवासीर/बड़ी आंत से रक्तस्राव के कारण होता है। यह अमीबिक या बैसिलरी पेचिश के कारण भी हो सकता है। कीड़े और अल्सर हेल्मिन्थियासिस के कारण होते हैं" }
+    ]},
+    { "type": "p", "text": "144. मल की जांच:- आरई के लिए मल, गुप्त रक्त के लिए मल, हैंगिंग ड्रॉप और कल्चर के लिए मल।" },
+    { "type": "p", "text": "145. नैदानिक ​​अध्ययन: - जठरांत्र संबंधी मार्ग के नैदानिक ​​अध्ययन में प्रत्यक्ष दृश्य तकनीक, अप्रत्यक्ष दृश्य तकनीक और असामान्य घटकों के लिए प्रयोगशाला परीक्षण शामिल हैं।" },
+    { "type": "p", "text": "146. विज़ुअलाइज़ेशन अध्ययन: - प्रत्यक्ष विज़ुअलाइज़ेशन तकनीकों में एनोस्कोपी, गुदा नहर का देखना; प्रोक्टोस्कोपी, मलाशय का देखना; प्रोक्टोसिग्मोइडोस्कोपी, मलाशय और सिग्मॉइड कोलन का देखना; और कोलोनोस्कोपी, बड़ी आंत का देखना शामिल है। जठरांत्र संबंधी मार्ग का अप्रत्यक्ष विज़ुअलाइज़ेशन रोएंटजेनोग्राफी द्वारा प्राप्त किया जाता है। बड़ी आंत की रोएंटजेनोग्राफी में कोलन में बेरियम, एक रेडियोपैक पदार्थ का परिचय आवश्यक है। बेरियम या तो फ्लोरोस्कोपी या रोएंटजेनोग्राफी द्वारा कोलन की रूपरेखा देखने की अनुमति देता है।" },
+    { "type": "p", "text": "147. मल के नमूने एकत्र करना: - नर्सिंग स्टाफ प्रयोगशाला विश्लेषण के लिए आदेशित मल के नमूने एकत्र करने के लिए जिम्मेदार है। एक नमूना प्राप्त करने से पहले, नर्सिंग स्टाफ को मल का नमूना एकत्र करने का कारण और इसे प्राप्त करने और संभालने की सही विधि (यानी, कितना मल प्राप्त करना है, क्या नमूने में एक परिरक्षक जोड़ने की आवश्यकता है, और क्या इसे तुरंत प्रयोगशाला में भेजने की आवश्यकता है) निर्धारित करने की आवश्यकता है। एजेंसी प्रयोगशाला से जांच करके इस जानकारी की पुष्टि करना आवश्यक हो सकता है। कई स्थितियों में, केवल एक ही नमूने की आवश्यकता होती है; दूसरों में, समयबद्ध नमूने आवश्यक होते हैं, और प्रत्येक पारित मल को एक निर्दिष्ट समय अवधि के भीतर एकत्र किया जाता है। नर्सिंग स्टाफ को ग्राहकों को निम्नलिखित निर्देश देने की आवश्यकता है" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "एक साफ बेडपैन या बेडसाइड कमोड में शौच करें।" },
+        { "type": "li", "text": "यदि संभव हो, तो मूत्र या मासिक धर्म के निर्वहन से नमूने को दूषित न करें। नमूना संग्रह से पहले शून्य करें।" },
+        { "type": "li", "text": "शौच के बाद बेडपैन में टॉयलेट पेपर न रखें। कागज की सामग्री प्रयोगशाला विश्लेषण को प्रभावित कर सकती है।" },
+        { "type": "li", "text": "शौच के बाद जितनी जल्दी हो सके नर्सिंग स्टाफ को सूचित करें, खासकर उन नमूनों के लिए जिन्हें तुरंत प्रयोगशाला में भेजने की आवश्यकता है।" },
+        { "type": "li", "text": "एक बच्चे या छोटे बच्चे से मल का नमूना सुरक्षित करने के लिए जो शौचालय प्रशिक्षित नहीं है, नर्सिंग स्टाफ डायपर से नए पारित मल प्राप्त करता है।" }
+    ]},
+    { "type": "p", "text": "148. मल के नमूने प्राप्त करते समय, यानी, ग्राहक के बेडपैन को संभालते समय, मल के नमूने को एक नमूना कंटेनर में स्थानांतरित करते समय, और बेडपैन की सामग्री का निपटान करते समय, नर्सिंग स्टाफ चिकित्सा सड़न रोकनेवाला तकनीक का सावधानीपूर्वक पालन करता है। हाथ के संदूषण को रोकने के लिए डिस्पोजेबल दस्ताने पहनें और नमूना कंटेनर के बाहर को दूषित न करने का ध्यान रखें। नमूना स्थानांतरित करने के लिए एक या दो साफ जीभ ब्लेड का उपयोग करें।" },
+    { "type": "p", "text": "149. गुप्त रक्त के लिए मल का परीक्षण: - गुप्त रक्त के लिए मल के नमूनों का परीक्षण करने के लिए कई परीक्षण उत्पाद उपलब्ध हैं: गुआएक परीक्षण, हेमाटेस्ट, और हेमाकल्ट स्लाइड।" },
+    { "type": "p", "text": "150. बैक्टीरिया के लिए मल का परीक्षण: - जितनी जल्दी हो सके मल के नमूने एकत्र करें, क्योंकि देरी प्रेरक एजेंट की पहचान में बाधा डाल सकती है। आदर्श रूप से, ताजा मल के स्वैब या रेक्टल स्वैब को बैक्टीरियोलॉजिकल परीक्षा के लिए एकत्र किया जाना चाहिए, वायरल परीक्षा के लिए बड़ी मात्रा में डायरिया मल (कम से कम 30 ग्राम), और परजीवी परीक्षा के लिए ताजा थोक मल (परिरक्षक के साथ)। प्रत्येक मामले से कम से कम दो रेक्टल स्वैब या ताजा मल (एक घंटे से कम पुराना) के स्वैब एकत्र करें:" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "यदि संभव हो तो कैरी-ब्लेयर ट्रांसपोर्ट माध्यम को पहले से रेफ्रिजरेट करें, ताकि स्वैब को एक ठंडे माध्यम में रखा जा सके।" },
+        { "type": "li", "text": "इसे नम करने के लिए कैरी-ब्लेयर माध्यम में स्वैब डालें।" },
+        { "type": "li", "text": "मलाशय में 3-5 सेमी स्वैब डालें और धीरे-धीरे घुमाएं।" },
+        { "type": "li", "text": "स्वैब निकालें और यह सुनिश्चित करने के लिए इसकी जांच करें कि कपास की नोक मल से सना हुआ है।" },
+        { "type": "li", "text": "परिवहन माध्यम की ट्यूब में तुरंत स्वैब डालें।" },
+        { "type": "li", "text": "स्वैब को ट्यूब के नीचे तक धकेलें।" },
+        { "type": "li", "text": "दूसरे स्वैब के साथ प्रक्रिया को दोहराएं और पहले की तरह उसी ट्यूब में रखें।" },
+        { "type": "li", "text": "लाठी के ऊपरी हिस्सों को तोड़ दें, स्क्रू-कैप को मजबूती से कस लें।" }
+    ]},
+    { "type": "p", "text": "151. यदि नमूने संग्रह के 48 घंटों के भीतर प्रयोगशाला में पहुंच जाएंगे, तो उन्हें 4 डिग्री सेल्सियस पर रेफ्रिजरेट किया जा सकता है। रेफ्रिजरेटेड नमूनों से 7 दिनों के बाद भी रोगजनकों को पुनर्प्राप्त किया जा सकता है, हालांकि पहले 2 दिनों के बाद उपज कम हो जाती है। परिवहन के दौरान, जमे हुए रेफ्रिजरेंट पैक या गीली बर्फ के साथ एक अच्छी तरह से अछूता बॉक्स में शिपिंग करके 36 घंटे तक प्रशीतन प्राप्त किया जा सकता है।" },
+    { "type": "p", "text": "152. यदि नमूनों के लिए 2 दिनों के भीतर एक प्रयोगशाला तक पहुंचना असंभव है, तो उन्हें -20 डिग्री सेल्सियस (होम-टाइप फ्रीजर) पर जमे हुए किया जा सकता है, हालांकि -70 डिग्री सेल्सियस (अल्ट्रा-लो फ्रीजर) पर जमना बेहतर है। जमे हुए नमूनों को सूखी बर्फ के साथ भेज दिया जाना चाहिए, निम्नलिखित सावधानियों का पालन करते हुए:" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "नमूनों को सूखी बर्फ के सीधे संपर्क से बचाएं, क्योंकि तीव्र ठंड कांच की नलियों को तोड़ सकती है।" },
+        { "type": "li", "text": "टेप के साथ स्क्रू-कैप को सील करके या प्लास्टिक की थैलियों में ट्यूबों को सील करके नमूनों को कार्बन डाइऑक्साइड से बचाएं।" },
+        { "type": "li", "text": "सुनिश्चित करें कि कंटेनर कम से कम एक तिहाई सूखी बर्फ से भरा हो।" }
+    ]},
+    { "type": "p", "text": "153. वायरस: - एक साफ, सूखे, रिसाव-प्रूफ कंटेनर में बड़ी मात्रा में (जितना संभव हो लेकिन कम से कम 10 मिली) डायरिया मल प्राप्त करें जिसे मूत्र के साथ नहीं मिलाया गया है। कुछ वायरल एजेंटों के निदान की अनुमति देने के लिए, बीमारी के पहले 48 घंटों के दौरान नमूने एकत्र किए जाने चाहिए। नमूने को तुरंत 4 डिग्री सेल्सियस पर रेफ्रिजरेट करें (फ्रीज न करें) और जितनी जल्दी हो सके प्रयोगशाला में भेजें।" },
+    { "type": "p", "text": "154. परजीवी: - ताजा थोक-मल प्राप्त करें जिसे मूत्र के साथ नहीं मिलाया गया है और एक साफ कंटेनर में रखें। फिर 1 भाग मल के 3 भागों परिरक्षक के अनुपात में परिरक्षक समाधान (10% फॉर्मेलिन या 10% पॉलीविनाइल अल्कोहल) डालें। यदि परिरक्षक प्राप्त करने में देरी हो, तो अनुपचारित मल के नमूनों को 48 घंटे तक 4 डिग्री सेल्सियस पर रेफ्रिजरेट करें (फ्रीज न करें)। एक बार संरक्षित होने के बाद, नमूनों को कमरे के तापमान पर संग्रहीत और परिवहन किया जा सकता है या रेफ्रिजरेट किया जा सकता है।" }
+  ]
 }

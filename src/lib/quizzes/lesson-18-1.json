@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-18-1",
-    "questions": []
+    "questions": [
+      {
+        "question": "What is the term for the complete destruction of all micro-organisms, including their spores?",
+        "options": [
+          "Disinfection",
+          "Antisepsis",
+          "Cleaning",
+          "Sterilisation"
+        ],
+        "correctAnswer": "Sterilisation"
+      },
+      {
+        "question": "An agent that inhibits the growth of bacteria but does not necessarily kill them is called:",
+        "options": [
+          "Bactericidal",
+          "Bacteriostatic",
+          "Disinfectant",
+          "Antiseptic"
+        ],
+        "correctAnswer": "Bacteriostatic"
+      },
+      {
+        "question": "Surgical instruments that penetrate sterile tissues are classified under which infection risk category?",
+        "options": [
+          "Low risk",
+          "Intermediate risk",
+          "High risk",
+          "No risk"
+        ],
+        "correctAnswer": "High risk"
+      },
+      {
+        "question": "Which of the following is the most dependable and preferred method for sterilizing items not damaged by heat and moisture?",
+        "options": [
+          "Dry heat",
+          "Ethylene oxide gas",
+          "Chemical disinfection",
+          "Steam sterilization (Autoclaving)"
+        ],
+        "correctAnswer": "Steam sterilization (Autoclaving)"
+      },
+      {
+        "question": "What is the recommended holding time for disinfection by boiling at 100°C?",
+        "options": [
+          "1 minute",
+          "5 minutes",
+          "15 minutes",
+          "30 minutes"
+        ],
+        "correctAnswer": "5 minutes"
+      }
+    ]
   }
 }

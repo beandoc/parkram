@@ -1,4 +1,89 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "CONTROL OF INFECTION"
+    },
+    {
+      "type": "p",
+      "text": "42. For a disease to occur, the disease cycle which includes source or reservoir, transmission of infection and the susceptible host, must be completed. In order to prevent and control the disease, this cycle must be broken. It may be necessary to institute more than one method of disease control at the same time. Control measures can be at the-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        { "type": "li", "text": "Reservoir or source of infection" },
+        { "type": "li", "text": "The mode and route of transmission, and" },
+        { "type": "li", "text": "The susceptible host" }
+      ]
+    },
+    { "type": "p", "text": "43. Controlling the source:- Most desirable measure in disease control will be elimination of source. This can be practiced in case of animals and non-living organisms but is not practical for human beings. General measures of reservoir control in human beings are-" },
+    {
+      "type": "ul",
+      "items": [
+        { "type": "li", "text": "<b>Early diagnosis:</b>- Early diagnosis of a case is necessary to stop transmission of disease, as it will help in taking adequate precautions." },
+        { "type": "li", "text": "<b>Treatment:</b> -The object of treatment in infectious disease is to kill the micro-organisms when it is still in reservoir." },
+        { "type": "li", "text": "<b>Isolation:</b> -It is separation of infected persons or animals from others for the duration of communicability." },
+        { "type": "li", "text": "<b>Quarantine:</b> In preventive and social medicine, it is one of the important measures to prevent spread of disease. Here freedom of movements of a person or animal who is well but has been exposed to disease is limited to such a period not longer than the longest usual incubation period of that disease." }
+      ]
+    },
+    { "type": "p", "text": "44. Control of transmission: -This relates to breaking the chain of transmission. The exact method will depend upon the mode of transmission, like for water borne disease water hygiene and sanitation will be practiced. Removing vectors etc can control diseases, which are spread by vectors." },
+    { "type": "p", "text": "45. Prevention of cross infection in the hospital:-" },
+    {
+      "type": "ul",
+      "items": [
+        { "type": "li", "text": "The hospital should be well ventilated." },
+        { "type": "li", "text": "Maintain general cleanliness of the hospital. Damp dusting will help in keeping the articles free from dust. Remove cobwebs, air mattresses, pillows and other unwashable articles." },
+        { "type": "li", "text": "The most important aspect of preventing cross infection is hand washing before and after every procedure." },
+        { "type": "li", "text": "Provide safe food and water supply in the hospital. Render kitchen and pantry free from flies." },
+        { "type": "li", "text": "Safe disposal of excreta- urine, stool, sputum etc should be disposed safely. Disinfect bedpans, urinal, sputum mugs etc before using it for another patient." },
+        { "type": "li", "text": "Safe disposal of refuse- discarded dressings; garbage etc should be collected daily and should be burnt to prevent spread of infection. In the ward a covered bin should be used to collect the refuse." },
+        { "type": "li", "text": "Destruction of rodents and insects to prevent spread of disease." }
+      ]
+    },
+    { "type": "p", "text": "46. Susceptible host: - The people at risk can be protected by immunization, chemoprophylaxis and improving general health." }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "संक्रमण का नियंत्रण"
+    },
+    {
+      "type": "p",
+      "text": "42. किसी बीमारी के होने के लिए, रोग चक्र जिसमें स्रोत या भंडार, संक्रमण का संचरण और अतिसंवेदनशील मेजबान शामिल हैं, पूरा होना चाहिए। बीमारी को रोकने और नियंत्रित करने के लिए, इस चक्र को तोड़ना होगा। एक ही समय में रोग नियंत्रण के एक से अधिक तरीकों को स्थापित करना आवश्यक हो सकता है। नियंत्रण उपाय हो सकते हैं-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        { "type": "li", "text": "संक्रमण का भंडार या स्रोत" },
+        { "type": "li", "text": "संचरण का तरीका और मार्ग, और" },
+        { "type": "li", "text": "अतिसंवेदनशील मेजबान" }
+      ]
+    },
+    { "type": "p", "text": "43. स्रोत को नियंत्रित करना:- रोग नियंत्रण में सबसे वांछनीय उपाय स्रोत का उन्मूलन होगा। यह जानवरों और निर्जीव जीवों के मामले में अभ्यास किया जा सकता है लेकिन मनुष्यों के लिए व्यावहारिक नहीं है। मनुष्यों में भंडार नियंत्रण के सामान्य उपाय हैं-" },
+    {
+      "type": "ul",
+      "items": [
+        { "type": "li", "text": "<b>शीघ्र निदान:</b>- किसी मामले का शीघ्र निदान रोग के संचरण को रोकने के लिए आवश्यक है, क्योंकि इससे पर्याप्त सावधानी बरतने में मदद मिलेगी।" },
+        { "type": "li", "text": "<b>उपचार:</b> -संक्रामक रोग में उपचार का उद्देश्य सूक्ष्म जीवों को तब मारना है जब वह अभी भी भंडार में है।" },
+        { "type": "li", "text": "<b>अलगाव:</b> - यह संक्रामकता की अवधि के लिए संक्रमित व्यक्तियों या जानवरों को दूसरों से अलग करना है।" },
+        { "type": "li", "text": "<b>संगरोध:</b> निवारक और सामाजिक चिकित्सा में, यह बीमारी के प्रसार को रोकने के लिए महत्वपूर्ण उपायों में से एक है। यहाँ एक व्यक्ति या जानवर जो अच्छी तरह से है लेकिन बीमारी के संपर्क में आ गया है, की गतिविधियों की स्वतंत्रता उस बीमारी की सबसे लंबी सामान्य ऊष्मायन अवधि से अधिक की अवधि तक सीमित है।" }
+      ]
+    },
+    { "type": "p", "text": "44. संचरण का नियंत्रण: - यह संचरण की श्रृंखला को तोड़ने से संबंधित है। सटीक विधि संचरण के तरीके पर निर्भर करेगी, जैसे जल जनित रोग के लिए जल स्वच्छता और स्वच्छता का अभ्यास किया जाएगा। वैक्टर आदि को हटाने से उन बीमारियों को नियंत्रित किया जा सकता है, जो वैक्टर द्वारा फैलती हैं।" },
+    { "type": "p", "text": "45. अस्पताल में क्रॉस संक्रमण की रोकथाम:-" },
+    {
+      "type": "ul",
+      "items": [
+        { "type": "li", "text": "अस्पताल अच्छी तरह हवादार होना चाहिए।" },
+        { "type": "li", "text": "अस्पताल की सामान्य स्वच्छता बनाए रखें। नम झाड़-पोंछ लेखों को धूल से मुक्त रखने में मदद करेगा। जाले, हवा के गद्दे, तकिए और अन्य गैर-धोने योग्य लेख निकालें।" },
+        { "type": "li", "text": "क्रॉस संक्रमण को रोकने का सबसे महत्वपूर्ण पहलू हर प्रक्रिया से पहले और बाद में हाथ धोना है।" },
+        { "type": "li", "text": "अस्पताल में सुरक्षित भोजन और पानी की आपूर्ति प्रदान करें। रसोई और पेंट्री को मक्खियों से मुक्त करें।" },
+        { "type": "li", "text": "मलमूत्र का सुरक्षित निपटान- मूत्र, मल, थूक आदि का सुरक्षित रूप से निपटान किया जाना चाहिए। किसी अन्य रोगी के लिए इसका उपयोग करने से पहले बेडपैन, यूरिनल, थूक मग आदि को कीटाणुरहित करें।" },
+        { "type": "li", "text": "कूड़े का सुरक्षित निपटान- छोड़े गए ड्रेसिंग; कचरा आदि को रोजाना एकत्र किया जाना चाहिए और संक्रमण के प्रसार को रोकने के लिए जलाया जाना चाहिए। वार्ड में कूड़ा इकट्ठा करने के लिए एक ढके हुए बिन का उपयोग किया जाना चाहिए।" },
+        { "type": "li", "text": "बीमारी के प्रसार को रोकने के लिए कृन्तकों और कीड़ों का विनाश।" }
+      ]
+    },
+    { "type": "p", "text": "46. अतिसंवेदनशील मेजबान: - जोखिम वाले लोगों को टीकाकरण, कीमोप्रोफिलैक्सिस और सामान्य स्वास्थ्य में सुधार करके संरक्षित किया जा सकता है।" }
+  ]
 }

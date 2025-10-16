@@ -1,4 +1,77 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "Infection"
+    },
+    { "type": "p", "text": "71. Infection: - A complete chain of events is necessary for infection to occur. The necessary elements include:" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "A causative organism" },
+        { "type": "li", "text": "A reservoir of available organisms" },
+        { "type": "li", "text": "A portal or mode of exit from the reservoir" },
+        { "type": "li", "text": "A mode of transmission from reservoir host" },
+        { "type": "li", "text": "A susceptible host" },
+        { "type": "li", "text": "A mode of entry to host" }
+    ]},
+    { "type": "p", "text": "72. Causative organism: - Any class of microorganism can serve as a causative organism. Bacteria rickettsiae, viruses, protozoa, fungi or helminthes can cause infections." },
+    { "type": "p", "text": "73. Reservoir: - Reservoir is the term used for any person, plant, animal, substance, or location that both provides nourishment for microorganisms and enables further dispersal of the organism. The causative organism and the reservoir represent the source the infection." },
+    { "type": "p", "text": "74. Means to Exit: - The organism must have a means to exit from the reservoir. The infected host must shed the organisms to another host or to the environment for transmission to occur. Organisms exit through the respiratory tract, the gastrointestinal tract or the genitourinary tract." },
+    { "type": "p", "text": "75. Route of Transmission: - Route of transmission is necessary to connect the infectious source with its new host. Organisms may be transmitted through sexually or potential fluids, direct skin-to-skin, close contact or exposure or through infectious particles in the air. It is important to recognize that different organisms require specific routes of transmission for infection to occur." },
+    { "type": "p", "text": "76. Susceptible Host: - In order for infection to occur, the host must be susceptible. Previous infection or vaccine may render the host immune (not susceptible) to further infection with an agent. Many infections are prevented because of the powerful human immune defense. Although exposed to many organisms on a daily basis, relatively few individuals are actually infected." },
+    { "type": "p", "text": "77. Portal of Entry:- If the host is susceptible to infection, a portal of entry is needed. The organism must gain access to the host through an entry point that allows organism interaction. For example, airborne tuberculosis dies not cause disease when it settles on the skin of an exposed host. The only entry route of concern is through the respiratory system. Together susceptibility and point of entry represent the attack on the new host." },
+    { "type": "p", "text": "78. Infection control and prevention: - Infection control is done by hand washing and use of gloves." },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>Hand washing:</b> - It is very important in the health care setting because transient organisms can be easily removed before transfer to other patients."},
+            {"type": "p", "text":"Effective hand washing calls for at least 10 seconds of vigorous scrubbing with special attention to the area around nail beds and between fingers where there is generally an increased number of organisms present. Hands should be thoroughly rinsed after this step."}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>Gloves:</b> - Gloves have been an important barrier protection in health care for a long time. Since the introduction of universal precautions and with increased awareness of barrier precautions for other types of infections, the use of gloves as protection for the health care worker has intensified significantly."},
+            {"type": "ul", "items": [
+                {"type": "li", "text": "Gloves provide an effective skin barrier form the micro flora associated with patient care. Infection control programs recommended use of gloves whenever a health care worker has contact with secretions or excretions of any patient. Latex gloves are often preferred over vinyl gloves for comfort and better fit."},
+                {"type": "li", "text": "Recent studies suggest the latex gloves may afford better protection that vinyl gloves."},
+                {"type": "li", "text": "To offer full protection, gloves must fit well, not tear, and not produce skin irritation; or allergy associated with glove use should be investigated by an occupational health specialist or dermatologist. When irritation or allergy to gloves occurs, decisions about the advisability of using an approved skin lotion, alternative types of gloves or temporary relief from patient care activities should be made by occupational health specialists."},
+                {"type": "li", "text": "Because contaminated gloves can be the source of microorganism spread, it is important that gloves be discarded and hands washed thoroughly after every patient care exposure."}
+            ]}
+        ]}
+    ]}
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "संक्रमण"
+    },
+    { "type": "p", "text": "71. संक्रमण: - संक्रमण होने के लिए घटनाओं की एक पूरी श्रृंखला आवश्यक है। आवश्यक तत्वों में शामिल हैं:" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "एक प्रेरक जीव" },
+        { "type": "li", "text": "उपलब्ध जीवों का एक भंडार" },
+        { "type": "li", "text": "भंडार से बाहर निकलने का एक पोर्टल या तरीका" },
+        { "type": "li", "text": "भंडार मेजबान से संचरण का एक तरीका" },
+        { "type": "li", "text": "एक अतिसंवेदनशील मेजबान" },
+        { "type": "li", "text": "मेजबान में प्रवेश का एक तरीका" }
+    ]},
+    { "type": "p", "text": "72. प्रेरक जीव: - सूक्ष्मजीव का कोई भी वर्ग एक प्रेरक जीव के रूप में काम कर सकता है। बैक्टीरिया रिकेट्सिया, वायरस, प्रोटोजोआ, कवक या हेल्मिन्थ संक्रमण का कारण बन सकते हैं।" },
+    { "type": "p", "text": "73. भंडार: - भंडार किसी भी व्यक्ति, पौधे, जानवर, पदार्थ या स्थान के लिए इस्तेमाल किया जाने वाला शब्द है जो सूक्ष्मजीवों के लिए पोषण प्रदान करता है और जीव के आगे फैलाव को सक्षम बनाता है। प्रेरक जीव और भंडार संक्रमण के स्रोत का प्रतिनिधित्व करते हैं।" },
+    { "type": "p", "text": "74. बाहर निकलने के साधन: - जीव के पास भंडार से बाहर निकलने का एक साधन होना चाहिए। संक्रमित मेजबान को संचरण होने के लिए जीवों को दूसरे मेजबान या पर्यावरण में बहा देना चाहिए। जीव श्वसन पथ, जठरांत्र संबंधी मार्ग या जननांग पथ के माध्यम से बाहर निकलते हैं।" },
+    { "type": "p", "text": "75. संचरण का मार्ग: - संक्रामक स्रोत को उसके नए मेजबान से जोड़ने के लिए संचरण का मार्ग आवश्यक है। जीव यौन रूप से या संभावित तरल पदार्थ, सीधे त्वचा से त्वचा, निकट संपर्क या जोखिम या हवा में संक्रामक कणों के माध्यम से प्रेषित हो सकते हैं। यह पहचानना महत्वपूर्ण है कि विभिन्न जीवों को संक्रमण होने के लिए संचरण के विशिष्ट मार्गों की आवश्यकता होती है।" },
+    { "type": "p", "text": "76. अतिसंवेदनशील मेजबान: - संक्रमण होने के लिए, मेजबान को अतिसंवेदनशील होना चाहिए। पिछला संक्रमण या टीका मेजबान को किसी एजेंट के साथ आगे के संक्रमण के लिए प्रतिरक्षा (अतिसंवेदनशील नहीं) प्रदान कर सकता है। शक्तिशाली मानव प्रतिरक्षा रक्षा के कारण कई संक्रमणों को रोका जाता है। यद्यपि दैनिक आधार पर कई जीवों के संपर्क में आते हैं, अपेक्षाकृत कम व्यक्ति वास्तव में संक्रमित होते हैं।" },
+    { "type": "p", "text": "77. प्रवेश का पोर्टल: - यदि मेजबान संक्रमण के प्रति अतिसंवेदनशील है, तो प्रवेश के एक पोर्टल की आवश्यकता है। जीव को एक प्रवेश बिंदु के माध्यम से मेजबान तक पहुंच प्राप्त करनी चाहिए जो जीव की बातचीत की अनुमति देता है। उदाहरण के लिए, हवाई तपेदिक तब बीमारी का कारण नहीं बनता है जब यह एक उजागर मेजबान की त्वचा पर बस जाता है। चिंता का एकमात्र प्रवेश मार्ग श्वसन प्रणाली के माध्यम से है। साथ में संवेदनशीलता और प्रवेश का बिंदु नए मेजबान पर हमले का प्रतिनिधित्व करते हैं।" },
+    { "type": "p", "text": "78. संक्रमण नियंत्रण और रोकथाम: - संक्रमण नियंत्रण हाथ धोने और दस्ताने के उपयोग द्वारा किया जाता है।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>हाथ धोना:</b> - यह स्वास्थ्य देखभाल सेटिंग में बहुत महत्वपूर्ण है क्योंकि क्षणिक जीवों को अन्य रोगियों को स्थानांतरित करने से पहले आसानी से हटाया जा सकता है।"},
+            {"type": "p", "text":"प्रभावी हाथ धोने के लिए नाखून बेड के आसपास और उंगलियों के बीच के क्षेत्र पर विशेष ध्यान देने के साथ कम से कम 10 सेकंड की जोरदार स्क्रबिंग की आवश्यकता होती है, जहां आम तौर पर जीवों की संख्या में वृद्धि होती है। इस चरण के बाद हाथों को अच्छी तरह से धोना चाहिए।"}
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>दस्ताने:</b> - दस्ताने लंबे समय से स्वास्थ्य देखभाल में एक महत्वपूर्ण बाधा संरक्षण रहे हैं। सार्वभौमिक सावधानियों की शुरुआत के बाद से और अन्य प्रकार के संक्रमणों के लिए बाधा सावधानियों के बारे में जागरूकता बढ़ने के साथ, स्वास्थ्य देखभाल कार्यकर्ता के लिए सुरक्षा के रूप में दस्ताने का उपयोग काफी तेज हो गया है।"},
+            {"type": "ul", "items": [
+                {"type": "li", "text": "दस्ताने रोगी की देखभाल से जुड़े सूक्ष्म वनस्पतियों से एक प्रभावी त्वचा अवरोध प्रदान करते हैं। संक्रमण नियंत्रण कार्यक्रम किसी भी रोगी के स्राव या उत्सर्जन के संपर्क में आने पर स्वास्थ्य देखभाल कार्यकर्ता द्वारा दस्ताने के उपयोग की सलाह देते हैं। लेटेक्स दस्ताने अक्सर आराम और बेहतर फिट के लिए विनाइल दस्ताने पर पसंद किए जाते हैं।"},
+                {"type": "li", "text": "हाल के अध्ययनों से पता चलता है कि लेटेक्स दस्ताने विनाइल दस्ताने की तुलना में बेहतर सुरक्षा प्रदान कर सकते हैं।"},
+                {"type": "li", "text": "पूरी सुरक्षा प्रदान करने के लिए, दस्ताने अच्छी तरह से फिट होने चाहिए, फटने नहीं चाहिए, और त्वचा में जलन पैदा नहीं करनी चाहिए; या दस्ताने के उपयोग से जुड़ी एलर्जी की जांच एक व्यावसायिक स्वास्थ्य विशेषज्ञ या त्वचा विशेषज्ञ द्वारा की जानी चाहिए। जब दस्ताने से जलन या एलर्जी होती है, तो एक अनुमोदित त्वचा लोशन, वैकल्पिक प्रकार के दस्ताने या रोगी देखभाल गतिविधियों से अस्थायी राहत का उपयोग करने की सलाह के बारे में निर्णय व्यावसायिक स्वास्थ्य विशेषज्ञों द्वारा किया जाना चाहिए।"},
+                {"type": "li", "text": "क्योंकि दूषित दस्ताने सूक्ष्मजीव के प्रसार का स्रोत हो सकते हैं, यह महत्वपूर्ण है कि दस्ताने को त्याग दिया जाए और प्रत्येक रोगी की देखभाल के बाद हाथों को अच्छी तरह से धोया जाए।"}
+            ]}
+        ]}
+    ]}
+  ]
 }

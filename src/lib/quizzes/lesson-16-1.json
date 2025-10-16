@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-16-1",
-    "questions": []
+    "questions": [
+      {
+        "question": "What is defined as the person, animal, object, or substance from which an infectious agent passes to a host?",
+        "options": [
+          "Reservoir",
+          "Source of infection",
+          "Carrier",
+          "Fomite"
+        ],
+        "correctAnswer": "Source of infection"
+      },
+      {
+        "question": "A person who is capable of transmitting a disease without showing any signs or symptoms is called a:",
+        "options": [
+          "Case",
+          "Host",
+          "Carrier",
+          "Patient"
+        ],
+        "correctAnswer": "Carrier"
+      },
+      {
+        "question": "Diseases that are naturally transmitted between animals and humans are called:",
+        "options": [
+          "Zoonoses",
+          "Epidemics",
+          "Pandemics",
+          "Fomites"
+        ],
+        "correctAnswer": "Zoonoses"
+      },
+      {
+        "question": "Which of the following is an example of a non-living reservoir of infection?",
+        "options": [
+          "A human carrier",
+          "An infected bird",
+          "Contaminated soil",
+          "A housefly"
+        ],
+        "correctAnswer": "Contaminated soil"
+      },
+      {
+        "question": "Inanimate objects like soiled clothes or articles used by a patient that are capable of transmitting disease are known as:",
+        "options": [
+          "Vectors",
+          "Reservoirs",
+          "Fomites",
+          "Carriers"
+        ],
+        "correctAnswer": "Fomites"
+      }
+    ]
   }
 }

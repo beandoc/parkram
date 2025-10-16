@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-19-1",
-    "questions": []
+    "questions": [
+      {
+        "question": "To prevent and control a disease, what essential component of the disease cycle must be broken?",
+        "options": [
+          "The host's immune system",
+          "The chain of transmission",
+          "The symptoms of the disease",
+          "The age of the host"
+        ],
+        "correctAnswer": "The chain of transmission"
+      },
+      {
+        "question": "What is the term for separating infected persons or animals from others for the duration of communicability?",
+        "options": [
+          "Quarantine",
+          "Diagnosis",
+          "Isolation",
+          "Treatment"
+        ],
+        "correctAnswer": "Isolation"
+      },
+      {
+        "question": "What is the most important aspect of preventing cross-infection in a hospital setting?",
+        "options": [
+          "Using air fresheners",
+          "Hand washing before and after every procedure",
+          "Keeping the lights on",
+          "Serving hot food"
+        ],
+        "correctAnswer": "Hand washing before and after every procedure"
+      },
+      {
+        "question": "Which measure involves limiting the freedom of movement of a well person who has been exposed to a disease?",
+        "options": [
+          "Isolation",
+          "Quarantine",
+          "Immunization",
+          "Disinfection"
+        ],
+        "correctAnswer": "Quarantine"
+      },
+      {
+        "question": "How can people at risk (susceptible hosts) be protected from infection?",
+        "options": [
+          "By avoiding all contact with others",
+          "By immunization and improving general health",
+          "Only by early diagnosis",
+          "By wearing a mask at all times"
+        ],
+        "correctAnswer": "By immunization and improving general health"
+      }
+    ]
   }
 }

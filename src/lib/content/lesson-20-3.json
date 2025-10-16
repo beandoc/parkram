@@ -1,4 +1,111 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "Wounds, Ulcers, Blisters and Boils"
+    },
+    { "type": "p", "text": "79. Wounds: - A wound may be described as a disruption in the continuity of cells." },
+    { "type": "p", "text": "80. Classification of Wound: - may be classified in two different ways according to the mechanism of injury and the degree of wound contamination at the time of surgery." },
+    { "type": "p", "text": "81. Mechanism of Injury: - Wounds may be described as incised, contused, lacerated or puncture." },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Incised wounds</b> are made by a clean cut with a sharp instrument – for example, those made by the surgeon in every surgical procedure. Clean wounds (those made aseptically) are usually closed by sutures after all bleeding vessels have been ligated carefully." },
+        { "type": "li", "text": "<b>Contused wounds</b> are made by blunt force and are characterized by considerable injury of the soft parts, hemorrhage and swelling." },
+        { "type": "li", "text": "<b>Lacerated wounds</b> are those with jagged, irregular edges, such as would be made by glass or barbed wire." },
+        { "type": "li", "text": "<b>Puncture wounds</b> result in small openings in the skin. For example, those made by bullets or knife stabs." }
+    ]},
+    { "type": "p", "text": "82. Degree of contamination: - Wounds may be described as clean, clean contaminated, contaminated or dirty or infected." },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Clean wounds</b> are uninfected surgical wounds in which there is no inflammation and the respiratory, alimentary, genital or uninfected urinary tracts are not entered. Clean wounds are usually sutured closed; if necessary, a closed drainage system is inserted. The relative probability of wound infection is 1% to 5%." },
+        { "type": "li", "text": "<b>Clean-contaminated wounds</b> are surgical wounds in which the respiratory, alimentary, genital or urinary tract is entered under controlled condition; there is unusual contamination. The relative probability of wound infection is 3% to 11%." },
+        { "type": "li", "text": "<b>Contaminated wounds</b> include open, fresh, accidental wounds and surgical procedures with major breaks in aseptic technique or gross spillage from the gastrointestinal tract; included in this category are incisions in which there is acute, non-purulent inflammation. The relative probability of wound infection is 10% to 17%." },
+        { "type": "li", "text": "<b>Dirty or infected wounds</b> are those in which the organisms that caused postoperative infection were present in the operative field before surgery. These include old traumatic wounds with retained devitalized tissue and those involve existing clinical infections or perforated viscera. The relative probability of wound infection is over 27%." }
+    ]},
+    { "type": "p", "text": "83. Treatment: - Prophylactic antibiotics are administered when bacterial contamination is expected or when a prosthetic device is being inserted into a clean wound. Infected wounds are not closed until every effort has been made to remove all devitalized and infected tissue, a procedure called debridement. Often a small drain is inserted before the wound is sutured to prevent lymph and blood from collecting and retarding the healing process." },
+    { "type": "p", "text": "84. Ulcer: - The superficial loss of surface tissue due to death of the cells is called ulceration. A simple ulcer such as the kind found in a small, superficial, second-degree burn, tends to heal by granulation (new tissue granules) if kept clean and protected from injury. If it is exposed to the air, the serum that escapes will dry and form a scab, under which the epithelial cells will grow and cover the surface completely. Certain diseases cause characteristic ulcers – turberculous ulcers and syphilitic ulcers are examples." },
+    { "type": "p", "text": "85. Ulcers caused by deficient arterial circulation:- Ulcers related to problems with arterial circulation are seen in patients with peripheral vascular disease, arteriosclerosis, Raynaud’s disease and frostbite. In these patients the treatment of the ulceration must be carried out in conjunction with the treatment of the arterial disease. The danger is from secondary infection. Frequently, amputation of the part is the only effective therapy." },
+    { "type": "p", "text": "86. Pressure ulcers:- Pressure ulcers result from continuous pressure on a particular area of the skin. Found most frequently on the face, neck, upper chest and back. Removal of the cysts provides cure." },
+    { "type": "p", "text": "87. Blisters: - These are small vascular cavities under the skin containing watery material. Blisters may be the result of an infection such as Herpes; impetigo or chicken pox, or they may be caused by injuries such as pinching, burning, scalding or chemical and friction." },
+    { "type": "p", "text": "88. Treatment: - With time most blisters dry up without special treatment those which burst should be washed and covered with a sterile dressing. If a large blister is to be opened, this procedure should be done near the outer margin with a sterilized needle. After pressing gently to remove the fluid, a sterile dressing is applied." },
+    { "type": "p", "text": "89. Boils: - A furuncle (boil) is an acute inflammation arising deep in one or more hair follicles and spreading in to the surrounding dermis. It is a deeper form of folliculitis. (Furunculosis refers to multiple or recurrent lesions). Furuncles may occur anywhere on the body but are more prevalent in areas subjected to irritation, pressure, friction and excessive perspiration, such as the back of the neck, the axillae, or the buttocks. It is most commonly caused by infection by the bacterium Staphylococcus aureus, resulting in a painful swollen area on the skin caused by an accumulation of pus and dead tissue.Individual boils clustered together are called carbuncles." },
+    { "type": "p", "text": "90. Most human infections are caused by coagulase-positive S. aureus strains, notable for the bacteria’s ability to produce coagulase, an enzyme that can clot blood. Almost any organ system can be infected by S. aureus." },
+    { "type": "img", "src": "https://picsum.photos/seed/fig9-1/600/400", "alt": "Boils", "width": 600, "height": 400, "hint": "skin boil" },
+    { "type": "p", "text": "91. A furuncle may start as small, red, raised, painful “pimple”. Frequently, the infection progresses and involves the skin and subcutaneous fatty tissue, causing tenderness, pain and surrounding cellulitis. The area of redness and in duration represents an effort of the body to keep the infection localized. The bacteria (usually staphylococci) produce necrosis of the invaded tissue. The characteristic pointing of a boil follows in a few days. When this occurs, the center becomes yellow or black and the boil is said popularly to have “come to a head”. when the boil is ready to drain or discharge pus. In a severe infection, patient has fever, swollen lymph nodes, and fatigue. A recurring boil is called chronic furunculosis. Skin infections tend to be recurrent in many patients and often spread to other family members. Systemic factors that lower resistance commonly are detectable, including: diabetes, obesity, and hematologic disorders." },
+    { "type": "p", "text": "92. Management:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "In contrast to common belief, boils do not need to be drained in order to heal; in fact opening the affected skin area can cause further infections." },
+        { "type": "li", "text": "Draining can be encouraged by application of a cloth soaked in warm salt water." },
+        { "type": "li", "text": "Washing and covering the furuncle with antibiotic cream or antiseptic and a bandage also promotes healing." },
+        { "type": "li", "text": "Furuncles should never be squeezed or lanced without the oversight of a medical practitioner because it may spread the infection." },
+        { "type": "li", "text": "Furuncles at risk of leading to serious complications should be incised and drained by a medical practitioner. These include furuncles that are unusually large, last longer than two weeks, or are located in the middle of the face or near the spine." },
+        { "type": "li", "text": "Antibiotic therapy is advisable for large or recurrent boils or those that occur in sensitive areas (such as around or in the nostrils or in the ear)." },
+        { "type": "li", "text": "Systemic antibiotic therapy, selected by sensitivity study is generally indicated .Oral cloxacillin, dicloxacillin and flucloxacillin are first line medications. Cephalosporin and erythromycin are also effective." },
+        { "type": "li", "text": "Supportive care: - Intravenous fluids, fever sponges and other supportive treatments are indicated for patient who are very ill or suffering with toxicity. Warm moist compresses increase vascularization and hasten resolution of the furuncle or carbuncle . The surrounding skin may be cleaned gently with antibacterial soap and an antibacterial ointment may be applied." },
+        { "type": "li", "text": "Extraction: - When the pus is localized and is fluctuant (moving in palpable waves), a small incision with a scalpel will speed resolution by relieving the tension and ensuring direct evacuation of the pus and slough. The patient is instructed to keep the draining lesions covered with a dressing." },
+        { "type": "li", "text": "Anti- infective measures:- Soiled dressings are handled according to universal precautions. Nursing personnel should carefully follow isolation precautions to avoid becoming staphylococcus carriers. Disposable gloves are worn when caring for these patients." },
+        { "type": "li", "text": "Special precautions must be taken with boils on the face because the skins are drains directly in to the cranial venous sinuses. Sinus thrombosis, with fatal pyemia, has been known to develop after manipulation of a boil in this location." },
+        { "type": "li", "text": "Bed rest is advised for patients who have boils on the perineum or in the anal region and a course of systemic antibiotic therapy is indicated to control the spread of the infection." }
+    ]},
+    { "type": "p", "text": "93. Prevention:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Carefully wash clothes, bedding, and towels of a family member who is infected with boils." },
+        { "type": "li", "text": "Clean and treat minor skin wounds." },
+        { "type": "li", "text": "Practice good personal hygiene." },
+        { "type": "li", "text": "Stay as healthy as possible." }
+    ]}
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "घाव, अल्सर, छाले और फोड़े"
+    },
+    { "type": "p", "text": "79. घाव: - एक घाव को कोशिकाओं की निरंतरता में एक व्यवधान के रूप में वर्णित किया जा सकता है।" },
+    { "type": "p", "text": "80. घाव का वर्गीकरण: - चोट के तंत्र और सर्जरी के समय घाव के संदूषण की डिग्री के अनुसार दो अलग-अलग तरीकों से वर्गीकृत किया जा सकता है।" },
+    { "type": "p", "text": "81. चोट का तंत्र: - घावों को कटा हुआ, कुचला हुआ, फटा हुआ या पंचर के रूप में वर्णित किया जा सकता है।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>कटे हुए घाव</b> एक तेज उपकरण के साथ एक साफ कट से बने होते हैं - उदाहरण के लिए, जो हर सर्जिकल प्रक्रिया में सर्जन द्वारा बनाए जाते हैं। साफ घाव (जो सड़न रोकनेवाला रूप से बनाए जाते हैं) आमतौर पर सभी रक्तस्रावी वाहिकाओं को सावधानीपूर्वक बांधने के बाद टांके द्वारा बंद कर दिए जाते हैं।" },
+        { "type": "li", "text": "<b>कुचले हुए घाव</b> कुंद बल से बने होते हैं और कोमल भागों, रक्तस्राव और सूजन की काफी चोट की विशेषता होती है।" },
+        { "type": "li", "text": "<b>फटे हुए घाव</b> वे होते हैं जिनके दांतेदार, अनियमित किनारे होते हैं, जैसे कि कांच या कांटेदार तार से बने होते हैं।" },
+        { "type": "li", "text": "<b>पंचर घाव</b> त्वचा में छोटे उद्घाटन के परिणामस्वरूप होते हैं। उदाहरण के लिए, गोलियों या चाकू के वार से बने।" }
+    ]},
+    { "type": "p", "text": "82. संदूषण की डिग्री: - घावों को साफ, साफ दूषित, दूषित या गंदा या संक्रमित के रूप में वर्णित किया जा सकता है।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>साफ घाव</b> असंक्रमित सर्जिकल घाव होते हैं जिनमें कोई सूजन नहीं होती है और श्वसन, पाचन, जननांग या असंक्रमित मूत्र पथ में प्रवेश नहीं किया जाता है। साफ घाव आमतौर पर टांके लगाकर बंद कर दिए जाते हैं; यदि आवश्यक हो, तो एक बंद जल निकासी प्रणाली डाली जाती है। घाव के संक्रमण की सापेक्ष संभावना 1% से 5% है।" },
+        { "type": "li", "text": "<b>साफ-दूषित घाव</b> सर्जिकल घाव होते हैं जिनमें श्वसन, पाचन, जननांग या मूत्र पथ को नियंत्रित स्थिति में प्रवेश किया जाता है; असामान्य संदूषण होता है। घाव के संक्रमण की सापेक्ष संभावना 3% से 11% है।" },
+        { "type": "li", "text": "<b>दूषित घाव</b> में खुले, ताजे, आकस्मिक घाव और सड़न रोकनेवाला तकनीक में बड़ी टूट-फूट या जठरांत्र संबंधी मार्ग से सकल रिसाव के साथ सर्जिकल प्रक्रियाएं शामिल हैं; इस श्रेणी में चीरे शामिल हैं जिनमें तीव्र, गैर-प्यूरुलेंट सूजन होती है। घाव के संक्रमण की सापेक्ष संभावना 10% से 17% है।" },
+        { "type": "li", "text": "<b>गंदे या संक्रमित घाव</b> वे होते हैं जिनमें सर्जरी से पहले ऑपरेटिव क्षेत्र में पोस्टऑपरेटिव संक्रमण का कारण बनने वाले जीव मौजूद थे। इनमें प्रतिधारित अविकसित ऊतक के साथ पुराने दर्दनाक घाव और वे शामिल हैं जिनमें मौजूदा नैदानिक ​​संक्रमण या छिद्रित विसरा शामिल हैं। घाव के संक्रमण की सापेक्ष संभावना 27% से अधिक है।" }
+    ]},
+    { "type": "p", "text": "83. उपचार: - रोगनिरोधी एंटीबायोटिक्स तब दिए जाते हैं जब जीवाणु संदूषण की उम्मीद होती है या जब एक कृत्रिम उपकरण को एक साफ घाव में डाला जा रहा होता है। संक्रमित घावों को तब तक बंद नहीं किया जाता जब तक कि सभी अविकसित और संक्रमित ऊतकों को हटाने के लिए हर संभव प्रयास नहीं किया जाता है, इस प्रक्रिया को डीब्रिडमेंट कहा जाता है। अक्सर लसीका और रक्त को इकट्ठा होने और उपचार प्रक्रिया को मंद करने से रोकने के लिए घाव को सिलने से पहले एक छोटी नाली डाली जाती है।" },
+    { "type": "p", "text": "84. अल्सर: - कोशिकाओं की मृत्यु के कारण सतह के ऊतकों का सतही नुकसान अल्सरेशन कहलाता है। एक साधारण अल्सर जैसे कि एक छोटे, सतही, दूसरी डिग्री के जलने में पाया जाने वाला, यदि साफ रखा जाए और चोट से बचाया जाए तो दाने (नए ऊतक कणिकाओं) द्वारा ठीक हो जाता है। यदि यह हवा के संपर्क में आता है, तो निकलने वाला सीरम सूख जाएगा और एक पपड़ी बन जाएगा, जिसके नीचे उपकला कोशिकाएं बढ़ेंगी और सतह को पूरी तरह से ढक देंगी। कुछ रोग विशिष्ट अल्सर का कारण बनते हैं - ट्यूबरकुलस अल्सर और सिफिलिटिक अल्सर इसके उदाहरण हैं।" },
+    { "type": "p", "text": "85. धमनी परिसंचरण की कमी के कारण अल्सर:- धमनी परिसंचरण से संबंधित समस्याओं से संबंधित अल्सर परिधीय संवहनी रोग, धमनीकाठिन्य, रेनॉड रोग और शीतदंश वाले रोगियों में देखे जाते हैं। इन रोगियों में अल्सरेशन का उपचार धमनी रोग के उपचार के साथ किया जाना चाहिए। खतरा द्वितीयक संक्रमण से है। अक्सर, भाग का विच्छेदन ही एकमात्र प्रभावी चिकित्सा है।" },
+    { "type": "p", "text": "86. दबाव अल्सर:- दबाव अल्सर त्वचा के एक विशेष क्षेत्र पर निरंतर दबाव के परिणामस्वरूप होते हैं। चेहरे, गर्दन, ऊपरी छाती और पीठ पर सबसे अधिक बार पाए जाते हैं। अल्सर को हटाने से इलाज मिलता है।" },
+    { "type": "p", "text": "87. छाले: - ये त्वचा के नीचे छोटी संवहनी गुहाएं हैं जिनमें पानी जैसा पदार्थ होता है। छाले दाद जैसे संक्रमण का परिणाम हो सकते हैं; इम्पेटिगो या चिकन पॉक्स, या वे चुभन, जलने, झुलसने या रासायनिक और घर्षण जैसी चोटों के कारण हो सकते हैं।" },
+    { "type": "p", "text": "88. उपचार: - समय के साथ अधिकांश छाले विशेष उपचार के बिना सूख जाते हैं जो फट जाते हैं उन्हें धोया जाना चाहिए और एक बाँझ ड्रेसिंग के साथ कवर किया जाना चाहिए। यदि एक बड़ा छाला खोला जाना है, तो यह प्रक्रिया बाहरी मार्जिन के पास एक निष्फल सुई के साथ की जानी चाहिए। तरल पदार्थ को हटाने के लिए धीरे से दबाने के बाद, एक बाँझ ड्रेसिंग लगाई जाती है।" },
+    { "type": "p", "text": "89. फोड़े: - एक फुंसी (फोड़ा) एक या एक से अधिक बालों के रोम में गहरी होने वाली एक तीव्र सूजन है और आसपास के डर्मिस में फैलती है। यह फॉलिकुलिटिस का एक गहरा रूप है। (फुरुनकुलोसिस कई या आवर्तक घावों को संदर्भित करता है)। फुंसी शरीर पर कहीं भी हो सकती है लेकिन जलन, दबाव, घर्षण और अत्यधिक पसीने के अधीन क्षेत्रों में अधिक प्रचलित होती है, जैसे कि गर्दन के पीछे, एक्सिला या नितंब। यह सबसे अधिक जीवाणु स्टैफिलोकोकस ऑरियस द्वारा संक्रमण के कारण होता है, जिसके परिणामस्वरूप मवाद और मृत ऊतक के संचय के कारण त्वचा पर एक दर्दनाक सूजा हुआ क्षेत्र होता है। एक साथ गुच्छे वाले अलग-अलग फोड़े को कार्बुनकल कहा जाता है।" },
+    { "type": "p", "text": "90. अधिकांश मानव संक्रमण कोगुलेज-पॉजिटिव एस. ऑरियस उपभेदों के कारण होते हैं, जो बैक्टीरिया की कोगुलेज का उत्पादन करने की क्षमता के लिए उल्लेखनीय है, एक एंजाइम जो रक्त का थक्का बना सकता है। लगभग किसी भी अंग प्रणाली को एस. ऑरियस से संक्रमित किया जा सकता है।" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig9-1/600/400", "alt": "Boils", "width": 600, "height": 400, "hint": "skin boil" },
+    { "type": "p", "text": "91. एक फुंसी छोटे, लाल, उभरे हुए, दर्दनाक 'दाने' के रूप में शुरू हो सकती है। अक्सर, संक्रमण बढ़ता है और त्वचा और चमड़े के नीचे के वसा ऊतक को शामिल करता है, जिससे कोमलता, दर्द और आसपास के सेल्युलाइटिस होते हैं। लालिमा और अवधि का क्षेत्र संक्रमण को स्थानीयकृत रखने के लिए शरीर के एक प्रयास का प्रतिनिधित्व करता है। बैक्टीरिया (आमतौर पर स्टैफिलोकोकी) आक्रमण किए गए ऊतक का परिगलन उत्पन्न करते हैं। कुछ दिनों में एक फोड़े की विशिष्ट इंगित होती है। जब ऐसा होता है, तो केंद्र पीला या काला हो जाता है और फोड़ा लोकप्रिय रूप से 'सिर पर आ गया' कहा जाता है। जब फोड़ा मवाद निकालने या छोड़ने के लिए तैयार होता है। एक गंभीर संक्रमण में, रोगी को बुखार, सूजे हुए लिम्फ नोड्स और थकान होती है। एक आवर्ती फोड़ा को क्रोनिक फुरुनकुलोसिस कहा जाता है। त्वचा के संक्रमण कई रोगियों में आवर्तक होते हैं और अक्सर अन्य परिवार के सदस्यों में फैल जाते हैं। प्रतिरोध को कम करने वाले प्रणालीगत कारक आमतौर पर पता लगाने योग्य होते हैं, जिनमें शामिल हैं: मधुमेह, मोटापा और हेमटोलॉजिक विकार।" },
+    { "type": "p", "text": "92. प्रबंधन:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "आम धारणा के विपरीत, फोड़े को ठीक होने के लिए निकालने की आवश्यकता नहीं होती है; वास्तव में प्रभावित त्वचा क्षेत्र को खोलने से आगे संक्रमण हो सकता है।" },
+        { "type": "li", "text": "गर्म नमक के पानी में भिगोए हुए कपड़े के आवेदन से जल निकासी को प्रोत्साहित किया जा सकता है।" },
+        { "type": "li", "text": "एंटीबायोटिक क्रीम या एंटीसेप्टिक और एक पट्टी के साथ फुंसी को धोना और ढकना भी उपचार को बढ़ावा देता है।" },
+        { "type": "li", "text": "फुंसी को कभी भी निचोड़ा या लांस नहीं किया जाना चाहिए, बिना किसी चिकित्सक की देखरेख के क्योंकि यह संक्रमण फैला सकता है।" },
+        { "type": "li", "text": "गंभीर जटिलताओं के जोखिम वाले फुंसी को एक चिकित्सक द्वारा काटा और निकाला जाना चाहिए। इनमें असामान्य रूप से बड़े, दो सप्ताह से अधिक समय तक चलने वाले, या चेहरे के बीच में या रीढ़ के पास स्थित फुंसी शामिल हैं।" },
+        { "type": "li", "text": "बड़े या आवर्तक फोड़े या संवेदनशील क्षेत्रों (जैसे नथुने के आसपास या कान में) में होने वाले फोड़े के लिए एंटीबायोटिक थेरेपी की सलाह दी जाती है।" },
+        { "type": "li", "text": "प्रणालीगत एंटीबायोटिक थेरेपी, संवेदनशीलता अध्ययन द्वारा चयनित आम तौर पर इंगित किया जाता है। ओरल क्लोक्सासिलिन, डाइक्लोक्सासिलिन और फ्लूक्लोक्सासिलिन पहली पंक्ति की दवाएं हैं। सेफलोस्पोरिन और एरिथ्रोमाइसिन भी प्रभावी हैं।" },
+        { "type": "li", "text": "सहायक देखभाल: - बहुत बीमार या विषाक्तता से पीड़ित रोगी के लिए अंतःशिरा तरल पदार्थ, बुखार स्पंज और अन्य सहायक उपचार इंगित किए जाते हैं। गर्म नम संपीड़ित संवहनी को बढ़ाते हैं और फुंसी या कार्बुनकल के समाधान में तेजी लाते हैं। आसपास की त्वचा को एंटीबैक्टीरियल साबुन से धीरे से साफ किया जा सकता है और एक एंटीबैक्टीरियल मरहम लगाया जा सकता है।" },
+        { "type": "li", "text": "निष्कर्षण: - जब मवाद स्थानीयकृत होता है और उतार-चढ़ाव वाला होता है (स्पर्शनीय तरंगों में घूमता है), तो एक स्केलपेल के साथ एक छोटा चीरा तनाव से राहत देकर और मवाद और स्लो के सीधे निकास को सुनिश्चित करके समाधान में तेजी लाएगा। रोगी को जल निकासी घावों को एक ड्रेसिंग के साथ कवर रखने का निर्देश दिया जाता है।" },
+        { "type": "li", "text": "संक्रमण-रोधी उपाय:- गंदे ड्रेसिंग को सार्वभौमिक सावधानियों के अनुसार संभाला जाता है। नर्सिंग कर्मियों को स्टैफिलोकोकस वाहक बनने से बचने के लिए अलगाव सावधानियों का सावधानीपूर्वक पालन करना चाहिए। इन रोगियों की देखभाल करते समय डिस्पोजेबल दस्ताने पहने जाते हैं।" },
+        { "type": "li", "text": "चेहरे पर फोड़े के साथ विशेष सावधानी बरतनी चाहिए क्योंकि त्वचा सीधे कपाल शिरापरक साइनस में निकल जाती है। इस स्थान पर एक फोड़े के हेरफेर के बाद घातक पाइमिया के साथ साइनस घनास्त्रता विकसित होने के लिए जाना जाता है।" },
+        { "type": "li", "text": "पेरिनेम या गुदा क्षेत्र में फोड़े वाले रोगियों के लिए बिस्तर पर आराम की सलाह दी जाती है और संक्रमण के प्रसार को नियंत्रित करने के लिए प्रणालीगत एंटीबायोटिक थेरेपी का एक कोर्स इंगित किया जाता है।" }
+    ]},
+    { "type": "p", "text": "93. रोकथाम:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "फोड़े से संक्रमित परिवार के किसी सदस्य के कपड़े, बिस्तर और तौलिये को सावधानी से धोएं।" },
+        { "type": "li", "text": "मामूली त्वचा के घावों को साफ और इलाज करें।" },
+        { "type": "li", "text": "अच्छी व्यक्तिगत स्वच्छता का अभ्यास करें।" },
+        { "type": "li", "text": "यथासंभव स्वस्थ रहें।" }
+    ]}
+  ]
 }

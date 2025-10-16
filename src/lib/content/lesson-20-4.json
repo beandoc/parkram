@@ -1,4 +1,193 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "Fractures"
+    },
+    { "type": "p", "text": "94. Fracture: - It is a break in the continuity of bone and is defined according to type and extent. Fracture can be caused by a direct blow, crushing force sudden twisting motion and even extreme muscle contraction." },
+    { "type": "p", "text": "95. Types of fractures:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>A complete fracture :</b>- It involves a break across the entire cross section of the bone and is frequently displaced (removed from the normal position)" },
+        { "type": "li", "text": "<b>Incomplete fracture:</b>- The break occurs through only part of the cross section of the bone." },
+        { "type": "li", "text": "<b>A closed fracture (simple fracture):</b>- It does not produce a break in the skin." },
+        { "type": "li", "text": [
+            {"type": "p", "text": "<b>An open fracture (compound/complex fracture):</b>- It is one in which the skin or mucous membrane wound extends to the fractured bone. Open fractures are graded:"},
+            {"type": "ul", "items": [
+                {"type": "li", "text": "Grade I is a clean wound and 1 cm long;"},
+                {"type": "li", "text": "Grade II is a larger wound without extensive soft-tissue damage;"},
+                {"type": "li", "text": "Grade III which is highly contaminated and has extensive soft-tissue damage is the most severe."}
+            ]}
+        ]}
+    ]},
+    { "type": "p", "text": "96. The following are specific types of fractures:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Green stick</b> - It a fracture in which one side of a bone is broken and the other side is bent." },
+        { "type": "li", "text": "<b>Transverse</b> - It is a fracture that is straight across the bone." },
+        { "type": "li", "text": "<b>Oblique</b> - It is a fracture occurring at an angle across the bone (less stable than transverse)." },
+        { "type": "li", "text": "<b>Spiral</b> - It is a fracture twisting around the shaft of the bone." },
+        { "type": "li", "text": "<b>Comminuted</b> - A fracture in which bone has splintered in to several fragments." },
+        { "type": "li", "text": "<b>Depressed</b> - A fracture in which fragments are driven inward (seen frequently in fractures of skull and facial bones)." },
+        { "type": "li", "text": "<b>Compression</b> - A fracture in which bone has been compressed (seen in vertebral fractures)." },
+        { "type": "li", "text": "<b>Pathologic</b> - A fracture that occurs through an area of diseased bone (bone cyst, Paget’s disease, bony metastasis tumor)." },
+        { "type": "li", "text": "<b>Avulsion</b>- A pulling away of fragment of bone by a ligament or tendon and its attachment." },
+        { "type": "li", "text": "<b>Epiphyseal</b>- A fracture through the epiphysis." },
+        { "type": "li", "text": "<b>Impacted</b> - A fracture in which a bone fragment is driven into another bone fragment." }
+    ]},
+    { "type": "img", "src": "https://picsum.photos/seed/fig10-1/600/400", "alt": "Types of fracture", "width": 600, "height": 400, "hint": "bone fracture types" },
+    { "type": "p", "text": "97. Clinical Manifestations:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "The pain is continuous and increases in severity until the bone fragments are immobilized. The muscle spasm that accompanies fracture is a type of natural splinting designed to minimize further movement of the fracture fragments." },
+        { "type": "li", "text": "After a fracture, the part cannot be used and tends to move unnaturally (false motion) instead of remaining rigid as it normally would. Displacement of the fragments in a fracture of the arm or leg causes a deformity (either visible or palpable) of the extremity. The extremity cannot function properly because normal function of the muscles depends on the integrity of the bones to which they are attached." }
+    ]},
+    { "type": "p", "text": "98. In fracture of long bones, there is actually shortening of the extremity because of the contraction of the muscles that are attached above and below the site of the fracture. The fragments may often overlap by as much as 2.5 to 5 cm (1 to 2 in)." },
+    { "type": "p", "text": "99. When the extremity is examined with the hands, a grating sensation called crepitus can be felt because of the rubbing of the fragments against each other. (Testing for crepitus can produce further tissue damage)." },
+    { "type": "p", "text": "100. Localized swelling and discoloration of the skin occur as a result of trauma and hemorrhage that follow a fracture. These signs may not develop for several hours or days after the injury." },
+    { "type": "p", "text": "101. Not all of these signs and symptoms are present in every fracture. The diagnosis of a fracture depends on the patient’s symptoms, the physical signs, and X-ray examination. Usually, the patient reports having sustained an injury to the area." },
+    { "type": "p", "text": "102. Emergency Management: - Treatment of bone fractures:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Pain management" },
+        { "type": "li", "text": "Immobilize the body part immediately before the patient is moved." },
+        { "type": "li", "text": "If an injured patient must be removed from a vehicle before splint can be applied, the extremity is supported above and below the fracture site to prevent rotation as well as angular motion. Movement of facture fragments will cause additional pain, soft-tissue damage and bleeding." },
+        { "type": "li", "text": "The pain associated with a fracture is severe and can be reduced by preventing movement of the bone fragments and joints adjacent to the fracture." },
+        { "type": "li", "text": "Adequate splinting is essential to prevent damage to the soft tissue by the bony fragments." },
+        { "type": "li", "text": "The injured area is immobilized by applying temporary, well-padded splints, which are then firmly bandaged over the clothing." },
+        { "type": "li", "text": "Immobilizing of the long bones of the lower extremities together, with the unaffected extremity, the arm may be bandaging to the chest, or an injured forearm may be placed in a sling." },
+        { "type": "li", "text": "The circulation distal to the injury should be assessed to determine adequacy of peripheral tissue perfusion." },
+        { "type": "li", "text": "In an open fracture, the wound is covered with a clean (sterile) dressing to prevent contamination of deeper tissues." },
+        { "type": "li", "text": "No attempt is made to reduce the fracture, even if one of the bone fragments is protruding through the wound. Splints are applied as described above." }
+    ]},
+    { "type": "p", "text": "103. Principles of Managing Fracture:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Fracture Reduction:</b> - Reduction of a fracture (“setting” the bone) refers to restoration of the fracture fragments into anatomic alignment and rotation." },
+        { "type": "li", "text": "<b>Closed reduction:</b> - Traction, or open reduction may be used to reduce a fracture.The specific method selected depends on the nature of the fracture before fracture reduction and immobilization, the patient is prepared for the procedure, permission for the procedure is obtained, and an analgesic is administered as prescribed. Anesthesia may be administered. The extremity that is to be manipulated must be handled gently to avoid additional damage." }
+    ]},
+    { "type": "p", "text": "104. Factors Enhancing Fracture Healing:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Immobilization of fracture fragments." },
+        { "type": "li", "text": "Maximum bone fragment contact." },
+        { "type": "li", "text": "Sufficient blood supply." },
+        { "type": "li", "text": "Proper nutrition." },
+        { "type": "li", "text": "Exercise – weight-bearing for long bones." },
+        { "type": "li", "text": "Hormones – growth hormone, thyroid, calcitonin, vitamin D, Anabolic steroids." },
+        { "type": "li", "text": "Electric potential across fracture." }
+    ]},
+    { "type": "p", "text": "105. Factors Inhibiting Fracture Healing:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Extensive local trauma." },
+        { "type": "li", "text": "Bone loss." },
+        { "type": "li", "text": "Inadequate immobilization." },
+        { "type": "li", "text": "Space/tissue between bone fragments." },
+        { "type": "li", "text": "Infection." },
+        { "type": "li", "text": "Local malignancy." },
+        { "type": "li", "text": "Metabolic bone diseases (e.g. Paget’s disease)." },
+        { "type": "li", "text": "Irradiated bone (radiation necrosis)." },
+        { "type": "li", "text": "A vascular necrosis." },
+        { "type": "li", "text": "Intra-articular fracture (synovial fluid contains fibrolysins, which lyses the initial clot and retard clot formation)." },
+        { "type": "li", "text": "Age (elderly persons heal more slowly)." },
+        { "type": "li", "text": "Corticosteroids (inhibit the repair rate)." }
+    ]},
+    { "type": "p", "text": "106. Complications of Fracture:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Shock." },
+        { "type": "li", "text": "Fat Embolism Syndrome." },
+        { "type": "li", "text": "Compartment Syndrome." },
+        { "type": "li", "text": "Other Early Complication." }
+    ]}
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "अस्थि-भंग"
+    },
+    { "type": "p", "text": "94. अस्थि-भंग: - यह हड्डी की निरंतरता में एक विराम है और इसे प्रकार और सीमा के अनुसार परिभाषित किया गया है। अस्थि-भंग एक सीधे प्रहार, कुचलने वाले बल, अचानक मुड़ने वाली गति और यहां तक ​​कि अत्यधिक मांसपेशियों के संकुचन के कारण हो सकता है।" },
+    { "type": "p", "text": "95. अस्थि-भंग के प्रकार:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>एक पूर्ण अस्थि-भंग :</b>- इसमें हड्डी के पूरे क्रॉस सेक्शन में एक विराम शामिल है और यह अक्सर विस्थापित (सामान्य स्थिति से हटा दिया गया) होता है" },
+        { "type": "li", "text": "<b>अपूर्ण अस्थि-भंग:</b>- विराम हड्डी के क्रॉस सेक्शन के केवल हिस्से के माध्यम से होता है।" },
+        { "type": "li", "text": "<b>एक बंद अस्थि-भंग (सरल अस्थि-भंग):</b>- यह त्वचा में एक विराम उत्पन्न नहीं करता है।" },
+        { "type": "li", "text": [
+            {"type": "p", "text": "<b>एक खुला अस्थि-भंग (यौगिक/जटिल अस्थि-भंग):</b>- यह वह है जिसमें त्वचा या श्लेष्मा झिल्ली का घाव टूटी हुई हड्डी तक फैला होता है। खुले अस्थि-भंग को वर्गीकृत किया गया है:"},
+            {"type": "ul", "items": [
+                {"type": "li", "text": "ग्रेड I एक साफ घाव है और 1 सेमी लंबा है;"},
+                {"type": "li", "text": "ग्रेड II व्यापक नरम-ऊतक क्षति के बिना एक बड़ा घाव है;"},
+                {"type": "li", "text": "ग्रेड III जो अत्यधिक दूषित है और जिसमें व्यापक नरम-ऊतक क्षति है, सबसे गंभीर है।"}
+            ]}
+        ]}
+    ]},
+    { "type": "p", "text": "96. निम्नलिखित विशिष्ट प्रकार के अस्थि-भंग हैं:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>ग्रीन स्टिक</b> - यह एक अस्थि-भंग है जिसमें हड्डी का एक तरफ टूट जाता है और दूसरा तरफ मुड़ जाता है।" },
+        { "type": "li", "text": "<b>अनुप्रस्थ</b> - यह एक अस्थि-भंग है जो हड्डी के आर-पार सीधा होता है।" },
+        { "type": "li", "text": "<b>तिरछा</b> - यह एक अस्थि-भंग है जो हड्डी के आर-पार एक कोण पर होता है (अनुप्रस्थ से कम स्थिर)।" },
+        { "type": "li", "text": "<b>सर्पिल</b> - यह एक अस्थि-भंग है जो हड्डी के शाफ्ट के चारों ओर मुड़ता है।" },
+        { "type": "li", "text": "<b>विखंडित</b> - एक अस्थि-भंग जिसमें हड्डी कई टुकड़ों में बिखर गई है।" },
+        { "type": "li", "text": "<b>दबा हुआ</b> - एक अस्थि-भंग जिसमें टुकड़े अंदर की ओर धकेल दिए जाते हैं (खोपड़ी और चेहरे की हड्डियों के अस्थि-भंग में अक्सर देखा जाता है)।" },
+        { "type": "li", "text": "<b>संपीड़न</b> - एक अस्थि-भंग जिसमें हड्डी संकुचित हो गई है (कशेरुका अस्थि-भंग में देखा गया)।" },
+        { "type": "li", "text": "<b>पैथोलॉजिक</b> - एक अस्थि-भंग जो रोगग्रस्त हड्डी के एक क्षेत्र (हड्डी पुटी, पेजेट रोग, बोनी मेटास्टेसिस ट्यूमर) के माध्यम से होता है।" },
+        { "type": "li", "text": "<b>एवल्शन</b>- एक लिगामेंट या कण्डरा और उसके लगाव द्वारा हड्डी के टुकड़े का दूर खींचना।" },
+        { "type": "li", "text": "<b>एपिफिसियल</b>- एपिफिसिस के माध्यम से एक अस्थि-भंग।" },
+        { "type": "li", "text": "<b>प्रभावित</b> - एक अस्थि-भंग जिसमें एक हड्डी का टुकड़ा दूसरे हड्डी के टुकड़े में धकेल दिया जाता है।" }
+    ]},
+    { "type": "img", "src": "https://picsum.photos/seed/fig10-1/600/400", "alt": "Types of fracture", "width": 600, "height": 400, "hint": "bone fracture types" },
+    { "type": "p", "text": "97. नैदानिक ​​अभिव्यक्तियाँ:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "दर्द निरंतर होता है और हड्डी के टुकड़े स्थिर होने तक गंभीरता में बढ़ जाता है। अस्थि-भंग के साथ होने वाली मांसपेशियों की ऐंठन एक प्रकार की प्राकृतिक स्प्लिंटिंग है जिसे अस्थि-भंग के टुकड़ों की आगे की गति को कम करने के लिए डिज़ाइन किया गया है।" },
+        { "type": "li", "text": "एक अस्थि-भंग के बाद, भाग का उपयोग नहीं किया जा सकता है और सामान्य रूप से कठोर रहने के बजाय अप्राकृतिक रूप से (झूठी गति) स्थानांतरित हो जाता है। हाथ या पैर के अस्थि-भंग में टुकड़ों का विस्थापन छोर की विकृति (या तो दृश्यमान या स्पर्शनीय) का कारण बनता है। छोर ठीक से काम नहीं कर सकता क्योंकि मांसपेशियों का सामान्य कार्य उन हड्डियों की अखंडता पर निर्भर करता है जिनसे वे जुड़ी होती हैं।" }
+    ]},
+    { "type": "p", "text": "98. लंबी हड्डियों के अस्थि-भंग में, अस्थि-भंग के स्थल के ऊपर और नीचे जुड़ी मांसपेशियों के संकुचन के कारण वास्तव में छोर का छोटा होना होता है। टुकड़े अक्सर 2.5 से 5 सेमी (1 से 2 इंच) तक ओवरलैप हो सकते हैं।" },
+    { "type": "p", "text": "99. जब छोर को हाथों से जांचा जाता है, तो एक किरकिरा सनसनी जिसे क्रेपिटस कहा जाता है, महसूस किया जा सकता है क्योंकि टुकड़े एक दूसरे के खिलाफ रगड़ते हैं। (क्रेपिटस के लिए परीक्षण से ऊतक को और नुकसान हो सकता है)।" },
+    { "type": "p", "text": "100. त्वचा की स्थानीयकृत सूजन और मलिनकिरण आघात और रक्तस्राव के परिणामस्वरूप होता है जो एक अस्थि-भंग के बाद होता है। ये संकेत चोट के कई घंटे या दिनों बाद तक विकसित नहीं हो सकते हैं।" },
+    { "type": "p", "text": "101. ये सभी संकेत और लक्षण हर अस्थि-भंग में मौजूद नहीं होते हैं। एक अस्थि-भंग का निदान रोगी के लक्षणों, शारीरिक संकेतों और एक्स-रे परीक्षा पर निर्भर करता है। आमतौर पर, रोगी क्षेत्र में चोट लगने की रिपोर्ट करता है।" },
+    { "type": "p", "text": "102. आपातकालीन प्रबंधन: - हड्डी के अस्थि-भंग का उपचार:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "दर्द प्रबंधन" },
+        { "type": "li", "text": "रोगी को स्थानांतरित करने से तुरंत पहले शरीर के हिस्से को स्थिर करें।" },
+        { "type": "li", "text": "यदि किसी घायल रोगी को स्प्लिंट लगाने से पहले वाहन से निकालना आवश्यक है, तो कोणीय गति के साथ-साथ रोटेशन को रोकने के लिए छोर को अस्थि-भंग स्थल के ऊपर और नीचे समर्थित किया जाता है। तथ्य के टुकड़ों की गति से अतिरिक्त दर्द, नरम-ऊतक क्षति और रक्तस्राव होगा।" },
+        { "type": "li", "text": "एक अस्थि-भंग से जुड़ा दर्द गंभीर होता है और इसे हड्डी के टुकड़ों और अस्थि-भंग के निकट के जोड़ों की गति को रोककर कम किया जा सकता है।" },
+        { "type": "li", "text": "बोनी टुकड़ों द्वारा नरम ऊतक को नुकसान से बचाने के लिए पर्याप्त स्प्लिंटिंग आवश्यक है।" },
+        { "type": "li", "text": "घायल क्षेत्र को अस्थायी, अच्छी तरह से गद्देदार स्प्लिंट लगाकर स्थिर किया जाता है, जिसे बाद में कपड़ों के ऊपर मजबूती से पट्टी बांधी जाती है।" },
+        { "type": "li", "text": "निचले छोरों की लंबी हड्डियों को एक साथ स्थिर करना, अप्रभावित छोर के साथ, हाथ को छाती से पट्टी बांधी जा सकती है, या एक घायल प्रकोष्ठ को एक स्लिंग में रखा जा सकता है।" },
+        { "type": "li", "text": "परिधीय ऊतक छिड़काव की पर्याप्तता निर्धारित करने के लिए चोट के बाहर परिसंचरण का आकलन किया जाना चाहिए।" },
+        { "type": "li", "text": "एक खुले अस्थि-भंग में, गहरे ऊतकों के संदूषण को रोकने के लिए घाव को एक साफ (बाँझ) ड्रेसिंग के साथ कवर किया जाता है।" },
+        { "type": "li", "text": "अस्थि-भंग को कम करने का कोई प्रयास नहीं किया जाता है, भले ही हड्डी के टुकड़ों में से एक घाव के माध्यम से फैला हो। ऊपर वर्णित अनुसार स्प्लिंट लगाए जाते हैं।" }
+    ]},
+    { "type": "p", "text": "103. अस्थि-भंग के प्रबंधन के सिद्धांत:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>अस्थि-भंग में कमी:</b> - एक अस्थि-भंग में कमी ('हड्डी को सेट करना') का अर्थ है शारीरिक संरेखण और रोटेशन में अस्थि-भंग के टुकड़ों की बहाली।" },
+        { "type": "li", "text": "<b>बंद कमी:</b> - एक अस्थि-भंग को कम करने के लिए ट्रैक्शन, या खुली कमी का उपयोग किया जा सकता है। चयनित विशिष्ट विधि अस्थि-भंग में कमी और स्थिरीकरण से पहले अस्थि-भंग की प्रकृति पर निर्भर करती है, रोगी को प्रक्रिया के लिए तैयार किया जाता है, प्रक्रिया के लिए अनुमति प्राप्त की जाती है, और निर्धारित अनुसार एक एनाल्जेसिक दिया जाता है। एनेस्थीसिया दिया जा सकता है। जिस छोर को हेरफेर किया जाना है उसे अतिरिक्त क्षति से बचने के लिए धीरे से संभाला जाना चाहिए।" }
+    ]},
+    { "type": "p", "text": "104. अस्थि-भंग उपचार को बढ़ाने वाले कारक:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "अस्थि-भंग के टुकड़ों का स्थिरीकरण।" },
+        { "type": "li", "text": "अधिकतम हड्डी के टुकड़े का संपर्क।" },
+        { "type": "li", "text": "पर्याप्त रक्त की आपूर्ति।" },
+        { "type": "li", "text": "उचित पोषण।" },
+        { "type": "li", "text": "व्यायाम - लंबी हड्डियों के लिए वजन उठाना।" },
+        { "type": "li", "text": "हार्मोन - वृद्धि हार्मोन, थायराइड, कैल्सीटोनिन, विटामिन डी, एनाबॉलिक स्टेरॉयड।" },
+        { "type": "li", "text": "अस्थि-भंग के पार विद्युत क्षमता।" }
+    ]},
+    { "type": "p", "text": "105. अस्थि-भंग उपचार को बाधित करने वाले कारक:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "व्यापक स्थानीय आघात।" },
+        { "type": "li", "text": "हड्डी का नुकसान।" },
+        { "type": "li", "text": "अपर्याप्त स्थिरीकरण।" },
+        { "type": "li", "text": "हड्डी के टुकड़ों के बीच की जगह/ऊतक।" },
+        { "type": "li", "text": "संक्रमण।" },
+        { "type": "li", "text": "स्थानीय घातकता।" },
+        { "type": "li", "text": "चयापचय हड्डी रोग (जैसे पेजेट रोग)।" },
+        { "type": "li", "text": "विकिर्णित हड्डी (विकिरण परिगलन)।" },
+        { "type": "li", "text": "एक संवहनी परिगलन।" },
+        { "type": "li", "text": "अंतः-कलात्मक अस्थि-भंग (सिनोवियल द्रव में फाइब्रोलिसिन होता है, जो प्रारंभिक थक्के को तोड़ता है और थक्के के गठन को मंद करता है)।" },
+        { "type": "li", "text": "आयु (बुजुर्ग व्यक्ति अधिक धीरे-धीरे ठीक होते हैं)।" },
+        { "type": "li", "text": "कॉर्टिकोस्टेरॉइड्स (मरम्मत दर को बाधित करते हैं)।" }
+    ]},
+    { "type": "p", "text": "106. अस्थि-भंग की जटिलताएँ:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "सदमा।" },
+        { "type": "li", "text": "वसा एम्बोलिज्म सिंड्रोम।" },
+        { "type": "li", "text": "कम्पार्टमेंट सिंड्रोम।" },
+        { "type": "li", "text": "अन्य प्रारंभिक जटिलता।" }
+    ]}
+  ]
 }

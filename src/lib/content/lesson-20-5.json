@@ -1,4 +1,195 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "Burns and Scalds"
+    },
+    { "type": "p", "text": "103. A burn can be defined as the destruction of tissues caused by dry heat and scald as destruction by moist heat. Burns can also be caused by variety of agents other than heat such as:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Strong acids and alkalis." },
+        { "type": "li", "text": "Intensive cold and high voltage electricity" }
+    ]},
+    { "type": "p", "text": "104. Classification:- A burn can be of varied severity, for practical purposes burns are classified as" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Superficial burns:</b> It involves only partial skin loss where regeneration of tissues takes place." },
+        { "type": "li", "text": "<b>Deep burns:</b> It involves total skin loss, which will almost require skin grafting at a later stage to speed healing and prevent scarring." }
+    ]},
+    { "type": "p", "text": "105. As per second classification burns can be first degree, second degree, Third degree and Fourth degree" },
+    { "type": "table", "headers": ["Names", "Layers involved", "Appearance", "Texture", "Sensation", "Time to healing", "Complications", "Example"], "rows": [
+      ["First degree", "Epidermis", "Redness (erythema)", "Dry", "Painful", "1wk or less", "Increased risk to develop skin cancer later in life", ""],
+      ["Second degree (superficial partial thickness)", "Extends into superficial (papillary) dermis", "Red with clear blister. Blanches with pressure", "Moist", "Painful", "2-3wks", "Local infection/cellulitis", ""],
+      ["Second degree (deep partial thickness)", "Extends into deep (reticular) dermis", "Red and white with bloody blisters. Less blanching.", "Moist", "Painful", "Weeks - may progress to third degree", "Scarring, contractures (may require excision and skin grafting)", ""],
+      ["Third degree (full thickness)", "Extends through entire dermis", "Stiff and white/brown", "Dry, leathery", "Painless", "Requires excision", "Scarring, contractures, amputation", ""],
+      ["Forth degree", "Extends through skin, subcutaneous tissue and into underlying muscle and bone", "Black; charred with eschar", "Dry", "Painless", "Requires excision", "Amputation, significant functional impairment, possible gangrene, and in some cases death.", ""]
+    ]},
+    { "type": "p", "text": "106. Burns are further classified according to the area of skin loss and assessed by Rule of nine. The body surface is divided into:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Head - 9%" },
+        { "type": "li", "text": "Each arm - 9%" },
+        { "type": "li", "text": "Each leg - 18%" },
+        { "type": "li", "text": "Front of trunk - 18%" },
+        { "type": "li", "text": "Back of trunk - 18%" },
+        { "type": "li", "text": "Genital Area - 1%" }
+    ]},
+    { "type": "p", "text": "This division helps in assessing the area of skin loss and determines the amount of I.V. fluid to be given to a patient." },
+    { "type": "img", "src": "https://picsum.photos/seed/fig11-1/600/400", "alt": "Rule of nine", "width": 600, "height": 400, "hint": "rule of nines burns" },
+    { "type": "p", "text": "107. First aid treatment:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "First Aid - In case of fire a heavy blanket or a rug should put out the flames. In case of acid or alkalis, wash thoroughly with plenty of water, rather than neutralize with acid for alkali and vice-versa." },
+        { "type": "li", "text": "Cover the burned area with clean sheet or cloth to exclude air" },
+        { "type": "li", "text": "Sedation/if available morphia should be given." },
+        { "type": "li", "text": "Patient should be given hot, sweet drinks." },
+        { "type": "li", "text": "Keep the patient comfortable, warm and transfer him to the nearest hospital without delay." },
+        { "type": "li", "text": "Reassure the patient." }
+    ]},
+    { "type": "p", "text": "108. Nursing Care:-" },
+    { "type": "p", "text": "Objectives of Nursing Care:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "To help prevent the shock." },
+        { "type": "li", "text": "To recognize the patient’s emotional response to injury in particular his fear of pain" },
+        { "type": "li", "text": "To assist in prevention of complication and infection." },
+        { "type": "li", "text": "To assist the promotion of wound healing." },
+        { "type": "li", "text": "To promote total rehabilitation." }
+    ]},
+    { "type": "p", "text": "A nursing care plan should be set up for each patient to give comprehensive care. The objectives of care must be clearly understood by all personnel." },
+    { "type": "p", "text": "109. Parenteral Therapy: - Children with >10% total body surface area burns, and adults with >15% total body surface area burns need formal fluid resuscitation and monitoring (blood pressure, pulse rate, temperature and urine output) according to the Parkland formula." },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "This formula calculates the amount of Ringer’s lactate required to be administered over the first 24 hours post-burn." },
+        { "type": "li", "text": "Parkland formula: 4ml x (percentage of total body-surface-area sustaining non-superficial burns) x (person’s weight in kgs)." },
+        { "type": "li", "text": "Half of this total volume should be administered over the first eight hours, with the remainder given over the following 16 hours." },
+        { "type": "li", "text": "It is important to note that this time frame is calculated from the time at which the burn is sustained, and not the time at which fluid resuscitation is begun. Children also require the addition of maintenance fluid volume." },
+        { "type": "li", "text": "The formula is a guide only and infusions must be tailored to the urine output and central venous pressure. Inadequate fluid resuscitation may cause renal failure and death, but over-resuscitation also causes morbidity." },
+        { "type": "li", "text": "Regulation of intravenous to maintain this flow and accurate recording of amount absorbed per hour is a very necessary function of the nurse." }
+    ]},
+    { "type": "p", "text": "110. Administration of oral fluids often presents a problem. The burned patient often seems to have insatiable thirst and may beg for drinks while many patients do tolerate small amounts of fluid orally, others develop abdominal distension and vomiting that can lead to paralytic ileus. An accurate record is kept of the kind and amount of oral fluid taken and of any emesis." },
+    { "type": "p", "text": "111. An hourly measuring and recording of urinary output serves as a valuable guide in estimating both the patient’s kidney and fluid balance. This is done more accurately by using Foley’s Catheter. Special care of the catheter should be taken to avoid urinary infection. Generally an adequate urinary output for a child is 5 to 30 ml per hour. Urinary output of less than 50 ml per hour shows dehydration or impending kidney failure." },
+    { "type": "p", "text": "112. Prompt reporting of the results of laboratory test e.g. (Hemoglobin/Haematocrit) also help the doctor to calculate the fluid requirement." },
+    { "type": "p", "text": "113. A satisfactory fluid intake and urinary output as well as the patient’s general condition are all considered before the intravenous is discontinued and the drainage tubes removed. The accurate recording intake and output and reporting of signs is a vital function of the nurse caring for a burned patient and cannot be overemphasized." },
+    { "type": "p", "text": "114. Constant Observation:- During the initial critical period, the patient’s vital signs are carefully checked and recorded every half to one hour. Observation of patient’s respiratory function and maintenance of clear air way is of primary importance. Strict observation is necessary to identify vascular difficulties, change in blood pressure, pulse, physical signs and symptoms i.e. cyanosis of lips and extremities, shivering, complaints of feeling cold indicate inadequate peripheral circulation." },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "Oxygen may be administrated to relieve tissues anoxia." },
+        { "type": "li", "text": "Temperature is taken every two to four hours and tends to be elevated ranging from 1000 F to 102o.F" },
+        { "type": "li", "text": "Careful observation is directed towards detecting the early development to burn toxemia." },
+        { "type": "li", "text": "Toxemia is suspected when there is increase in temperature (104o F to 105o F) urine suppression, restlessness, fall in blood pressure, steady rise in pulse and respiratory rate." }
+    ]},
+    { "type": "p", "text": "115. Patient’s emotional response:-In shock, patient’s complaints of relatively less pain but as he passes out this stage he begins to recognize the intense pain associated with severe burns. Even with the most careful nursing care, it is still painful to be turned to have dressing changed indeed even to be moved. There is still fear of pain present in the patient. Providing time to be with the patient to talk to him or just sit with him is essential to overcome his fear as the patient adapts to his injury and to trust his nurses. In case of children patients should be encouraged to be with their wards to assist in his care." },
+    { "type": "p", "text": "116. Prevention of complication:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Infection</b> – Inj Tetanus toxoid is administered to all burned patients on admission. Following this burned areas are cleansed with clean water and mild antiseptic such as savlon. They may then be left exposed (open method or covered closed method) with large dressing or combination of both the methods, may be used. When either method is used, a dried crust or Escher forms over the burned area after four to five days serves as a protective dressing. But again excellent growth conditions are present for bacteria under this crust. When dressings are used they must be reinforced as soon as any oozing is apparent. Prompt reporting of any purulent discharge or odor is necessary, since this may be the first sign that infection is developing. Daily personal hygiene is important in controlling infection." },
+        { "type": "li", "text": "<b>Cardiac and Respiratory Complication</b> - Heart failure and pneumonia often occur together with complications. Preventive measures include changing of position every hourly, movement of extremities, encouraging and helping out patient to take deep breathing exercise. Any change in vital signs should be reported to the doctor immediately." },
+        { "type": "li", "text": "<b>Contractures and Deformities</b> - Initially joints and extremities that have been burned are maintained in a functional position. As soon as the doctor indicates the patient should be helped to exercise the limb through a full range of motion. Burns involving the head, neck and chest increase problems. Patient must be encouraged to keep turning his head both ways, while feeding also the Nursing Assistant can stand on either side of the bed and encourage him to move his head." },
+        { "type": "li", "text": "<b>Pressure sores</b> - Maintenance of intact skin areas is important. Nursing measures to prevent sores should begin as soon as the patient is admitted by change of position etc. Pressure areas are massaged frequently to stimulate circulation." }
+    ]},
+    { "type": "p", "text": "117. Nutrition: - The dietician must be directly concerned with the patient from the time of their admission as soon as oral feeding is started." },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "If there are burns around the mouth or face or if the inhalation of flames has injured the respiratory or gastro intestinal tracts the patient is fed by Ryles tube." },
+        { "type": "li", "text": "A high protein diet at least 300 grams proteins with calories as high as 5000 is given daily to an adult patient, one or two grams of ascorbic acid and additionally B-complex Vitamin is considered essential." },
+        { "type": "li", "text": "Tube feeding may have to be spread over twenty four hour period to avoid the over stimulation of gastric, mucosa and to help prevent gastric haemorrhage, both of which may develop in badly burned patient." },
+        { "type": "li", "text": "Relatives can be encouraged to take part in the patients dietary planning. They suggest favorite food and assist in encouraging the patient to eat the right food. Adequate nutritional status of the patient may also be accomplished by offering frequent small feeds." },
+        { "type": "li", "text": "It is encouraging to realize that as sepsis decreases and healing occurs, the patient’s appetite comes back. Dietary health teaching should go on throughout the patient’s convalescence." }
+    ]},
+    { "type": "p", "text": "118. Local wound care:- The burned area on a patient being cared for by an open technique is cleansed every eight hours with soap water and antiseptic solution. Bedclothes will tend to adhere to the burned area as they ooze and become dry. Several methods are available to prevent trauma such as bed cradles." },
+    { "type": "p", "text": "119. Total Rehabilitation:- The patient is helped to adjust to his limitations through spiritual, intellectual, emotional and physical support. The nursing assistant assists him with necessary exercise to retain or restore joint function at the earliest possible time." },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "An active physiotherapy programme is planned either in the ward or physiotherapy department. Both children and adults can carry out much needed exercise by assisting with own care like combing hair, brushing." },
+        { "type": "li", "text": "Self-help devices can be constructed quite simply so that patient can feed himself, read, write and carry on daily activities to increase the sense of accomplishment and independence.Finally the nursing assistant has a responsibility in helping the patient and his family to set realistic future goals." }
+    ]}
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "जलना और झुलसना"
+    },
+    { "type": "p", "text": "103. एक जलने को सूखी गर्मी के कारण ऊतकों के विनाश के रूप में परिभाषित किया जा सकता है और नम गर्मी से विनाश के रूप में झुलसना। जलने के अलावा अन्य कई एजेंटों द्वारा भी जलने का कारण बन सकता है जैसे:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "मजबूत एसिड और क्षार।" },
+        { "type": "li", "text": "तीव्र ठंड और उच्च वोल्टेज बिजली" }
+    ]},
+    { "type": "p", "text": "104. वर्गीकरण:- एक जलन अलग-अलग गंभीरता की हो सकती है, व्यावहारिक उद्देश्यों के लिए जलन को इस प्रकार वर्गीकृत किया जाता है" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>सतही जलन:</b> इसमें केवल आंशिक त्वचा का नुकसान होता है जहां ऊतकों का पुनर्जनन होता है।" },
+        { "type": "li", "text": "<b>गहरी जलन:</b> इसमें कुल त्वचा का नुकसान होता है, जिसके लिए बाद के चरण में उपचार में तेजी लाने और निशान को रोकने के लिए लगभग त्वचा ग्राफ्टिंग की आवश्यकता होगी।" }
+    ]},
+    { "type": "p", "text": "105. दूसरे वर्गीकरण के अनुसार जलन पहली डिग्री, दूसरी डिग्री, तीसरी डिग्री और चौथी डिग्री हो सकती है" },
+    { "type": "table", "headers": ["नाम", "शामिल परतें", "दिखावट", "बनावट", "सनसनी", "ठीक होने का समय", "जटिलताएँ", "उदाहरण"], "rows": [
+      ["पहली डिग्री", "एपिडर्मिस", "लालिमा (एरिथेमा)", "सूखा", "दर्दनाक", "1 सप्ताह या उससे कम", "बाद में जीवन में त्वचा कैंसर के विकसित होने का खतरा बढ़ जाता है", ""],
+      ["दूसरी डिग्री (सतही आंशिक मोटाई)", "सतही (पैपिलरी) डर्मिस में फैली हुई है", "साफ छाले के साथ लाल। दबाव के साथ सफेद हो जाता है", "नम", "दर्दनाक", "2-3 सप्ताह", "स्थानीय संक्रमण/सेल्युलाइटिस", ""],
+      ["दूसरी डिग्री (गहरी आंशिक मोटाई)", "गहरी (जालदार) डर्मिस में फैली हुई है", "खूनी छालों के साथ लाल और सफेद। कम सफेद होना।", "नम", "दर्दनाक", "सप्ताह - तीसरी डिग्री तक बढ़ सकता है", "निशान, संकुचन (उत्खनन और त्वचा ग्राफ्टिंग की आवश्यकता हो सकती है)", ""],
+      ["तीसरी डिग्री (पूर्ण मोटाई)", "पूरे डर्मिस में फैली हुई है", "कठोर और सफेद/भूरा", "सूखा, चमड़े जैसा", "दर्द रहित", "उत्खनन की आवश्यकता है", "निशान, संकुचन, विच्छेदन", ""],
+      ["चौथी डिग्री", "त्वचा, चमड़े के नीचे के ऊतक और अंतर्निहित मांसपेशियों और हड्डी में फैली हुई है", "काला; एस्केर के साथ जला हुआ", "सूखा", "दर्द रहित", "उत्खनन की आवश्यकता है", "विच्छेदन, महत्वपूर्ण कार्यात्मक हानि, संभावित गैंग्रीन, और कुछ मामलों में मृत्यु।", ""]
+    ]},
+    { "type": "p", "text": "106. जलन को त्वचा के नुकसान के क्षेत्र के अनुसार और वर्गीकृत किया जाता है और नौ के नियम द्वारा मूल्यांकन किया जाता है। शरीर की सतह को विभाजित किया गया है:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "सिर - 9%" },
+        { "type": "li", "text": "प्रत्येक हाथ - 9%" },
+        { "type": "li", "text": "प्रत्येक पैर - 18%" },
+        { "type": "li", "text": "धड़ का अगला भाग - 18%" },
+        { "type": "li", "text": "धड़ का पिछला भाग - 18%" },
+        { "type": "li", "text": "जननांग क्षेत्र - 1%" }
+    ]},
+    { "type": "p", "text": "यह विभाजन त्वचा के नुकसान के क्षेत्र का आकलन करने में मदद करता है और रोगी को दी जाने वाली आई.वी. द्रव की मात्रा निर्धारित करता है।" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig11-1/600/400", "alt": "Rule of nine", "width": 600, "height": 400, "hint": "rule of nines burns" },
+    { "type": "p", "text": "107. प्राथमिक उपचार:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "प्राथमिक उपचार - आग लगने की स्थिति में एक भारी कंबल या गलीचा आग बुझा देना चाहिए। एसिड या क्षार के मामले में, बहुत सारे पानी से अच्छी तरह से धो लें, बजाय इसके कि क्षार के लिए एसिड से और इसके विपरीत बेअसर करें।" },
+        { "type": "li", "text": "हवा को बाहर करने के लिए जले हुए क्षेत्र को साफ चादर या कपड़े से ढक दें" },
+        { "type": "li", "text": "शामक/यदि उपलब्ध हो तो मॉर्फिया दी जानी चाहिए।" },
+        { "type": "li", "text": "रोगी को गर्म, मीठे पेय दिए जाने चाहिए।" },
+        { "type": "li", "text": "रोगी को आरामदायक, गर्म रखें और बिना देर किए उसे नजदीकी अस्पताल में स्थानांतरित करें।" },
+        { "type": "li", "text": "रोगी को आश्वस्त करें।" }
+    ]},
+    { "type": "p", "text": "108. नर्सिंग देखभाल:-" },
+    { "type": "p", "text": "नर्सिंग देखभाल के उद्देश्य:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "सदमे को रोकने में मदद करने के लिए।" },
+        { "type": "li", "text": "चोट के प्रति रोगी की भावनात्मक प्रतिक्रिया को पहचानने के लिए, विशेष रूप से उसके दर्द के डर को" },
+        { "type": "li", "text": "जटिलता और संक्रमण की रोकथाम में सहायता करने के लिए।" },
+        { "type": "li", "text": "घाव भरने को बढ़ावा देने में सहायता करने के लिए।" },
+        { "type": "li", "text": "कुल पुनर्वास को बढ़ावा देने के लिए।" }
+    ]},
+    { "type": "p", "text": "व्यापक देखभाल देने के लिए प्रत्येक रोगी के लिए एक नर्सिंग देखभाल योजना स्थापित की जानी चाहिए। देखभाल के उद्देश्यों को सभी कर्मियों द्वारा स्पष्ट रूप से समझा जाना चाहिए।" },
+    { "type": "p", "text": "109. पैरेन्टेरल थेरेपी: - >10% कुल शरीर की सतह क्षेत्र में जलन वाले बच्चों, और >15% कुल शरीर की सतह क्षेत्र में जलन वाले वयस्कों को पार्कलैंड फॉर्मूला के अनुसार औपचारिक द्रव पुनर्जीवन और निगरानी (रक्तचाप, नाड़ी दर, तापमान और मूत्र उत्पादन) की आवश्यकता होती है।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "यह फॉर्मूला जलन के बाद पहले 24 घंटों में दिए जाने वाले रिंगर के लैक्टेट की मात्रा की गणना करता है।" },
+        { "type": "li", "text": "पार्कलैंड फॉर्मूला: 4 मिली x (कुल शरीर-सतह-क्षेत्र का प्रतिशत गैर-सतही जलन को बनाए रखना) x (किलोग्राम में व्यक्ति का वजन)।" },
+        { "type": "li", "text": "इस कुल मात्रा का आधा हिस्सा पहले आठ घंटों में दिया जाना चाहिए, शेष अगले 16 घंटों में दिया जाना चाहिए।" },
+        { "type": "li", "text": "यह ध्यान रखना महत्वपूर्ण है कि यह समय सीमा उस समय से गणना की जाती है जिस पर जलन हुई है, न कि उस समय से जिस पर द्रव पुनर्जीवन शुरू किया गया है। बच्चों को रखरखाव द्रव मात्रा के अतिरिक्त की भी आवश्यकता होती है।" },
+        { "type": "li", "text": "सूत्र केवल एक मार्गदर्शक है और जलसेक को मूत्र उत्पादन और केंद्रीय शिरापरक दबाव के अनुरूप होना चाहिए। अपर्याप्त द्रव पुनर्जीवन से गुर्दे की विफलता और मृत्यु हो सकती है, लेकिन अति-पुनर्जीवन भी रुग्णता का कारण बनता है।" },
+        { "type": "li", "text": "इस प्रवाह को बनाए रखने के लिए अंतःशिरा का विनियमन और प्रति घंटे अवशोषित मात्रा का सटीक रिकॉर्डिंग नर्स का एक बहुत ही आवश्यक कार्य है।" }
+    ]},
+    { "type": "p", "text": "110. मौखिक तरल पदार्थों का प्रशासन अक्सर एक समस्या प्रस्तुत करता है। जला हुआ रोगी अक्सर अतृप्त प्यास लगता है और पेय के लिए भीख मांग सकता है जबकि कई रोगी मौखिक रूप से थोड़ी मात्रा में तरल पदार्थ सहन करते हैं, दूसरों को पेट में फैलाव और उल्टी होती है जो पक्षाघात इलियस का कारण बन सकती है। लिए गए मौखिक तरल पदार्थ के प्रकार और मात्रा और किसी भी उल्टी का एक सटीक रिकॉर्ड रखा जाता है।" },
+    { "type": "p", "text": "111. मूत्र उत्पादन का प्रति घंटा माप और रिकॉर्डिंग रोगी के गुर्दे और द्रव संतुलन दोनों का अनुमान लगाने में एक मूल्यवान मार्गदर्शक के रूप में कार्य करता है। यह फोली के कैथेटर का उपयोग करके अधिक सटीक रूप से किया जाता है। मूत्र संक्रमण से बचने के लिए कैथेटर की विशेष देखभाल की जानी चाहिए। आम तौर पर एक बच्चे के लिए पर्याप्त मूत्र उत्पादन 5 से 30 मिली प्रति घंटा होता है। प्रति घंटे 50 मिली से कम मूत्र उत्पादन निर्जलीकरण या आसन्न गुर्दे की विफलता को दर्शाता है।" },
+    { "type": "p", "text": "112. प्रयोगशाला परीक्षण के परिणामों की त्वरित रिपोर्टिंग जैसे (हीमोग्लोबिन/हेमाटोक्रिट) भी डॉक्टर को द्रव की आवश्यकता की गणना करने में मदद करती है।" },
+    { "type": "p", "text": "113. एक संतोषजनक द्रव सेवन और मूत्र उत्पादन के साथ-साथ रोगी की सामान्य स्थिति सभी को अंतःशिरा बंद करने और जल निकासी ट्यूबों को हटाने से पहले माना जाता है। सेवन और उत्पादन का सटीक रिकॉर्डिंग और संकेतों की रिपोर्टिंग एक जले हुए रोगी की देखभाल करने वाली नर्स का एक महत्वपूर्ण कार्य है और इस पर अधिक जोर नहीं दिया जा सकता है।" },
+    { "type": "p", "text": "114. निरंतर अवलोकन:- प्रारंभिक महत्वपूर्ण अवधि के दौरान, रोगी के महत्वपूर्ण संकेतों की सावधानीपूर्वक जांच की जाती है और हर आधे से एक घंटे में रिकॉर्ड किया जाता है। रोगी के श्वसन समारोह का अवलोकन और स्पष्ट वायु मार्ग का रखरखाव प्राथमिक महत्व का है। संवहनी कठिनाइयों, रक्तचाप में परिवर्तन, नाड़ी, शारीरिक संकेतों और लक्षणों की पहचान के लिए सख्त अवलोकन आवश्यक है, अर्थात होंठ और छोरों का सायनोसिस, कंपकंपी, ठंड लगने की शिकायतें अपर्याप्त परिधीय परिसंचरण का संकेत देती हैं।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "ऊतकों के एनोक्सिया से राहत के लिए ऑक्सीजन दी जा सकती है।" },
+        { "type": "li", "text": "तापमान हर दो से चार घंटे में लिया जाता है और यह 1000 F से 102o.F तक ऊंचा होता है" },
+        { "type": "li", "text": "जलन टोक्सिमिया के शुरुआती विकास का पता लगाने के लिए सावधानीपूर्वक अवलोकन किया जाता है।" },
+        { "type": "li", "text": "जब तापमान में वृद्धि (104o F से 105o F) मूत्र दमन, बेचैनी, रक्तचाप में गिरावट, नाड़ी और श्वसन दर में स्थिर वृद्धि होती है तो टोक्सिमिया का संदेह होता है।" }
+    ]},
+    { "type": "p", "text": "115. रोगी की भावनात्मक प्रतिक्रिया: - सदमे में, रोगी अपेक्षाकृत कम दर्द की शिकायत करता है, लेकिन जैसे ही वह इस चरण से बाहर निकलता है, वह गंभीर जलन से जुड़े तीव्र दर्द को पहचानने लगता है। सबसे सावधान नर्सिंग देखभाल के साथ भी, ड्रेसिंग बदलने के लिए मुड़ना अभी भी दर्दनाक है, वास्तव में स्थानांतरित होने के लिए भी। रोगी में अभी भी दर्द का डर मौजूद है। रोगी के साथ बात करने या बस उसके साथ बैठने के लिए समय प्रदान करना उसके डर को दूर करने के लिए आवश्यक है क्योंकि रोगी अपनी चोट के अनुकूल होता है और अपनी नर्सों पर भरोसा करता है। बच्चों के मामले में रोगियों को उनकी देखभाल में सहायता करने के लिए उनके वार्डों के साथ रहने के लिए प्रोत्साहित किया जाना चाहिए।" },
+    { "type": "p", "text": "116. जटिलता की रोकथाम:-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>संक्रमण</b> – प्रवेश पर सभी जले हुए रोगियों को Inj Tetanus toxoid दिया जाता है। इसके बाद जले हुए क्षेत्रों को साफ पानी और हल्के एंटीसेप्टिक जैसे सैवलॉन से साफ किया जाता है। उन्हें फिर उजागर (खुली विधि या ढकी हुई बंद विधि) बड़े ड्रेसिंग या दोनों विधियों के संयोजन के साथ छोड़ा जा सकता है, का उपयोग किया जा सकता है। जब किसी भी विधि का उपयोग किया जाता है, तो चार से पांच दिनों के बाद जले हुए क्षेत्र पर एक सूखी पपड़ी या एस्केर बन जाती है जो एक सुरक्षात्मक ड्रेसिंग के रूप में कार्य करती है। लेकिन फिर से इस पपड़ी के नीचे बैक्टीरिया के लिए उत्कृष्ट विकास की स्थिति मौजूद है। जब ड्रेसिंग का उपयोग किया जाता है तो उन्हें किसी भी रिसाव के स्पष्ट होते ही मजबूत किया जाना चाहिए। किसी भी शुद्ध निर्वहन या गंध की त्वरित रिपोर्टिंग आवश्यक है, क्योंकि यह संक्रमण के विकास का पहला संकेत हो सकता है। संक्रमण को नियंत्रित करने में दैनिक व्यक्तिगत स्वच्छता महत्वपूर्ण है।" },
+        { "type": "li", "text": "<b>हृदय और श्वसन संबंधी जटिलता</b> - हृदय की विफलता और निमोनिया अक्सर जटिलताओं के साथ होती हैं। निवारक उपायों में हर घंटे स्थिति बदलना, छोरों की गति, रोगी को गहरी सांस लेने वाले व्यायाम करने के लिए प्रोत्साहित करना और मदद करना शामिल है। महत्वपूर्ण संकेतों में किसी भी बदलाव की सूचना तुरंत डॉक्टर को दी जानी चाहिए।" },
+        { "type": "li", "text": "<b>संकुचन और विकृति</b> - प्रारंभ में जले हुए जोड़ों और छोरों को एक कार्यात्मक स्थिति में बनाए रखा जाता है। जैसे ही डॉक्टर इंगित करता है कि रोगी को गति की पूरी श्रृंखला के माध्यम से अंग का व्यायाम करने में मदद की जानी चाहिए। सिर, गर्दन और छाती को शामिल करने वाली जलन से समस्याएं बढ़ जाती हैं। रोगी को अपना सिर दोनों तरफ घुमाते रहने के लिए प्रोत्साहित किया जाना चाहिए, जबकि खिलाते समय भी नर्सिंग सहायक बिस्तर के दोनों ओर खड़े होकर उसे अपना सिर हिलाने के लिए प्रोत्साहित कर सकता है।" },
+        { "type": "li", "text": "<b>दबाव घाव</b> - बरकरार त्वचा क्षेत्रों का रखरखाव महत्वपूर्ण है। घावों को रोकने के लिए नर्सिंग उपाय जैसे ही रोगी को स्थिति बदलने आदि द्वारा भर्ती किया जाता है, शुरू होना चाहिए। परिसंचरण को प्रोत्साहित करने के लिए दबाव क्षेत्रों की अक्सर मालिश की जाती है।" }
+    ]},
+    { "type": "p", "text": "117. पोषण: - आहार विशेषज्ञ को रोगी से उनके प्रवेश के समय से सीधे चिंतित होना चाहिए जैसे ही मौखिक भोजन शुरू किया जाता है।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "यदि मुंह या चेहरे के आसपास जलन हो या यदि आग की लपटों के साँस लेने से श्वसन या जठरांत्र संबंधी मार्ग घायल हो गया हो तो रोगी को राइल ट्यूब द्वारा खिलाया जाता है।" },
+        { "type": "li", "text": "एक वयस्क रोगी को रोजाना कम से कम 300 ग्राम प्रोटीन के साथ 5000 कैलोरी का उच्च प्रोटीन आहार दिया जाता है, एक या दो ग्राम एस्कॉर्बिक एसिड और अतिरिक्त रूप से बी-कॉम्प्लेक्स विटामिन आवश्यक माना जाता है।" },
+        { "type": "li", "text": "ट्यूब फीडिंग को गैस्ट्रिक, म्यूकोसा की अति-उत्तेजना से बचने और गैस्ट्रिक रक्तस्राव को रोकने में मदद करने के लिए चौबीस घंटे की अवधि में फैलाना पड़ सकता है, जो दोनों बुरी तरह से जले हुए रोगी में विकसित हो सकते हैं।" },
+        { "type": "li", "text": "रिश्तेदारों को रोगियों की आहार योजना में भाग लेने के लिए प्रोत्साहित किया जा सकता है। वे पसंदीदा भोजन का सुझाव देते हैं और रोगी को सही भोजन खाने के लिए प्रोत्साहित करने में सहायता करते हैं। रोगी की पर्याप्त पोषण स्थिति को लगातार छोटे भोजन की पेशकश करके भी पूरा किया जा सकता है।" },
+        { "type": "li", "text": "यह महसूस करना उत्साहजनक है कि जैसे-जैसे सेप्सिस कम होता है और उपचार होता है, रोगी की भूख वापस आ जाती है। आहार स्वास्थ्य शिक्षण रोगी के स्वास्थ्य लाभ के दौरान जारी रहना चाहिए।" }
+    ]},
+    { "type": "p", "text": "118. स्थानीय घाव की देखभाल:- एक खुली तकनीक द्वारा देखभाल किए जा रहे रोगी पर जले हुए क्षेत्र को हर आठ घंटे में साबुन के पानी और एंटीसेप्टिक घोल से साफ किया जाता है। बिस्तर के कपड़े जले हुए क्षेत्र से चिपक जाते हैं क्योंकि वे रिसते हैं और सूख जाते हैं। आघात को रोकने के लिए कई तरीके उपलब्ध हैं जैसे बिस्तर के पालने।" },
+    { "type": "p", "text": "119. कुल पुनर्वास:- रोगी को आध्यात्मिक, बौद्धिक, भावनात्मक और शारीरिक सहायता के माध्यम से अपनी सीमाओं को समायोजित करने में मदद की जाती है। नर्सिंग सहायक उसे जल्द से जल्द संभव समय पर संयुक्त कार्य को बनाए रखने या बहाल करने के लिए आवश्यक व्यायाम में सहायता करता है।" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "एक सक्रिय फिजियोथेरेपी कार्यक्रम या तो वार्ड में या फिजियोथेरेपी विभाग में योजना बनाई जाती है। बच्चे और वयस्क दोनों अपनी देखभाल में सहायता करके बहुत आवश्यक व्यायाम कर सकते हैं जैसे बालों में कंघी करना, ब्रश करना।" },
+        { "type": "li", "text": "स्व-सहायता उपकरणों का निर्माण काफी सरलता से किया जा सकता है ताकि रोगी खुद को खिला सके, पढ़ सके, लिख सके और उपलब्धि और स्वतंत्रता की भावना को बढ़ाने के लिए दैनिक गतिविधियों को अंजाम दे सके। अंत में नर्सिंग सहायक की रोगी और उसके परिवार को यथार्थवादी भविष्य के लक्ष्य निर्धारित करने में मदद करने की जिम्मेदारी होती है।" }
+    ]}
+  ]
 }

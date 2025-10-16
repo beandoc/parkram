@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-17-1",
-    "questions": []
+    "questions": [
+      {
+        "question": "Transmission of an infection by coughing or sneezing is an example of what kind of transmission?",
+        "options": [
+          "Direct Contact",
+          "Droplet infection",
+          "Vector borne",
+          "Fomite borne"
+        ],
+        "correctAnswer": "Droplet infection"
+      },
+      {
+        "question": "Which of the following is an example of indirect transmission?",
+        "options": [
+          "Direct skin-to-skin contact",
+          "A dog bite transmitting rabies",
+          "Vehicle borne transmission via contaminated water",
+          "Transplacental transmission"
+        ],
+        "correctAnswer": "Vehicle borne transmission via contaminated water"
+      },
+      {
+        "question": "A mosquito transmitting malaria is an example of what type of transmission?",
+        "options": [
+          "Vehicle borne",
+          "Airborne",
+          "Vector borne",
+          "Direct contact"
+        ],
+        "correctAnswer": "Vector borne"
+      },
+      {
+        "question": "Dried residues of droplets that can transmit diseases like tuberculosis are known as:",
+        "options": [
+          "Fomites",
+          "Dust",
+          "Droplet nuclei",
+          "Vectors"
+        ],
+        "correctAnswer": "Droplet nuclei"
+      },
+      {
+        "question": "Which route of infection is most common for sexually transmitted diseases (STDs)?",
+        "options": [
+          "Respiratory tract",
+          "Gastrointestinal tract",
+          "Genitourinary tract",
+          "Skin and mucous membrane"
+        ],
+        "correctAnswer": "Genitourinary tract"
+      }
+    ]
   }
 }

@@ -1,4 +1,117 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "SOURCE OF INFECTION"
+    },
+    {
+      "type": "p",
+      "text": "26. The source of infection is the person, animal, object or substance from which an infectious agent passes to a host. Reservoir of infection is defined as any person, animal, arthropod, plant, soil or substance (or combination) of these in which an infectious agent lives and multiplies, on which it depends primarily for survival, and where it reproduces itself in such a manner that it can be transmitted to a susceptible host. The sources and reservoir can be a human, an animal or any non-living substance."
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>Human:</b> - For infectious diseases of human being, man is the most important reservoir. He can be a case or a carrier. A case is a person who is suffering from the particular disease. A carrier is a person who is capable of transmitting the disease without showing any signs and symptoms of disease. A carrier may be an incubatory carrier, a healthy carrier or a convalescent carrier. An incubatory carrier is the one who has been infected with the disease agent but has not exhibited the signs and symptoms of the disease but who will suffer from the disease. A healthy carrier, though exposed to disease, does not suffer from it whereas, a convalescent carrier is the one who has already suffered from the disease and is in recovery stage. Though he does not show any signs and symptoms of the disease he continues to harbour microorganisms, which can be transmitted. A carrier may also be temporary carrier or chronic carrier."
+        },
+        {
+          "type": "li",
+          "text": "<b>Animals:</b> - Animals and birds can also transmit infections. Again they may be a case or a carrier. The diseases, which are naturally transmitted between man and animal, are called as zoonoses. Some of the important zoonotic infections are rabies, plague, leptospirosis, brucellosis etc."
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>Non-living substances:</b> - Soil and non-living substances can also act as reservoir of infection."
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "<b>Soil:</b> Contamination of soil may occur due to spitting, defecation etc. This contaminated soil may further contaminate food, water or may be inhaled thereby transmitting pathogenic organisms."
+                },
+                {
+                  "type": "li",
+                  "text": "<b>Water:</b> Waterborne diseases include gastrointestinal infections, poliomyelitis, and viral hepatitis and are transmitted through contaminated water."
+                },
+                {
+                  "type": "li",
+                  "text": "<b>Food:</b> In case of food of animal origin, the food may be from an infected animal or it may become contaminated during cooking, storage or serving."
+                },
+                {
+                  "type": "li",
+                  "text": "<b>Milk:</b> It may again be either due to infected animal or contamination of food."
+                },
+                {
+                  "type": "li",
+                  "text": "<b>Fomites:</b> These are nonliving or inanimate objects capable of transmitting disease. These are usually the articles used by patient."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "संक्रमण का स्रोत"
+    },
+    {
+      "type": "p",
+      "text": "26. संक्रमण का स्रोत वह व्यक्ति, जानवर, वस्तु या पदार्थ है जिससे एक संक्रामक एजेंट मेजबान तक पहुंचता है। संक्रमण का भंडार किसी भी व्यक्ति, जानवर, आर्थ्रोपॉड, पौधे, मिट्टी या पदार्थ (या इनके संयोजन) के रूप में परिभाषित किया गया है जिसमें एक संक्रामक एजेंट रहता है और गुणा करता है, जिस पर यह मुख्य रूप से जीवित रहने के लिए निर्भर करता है, और जहां यह खुद को इस तरह से पुन: उत्पन्न करता है कि इसे एक अतिसंवेदनशील मेजबान में प्रेषित किया जा सकता है। स्रोत और भंडार एक मानव, एक जानवर या कोई भी निर्जीव पदार्थ हो सकता है।"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>मानव:</b> - मनुष्य के संक्रामक रोगों के लिए, मनुष्य सबसे महत्वपूर्ण भंडार है। वह एक मामला या वाहक हो सकता है। एक मामला वह व्यक्ति है जो विशेष बीमारी से पीड़ित है। एक वाहक वह व्यक्ति होता है जो बीमारी के किसी भी लक्षण और लक्षण को दिखाए बिना बीमारी को प्रसारित करने में सक्षम होता है। एक वाहक एक ऊष्मायन वाहक, एक स्वस्थ वाहक या एक दीक्षांत वाहक हो सकता है। एक ऊष्मायन वाहक वह है जो रोग एजेंट से संक्रमित हो गया है, लेकिन उसने बीमारी के लक्षण और लक्षण प्रदर्शित नहीं किए हैं, लेकिन जो बीमारी से पीड़ित होगा। एक स्वस्थ वाहक, हालांकि बीमारी के संपर्क में है, इससे पीड़ित नहीं होता है, जबकि, एक दीक्षांत वाहक वह है जो पहले से ही बीमारी से पीड़ित हो चुका है और ठीक होने की अवस्था में है। हालांकि वह बीमारी के कोई लक्षण और लक्षण नहीं दिखाता है, वह सूक्ष्मजीवों को शरण देना जारी रखता है, जिन्हें प्रेषित किया जा सकता है। एक वाहक एक अस्थायी वाहक या एक पुराना वाहक भी हो सकता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>पशु:</b> - पशु और पक्षी भी संक्रमण फैला सकते हैं। फिर से वे एक मामला या वाहक हो सकते हैं। वे रोग, जो स्वाभाविक रूप से मनुष्य और जानवर के बीच फैलते हैं, ज़ूनोस के रूप में जाने जाते हैं। कुछ महत्वपूर्ण ज़ूनोटिक संक्रमण रेबीज, प्लेग, लेप्टोस्पायरोसिस, ब्रुसेलोसिस आदि हैं।"
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>निर्जीव पदार्थ:</b> - मिट्टी और निर्जीव पदार्थ भी संक्रमण के भंडार के रूप में कार्य कर सकते हैं।"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "<b>मिट्टी:</b> थूकने, शौच आदि के कारण मिट्टी का संदूषण हो सकता है। यह दूषित मिट्टी भोजन, पानी को और दूषित कर सकती है या साँस के द्वारा रोगजनक जीवों को संचारित कर सकती है।"
+                },
+                {
+                  "type": "li",
+                  "text": "<b>पानी:</b> जलजनित रोगों में जठरांत्र संबंधी संक्रमण, पोलियोमाइलाइटिस और वायरल हेपेटाइटिस शामिल हैं और दूषित पानी के माध्यम से फैलते हैं।"
+                },
+                {
+                  "type": "li",
+                  "text": "<b>भोजन:</b> पशु मूल के भोजन के मामले में, भोजन किसी संक्रमित जानवर से हो सकता है या यह पकाने, भंडारण या परोसने के दौरान दूषित हो सकता है।"
+                },
+                {
+                  "type": "li",
+                  "text": "<b>दूध:</b> यह फिर से या तो संक्रमित जानवर या भोजन के संदूषण के कारण हो सकता है।"
+                },
+                {
+                  "type": "li",
+                  "text": "<b>फोमाइट्स:</b> ये निर्जीव या निर्जीव वस्तुएं हैं जो बीमारी फैलाने में सक्षम हैं। ये आमतौर पर रोगी द्वारा उपयोग किए जाने वाले लेख हैं।"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
