@@ -1,4 +1,4 @@
-# Firebase Studio
+# Parakram
 
 This is a NextJS starter in Firebase Studio.
 
