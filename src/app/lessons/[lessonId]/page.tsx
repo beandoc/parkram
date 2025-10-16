@@ -6,8 +6,9 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, BookText } from "lucide-react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { quizzes } from "@/lib/quiz-data";
 
 type lessonContent = {
   id: string;
@@ -1027,7 +1028,7 @@ const lessonContents: lessonContent[] = [
           </h4>
           <p className="mb-4">
             इस उपकला की व्यवस्था इसके स्थान और कार्य के अनुसार होती है। जहां
-            कार्य केवल निस्पंदन और अवशोषण है, केवल एकल परत की आवश्यकता होती ہے
+            कार्य केवल निस्पंदन और अवशोषण है, केवल एकल परत की आवश्यकता होती है
             और इसे सरल उपकला कहा जाता है। जहां निरंतर टूट-फूट होती है, वहां
             उपकला कोशिकाएं कई परतों में व्यवस्थित होती हैं, जो स्तरीकृत या यौगिक
             उपकला है। कवरिंग और लाइनिंग उपकला को कोशिकाओं के आकार के अनुसार भी
@@ -1249,6 +1250,7 @@ export default function LessonPage({
     .find((lesson) => lesson.id === params.lessonId);
 
   const lessonContent = lessonContents.find(lc => lc.id === params.lessonId);
+  const quiz = quizzes.find(q => q.lessonId === params.lessonId);
 
   const allLessons = modules.flatMap((module) => module.lessons);
   const currentLessonIndex = allLessons.findIndex(
@@ -1268,6 +1270,14 @@ export default function LessonPage({
           <ChevronLeft className="h-4 w-4 mr-1" />
           Back to Dashboard
         </Link>
+        {quiz && (
+          <Button asChild>
+            <Link href={`/quiz/${lesson.id}`} className="flex items-center">
+              <BookText className="h-4 w-4 mr-2" />
+              Take Quiz
+            </Link>
+          </Button>
+        )}
       </div>
       
       <Tabs defaultValue="en" className="w-full">
