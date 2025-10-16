@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-11-7",
-    "questions": []
+    "questions": [
+      {
+        "question": "Which part of the brain primarily regulates the Autonomic Nervous System (ANS)?",
+        "options": [
+          "Cerebrum and Cerebellum",
+          "Hypothalamus and Medulla",
+          "Pons and Midbrain",
+          "Thalamus"
+        ],
+        "correctAnswer": "Hypothalamus and Medulla"
+      },
+      {
+        "question": "Which division of the ANS is dominant during 'fight or flight' stress situations?",
+        "options": [
+          "Somatic Nervous System",
+          "Parasympathetic Nervous System",
+          "Sympathetic Nervous System",
+          "Central Nervous System"
+        ],
+        "correctAnswer": "Sympathetic Nervous System"
+      },
+      {
+        "question": "What is the effect of sympathetic stimulation on the heart?",
+        "options": [
+          "Decreases rate and force of contraction",
+          "Increases rate and force of contraction",
+          "Has no effect on the heart",
+          "Only constricts coronary arteries"
+        ],
+        "correctAnswer": "Increases rate and force of contraction"
+      },
+      {
+        "question": "Parasympathetic stimulation causes which effect on the pupil of the eye?",
+        "options": [
+          "Dilation (widening)",
+          "Constriction (narrowing)",
+          "No effect",
+          "Rapid blinking"
+        ],
+        "correctAnswer": "Constriction (narrowing)"
+      },
+      {
+        "question": "Which nervous system is also known as the 'craniosacral outflow'?",
+        "options": [
+          "Sympathetic Nervous System",
+          "Parasympathetic Nervous System",
+          "Somatic Nervous System",
+          "Peripheral Nervous System"
+        ],
+        "correctAnswer": "Parasympathetic Nervous System"
+      }
+    ]
   }
 }
+
+    

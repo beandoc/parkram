@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-11-4",
-    "questions": []
+    "questions": [
+      {
+        "question": "How many pairs of cranial nerves are there?",
+        "options": [
+          "10",
+          "12",
+          "24",
+          "31"
+        ],
+        "correctAnswer": "12"
+      },
+      {
+        "question": "Which cranial nerve is responsible for the sense of smell?",
+        "options": [
+          "Optic (II)",
+          "Olfactory (I)",
+          "Facial (VII)",
+          "Vagus (X)"
+        ],
+        "correctAnswer": "Olfactory (I)"
+      },
+      {
+        "question": "Which type of nerve carries impulses away from the brain?",
+        "options": [
+          "Sensory nerves",
+          "Afferent nerves",
+          "Motor nerves",
+          "Mixed nerves"
+        ],
+        "correctAnswer": "Motor nerves"
+      },
+      {
+        "question": "The Trigeminal nerve (V) is what type of nerve?",
+        "options": [
+          "Sensory only",
+          "Motor only",
+          "Mixed",
+          "Autonomic"
+        ],
+        "correctAnswer": "Mixed"
+      },
+      {
+        "question": "Which cranial nerve is involved in hearing and equilibrium?",
+        "options": [
+          "Facial (VII)",
+          "Glossopharyngeal (IX)",
+          "Vestibulocochlear (VIII)",
+          "Accessory (XI)"
+        ],
+        "correctAnswer": "Vestibulocochlear (VIII)"
+      }
+    ]
   }
 }
+
+    

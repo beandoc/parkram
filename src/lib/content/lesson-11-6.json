@@ -1,4 +1,91 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "CEREBROSPINAL FLUID"
+    },
+    {
+      "type": "p",
+      "text": "316. The CSF formed in the choroid plexuses of the lateral ventricles flows into third ventricle through a narrow, oval opening, the interventricular foramen (foramen of Monro). From the third ventricle it flows through the cerebral aqueduct (aqueduct of Sylvius), which passes through the midbrain into the fourth ventricle. The CSF enters the subarachnoid space through three openings, in the roof of the fourth ventricle: a median aperture (of Magendie) and two lateral apertures (of Luschka). The fluid then circulates around the posterior surface of the brain and spinal cord. It is reabsorbed through arachnoid villi."
+    },
+    {
+      "type": "h4",
+      "text": "Functions of CSF :-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "It supports and protects the brain and spinal cord."
+        },
+        {
+          "type": "li",
+          "text": "It maintains a uniform pressure around the delicate structures."
+        },
+        {
+          "type": "li",
+          "text": "It acts as a cushion and shock absorber betwen brain and the cranial bones."
+        },
+        {
+          "type": "li",
+          "text": "It keeps the brain and spinal cord moist."
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig68-1/600/400",
+      "alt": "Flow of Cerebrospinal fluid",
+      "width": 600,
+      "height": 400,
+      "hint": "CSF circulation"
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "मस्तिष्कमेरु द्रव"
+    },
+    {
+      "type": "p",
+      "text": "316. पार्श्व निलय के कोरॉइड प्लेक्सस में बनने वाला सीएसएफ एक संकीर्ण, अंडाकार उद्घाटन, इंटरवेंट्रिकुलर फोरामेन (मोनरो का फोरामेन) के माध्यम से तीसरे निलय में बहता है। तीसरे निलय से यह सेरेब्रल एक्वाडक्ट (सिल्वियस का एक्वाडक्ट) के माध्यम से बहता है, जो मिडब्रेन से होकर चौथे निलय में जाता है। सीएसएफ चौथे निलय की छत में तीन उद्घाटनों के माध्यम से सबराचनोइड स्पेस में प्रवेश करता है: एक मध्य छिद्र (मैगेंडी का) और दो पार्श्व छिद्र (लुस्चका के)। द्रव फिर मस्तिष्क और रीढ़ की हड्डी की पिछली सतह के चारों ओर घूमता है। यह एराक्नोइड विली के माध्यम से पुन: अवशोषित हो जाता है।"
+    },
+    {
+      "type": "h4",
+      "text": "सीएसएफ के कार्य :-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "यह मस्तिष्क और रीढ़ की हड्डी का समर्थन और सुरक्षा करता है।"
+        },
+        {
+          "type": "li",
+          "text": "यह नाजुक संरचनाओं के चारों ओर एक समान दबाव बनाए रखता है।"
+        },
+        {
+          "type": "li",
+          "text": "यह मस्तिष्क और कपाल की हड्डियों के बीच एक कुशन और शॉक एब्जॉर्बर के रूप में कार्य करता है।"
+        },
+        {
+          "type": "li",
+          "text": "यह मस्तिष्क और रीढ़ की हड्डी को नम रखता है।"
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig68-1/600/400",
+      "alt": "Flow of Cerebrospinal fluid",
+      "width": 600,
+      "height": 400,
+      "hint": "CSF circulation"
+    }
+  ]
 }
+
+    

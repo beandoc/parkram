@@ -1,4 +1,165 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "NOSE"
+    },
+    {
+      "type": "p",
+      "text": "348. Olfactory Sensation (Smell): - The receptors for olfaction are in the nasal epithelium. Olfactory receptors carry impulses to the olfactory nerve (I cranial nerve). From here the impulse is conveyed to the CNS."
+    },
+    {
+      "type": "p",
+      "text": "349. The outer portion of the nose is the part we can see. It is made from cartilage, a soft rubber cavities, leading from each nostril, which are separated by another strip of cartilage called the septum. In the diagram below we can see one of these cavities, leading into the head. The inner nasal cavity is also connected to other cavities called sinuses."
+    },
+    {
+      "type": "p",
+      "text": "350. The nostrils are lined with stiff hairs that keep dust, dirt, microorganisms, and even small insects from being breathed into your lungs. The larger inner nasal cavity is very deep, and connects to your airway, and to your inner ear via the eustachian tubes. There are mucous membranes within the nose, which secrete a thick mucous that also helps trap dirt. At the top of the inner cavity is the olfactory bulb, which contains the receptors that collect molecules and help you smell."
+    },
+    {
+      "type": "p",
+      "text": "351. The sinuses are cavities in your head. The sinuses are lined with a mucous membrane soft, moist tissue covered with a layer of mucous. The tissue is also covered with microscopic hairs called cilia. The cilia wave back and forth, moving the mucous into the nasal cavity where it can capture dust, dirt, Microorganisms and pollen. The dirt-laden mucous is then flushed out to the stomach via the back of the throat. This is the way your body prevents bacteria from entering the body when breathing through the nose."
+    },
+    {
+      "type": "p",
+      "text": "352. There are actually four sinus cavities, each with a left and right half:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "Frontal Sinuses - Above the eyes, just behind the forehead."
+        },
+        {
+          "type": "li",
+          "text": "Maxillary Sinus - To the side of the nose, and below the eye, just above the upper teeth."
+        },
+        {
+          "type": "li",
+          "text": "Ethmoid Sinus - Between the eyes."
+        },
+        {
+          "type": "li",
+          "text": "Sphenoid Sinus - Far back in the head, behind the eyes, above the throat."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The mucous in the nasal cavity also helps to warm and moisten the air we breathe in, to help prevent damage to our lung tissue."
+    },
+    {
+      "type": "h3",
+      "text": "353. Smell:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "In order to smell something, molecules from the thing we are smelling have to enter our nose. Everything we smell, therefore, is giving off molecules. Those molecules are usually small, easy to evaporate chemicals that float through the air into our nose. A piece of metal has no smell because nothing evaporates from it. These molecules floating into our nose are called odorants. They stimulate sensory nerve cells (neurons) in the olfactory bulb called receptors, which send electrical impulses to the brain."
+        },
+        {
+          "type": "li",
+          "text": "The olfactory bulb contains other receptors called trigeminal nerve receptors. The trigeminal nerve (which is the largest cranial nerve, connecting the face, teeth, and mouth to the brain) provides a second set of nerve endings which are responsible for touch, pressure, pain and temperature sensations in the mouth, eyes and nasal cavity."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "354. However, humans can discriminate between thousands of different odorant molecules, each with its own structure. As mammals, our DNA contains about a thousand genes that code for different odor receptors. But as humans, only 40% of these are functional, which may explain why dogs are better at detecting odors than we are. Each receptor is probably capable recognizing several different odorants, which makes for a large number of different smells we can recognize. Humans seem to be born with the ability to detect bad smells. Oneday old babies give facial expressions that show displeasure, when they are exposed to decayed fish or rotten egg odour."
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig73-1/600/400",
+      "alt": "Nose",
+      "width": 600,
+      "height": 400,
+      "hint": "human nose anatomy"
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "नाक"
+    },
+    {
+      "type": "p",
+      "text": "348. घ्राण संवेदना (गंध): - घ्राण के लिए रिसेप्टर्स नाक के उपकला में होते हैं। घ्राण रिसेप्टर्स घ्राण तंत्रिका (I कपाल तंत्रिका) तक आवेग ले जाते हैं। यहां से आवेग सीएनएस को भेजा जाता है।"
+    },
+    {
+      "type": "p",
+      "text": "349. नाक का बाहरी हिस्सा वह हिस्सा है जिसे हम देख सकते हैं। यह उपास्थि, एक नरम रबर गुहाओं से बना है, जो प्रत्येक नथुने से निकलती है, जो उपास्थि की एक और पट्टी से अलग होती है जिसे सेप्टम कहा जाता है। नीचे दिए गए आरेख में हम इन गुहाओं में से एक को देख सकते हैं, जो सिर में जाती है। आंतरिक नाक गुहा अन्य गुहाओं से भी जुड़ी होती है जिन्हें साइनस कहा जाता है।"
+    },
+    {
+      "type": "p",
+      "text": "350. नथुने कड़े बालों से पंक्तिबद्ध होते हैं जो धूल, गंदगी, सूक्ष्मजीवों और यहां तक ​​कि छोटे कीड़ों को भी आपके फेफड़ों में सांस लेने से रोकते हैं। बड़ी आंतरिक नाक गुहा बहुत गहरी है, और आपके वायुमार्ग से जुड़ती है, और यूस्टेशियन ट्यूब के माध्यम से आपके आंतरिक कान से जुड़ती है। नाक के भीतर श्लेष्म झिल्ली होती है, जो एक मोटी श्लेष्मा का स्राव करती है जो गंदगी को फंसाने में भी मदद करती है। आंतरिक गुहा के शीर्ष पर घ्राण बल्ब है, जिसमें रिसेप्टर्स होते हैं जो अणुओं को इकट्ठा करते हैं और आपको गंध में मदद करते हैं।"
+    },
+    {
+      "type": "p",
+      "text": "351. साइनस आपके सिर में गुहाएं हैं। साइनस एक श्लेष्म झिल्ली नरम, नम ऊतक से पंक्तिबद्ध होते हैं जो श्लेष्मा की एक परत से ढके होते हैं। ऊतक सूक्ष्म बालों से भी ढका होता है जिन्हें सिलिया कहा जाता है। सिलिया आगे-पीछे लहराते हैं, श्लेष्मा को नाक गुहा में ले जाते हैं जहां यह धूल, गंदगी, सूक्ष्मजीवों और पराग को पकड़ सकता है। गंदगी से लदी श्लेष्मा को फिर गले के पिछले हिस्से के माध्यम से पेट में बहा दिया जाता है। यह वह तरीका है जिससे आपका शरीर नाक से सांस लेते समय बैक्टीरिया को शरीर में प्रवेश करने से रोकता है।"
+    },
+    {
+      "type": "p",
+      "text": "352. वास्तव में चार साइनस गुहाएं हैं, जिनमें से प्रत्येक का बायां और दायां आधा हिस्सा है:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "फ्रंटल साइनस - आंखों के ऊपर, माथे के ठीक पीछे।"
+        },
+        {
+          "type": "li",
+          "text": "मैक्सिलरी साइनस - नाक के किनारे, और आंख के नीचे, ऊपरी दांतों के ठीक ऊपर।"
+        },
+        {
+          "type": "li",
+          "text": "एथमॉइड साइनस - आंखों के बीच।"
+        },
+        {
+          "type": "li",
+          "text": "स्फेनोइड साइनस - सिर में बहुत पीछे, आंखों के पीछे, गले के ऊपर।"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "नाक गुहा में श्लेष्मा हमारे द्वारा सांस ली जाने वाली हवा को गर्म और नम करने में भी मदद करती है, ताकि हमारे फेफड़ों के ऊतकों को नुकसान से बचाने में मदद मिल सके।"
+    },
+    {
+      "type": "h3",
+      "text": "353. गंध:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "किसी चीज को सूंघने के लिए, जिस चीज को हम सूंघ रहे हैं, उसके अणु हमारी नाक में प्रवेश करने चाहिए। इसलिए, हम जो कुछ भी सूंघते हैं, वह अणु छोड़ रहा है। वे अणु आमतौर पर छोटे, आसानी से वाष्पित होने वाले रसायन होते हैं जो हवा में तैरकर हमारी नाक में चले जाते हैं। धातु के एक टुकड़े में कोई गंध नहीं होती है क्योंकि उससे कुछ भी वाष्पित नहीं होता है। हमारी नाक में तैरने वाले इन अणुओं को गंधक कहा जाता है। वे घ्राण बल्ब में संवेदी तंत्रिका कोशिकाओं (न्यूरॉन्स) को उत्तेजित करते हैं जिन्हें रिसेप्टर्स कहा जाता है, जो मस्तिष्क को विद्युत आवेग भेजते हैं।"
+        },
+        {
+          "type": "li",
+          "text": "घ्राण बल्ब में ट्राइजेमिनल तंत्रिका रिसेप्टर्स नामक अन्य रिसेप्टर्स होते हैं। ट्राइजेमिनल तंत्रिका (जो सबसे बड़ी कपाल तंत्रिका है, जो चेहरे, दांतों और मुंह को मस्तिष्क से जोड़ती है) तंत्रिका अंत का एक दूसरा सेट प्रदान करती है जो मुंह, आंखों और नाक गुहा में स्पर्श, दबाव, दर्द और तापमान संवेदनाओं के लिए जिम्मेदार हैं।"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "354. हालांकि, मनुष्य हजारों विभिन्न गंधक अणुओं के बीच भेदभाव कर सकता है, जिनमें से प्रत्येक की अपनी संरचना होती है। स्तनधारियों के रूप में, हमारे डीएनए में लगभग एक हजार जीन होते हैं जो विभिन्न गंध रिसेप्टर्स के लिए कोड करते हैं। लेकिन मनुष्यों के रूप में, इनमें से केवल 40% ही कार्यात्मक हैं, जो यह बता सकता है कि कुत्ते हमारी तुलना में गंध का पता लगाने में बेहतर क्यों हैं। प्रत्येक रिसेप्टर शायद कई अलग-अलग गंधकों को पहचानने में सक्षम है, जो हमारे द्वारा पहचानी जा सकने वाली विभिन्न गंधों की एक बड़ी संख्या बनाता है। ऐसा लगता है कि मनुष्य खराब गंध का पता लगाने की क्षमता के साथ पैदा हुए हैं। एक दिन के बच्चे चेहरे के भाव देते हैं जो नाराजगी दिखाते हैं, जब उन्हें सड़ी हुई मछली या सड़े हुए अंडे की गंध के संपर्क में लाया जाता है।"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig73-1/600/400",
+      "alt": "Nose",
+      "width": 600,
+      "height": 400,
+      "hint": "human nose anatomy"
+    }
+  ]
 }
+
+    

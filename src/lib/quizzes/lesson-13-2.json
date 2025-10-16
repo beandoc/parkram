@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-13-2",
-    "questions": []
+    "questions": [
+      {
+        "question": "Which female organ produces the germ cell or ovum?",
+        "options": [
+          "Uterus",
+          "Vagina",
+          "Fallopian tube",
+          "Ovary"
+        ],
+        "correctAnswer": "Ovary"
+      },
+      {
+        "question": "Where does the fertilization of an ovum by a spermatozoon typically occur?",
+        "options": [
+          "Ovary",
+          "Uterus",
+          "Vagina",
+          "Fallopian tube"
+        ],
+        "correctAnswer": "Fallopian tube"
+      },
+      {
+        "question": "Which hormone is primarily responsible for preparing the endometrium for a fertilized ovum?",
+        "options": [
+          "Estrogen",
+          "Progesterone",
+          "FSH",
+          "LH"
+        ],
+        "correctAnswer": "Progesterone"
+      },
+      {
+        "question": "The rupture of a matured ovarian follicle and the release of an ovum is called:",
+        "options": [
+          "Menstruation",
+          "Fertilization",
+          "Ovulation",
+          "Implantation"
+        ],
+        "correctAnswer": "Ovulation"
+      },
+      {
+        "question": "What is the name of the inner lining of the uterus that is shed during menstruation if fertilization does not occur?",
+        "options": [
+          "Myometrium",
+          "Perimetrium",
+          "Endometrium",
+          "Cervix"
+        ],
+        "correctAnswer": "Endometrium"
+      }
+    ]
   }
 }
+
+    

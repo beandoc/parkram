@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-11-3",
-    "questions": []
+    "questions": [
+      {
+        "question": "What is the primary function of the spinal cord?",
+        "options": [
+          "To produce hormones",
+          "To pump blood",
+          "To convey nerve impulses between the brain and the periphery",
+          "To digest food"
+        ],
+        "correctAnswer": "To convey nerve impulses between the brain and the periphery"
+      },
+      {
+        "question": "The spinal cord extends from the brain stem to which vertebra?",
+        "options": [
+          "First cervical",
+          "Last thoracic",
+          "First lumbar",
+          "Sacrum"
+        ],
+        "correctAnswer": "First lumbar"
+      },
+      {
+        "question": "In a cross-section of the spinal cord, how is the grey matter arranged?",
+        "options": [
+          "In a circle",
+          "In the shape of an H",
+          "Scattered randomly",
+          "On the outer layer"
+        ],
+        "correctAnswer": "In the shape of an H"
+      },
+      {
+        "question": "What is the simplest kind of nerve pathway called?",
+        "options": [
+          "Motor pathway",
+          "Sensory pathway",
+          "Reflex arc",
+          "Neural network"
+        ],
+        "correctAnswer": "Reflex arc"
+      },
+      {
+        "question": "Which of the following is NOT a component of a reflex arc?",
+        "options": [
+          "Receptor",
+          "Sensory neuron",
+          "Brain",
+          "Motor neuron"
+        ],
+        "correctAnswer": "Brain"
+      }
+    ]
   }
 }
+
+    

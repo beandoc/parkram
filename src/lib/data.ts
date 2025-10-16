@@ -1,3 +1,4 @@
+
 // Mock data for the Parakram application
 
 export const user = {
@@ -519,3 +520,5 @@ export const userProgress = {
     'lesson-2-1': 65,
   },
 };
+
+    

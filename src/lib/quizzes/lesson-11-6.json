@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-11-6",
-    "questions": []
+    "questions": [
+      {
+        "question": "Where is cerebrospinal fluid (CSF) primarily formed?",
+        "options": [
+          "Arachnoid villi",
+          "Choroid plexuses of the lateral ventricles",
+          "Subarachnoid space",
+          "Fourth ventricle"
+        ],
+        "correctAnswer": "Choroid plexuses of the lateral ventricles"
+      },
+      {
+        "question": "Which of the following is NOT a function of CSF?",
+        "options": [
+          "To support and protect the brain",
+          "To act as a shock absorber",
+          "To transmit nerve impulses",
+          "To keep the brain and spinal cord moist"
+        ],
+        "correctAnswer": "To transmit nerve impulses"
+      },
+      {
+        "question": "After the third ventricle, where does CSF flow next?",
+        "options": [
+          "Lateral ventricles",
+          "Cerebral aqueduct (aqueduct of Sylvius)",
+          "Subarachnoid space",
+          "Interventricular foramen (foramen of Monro)"
+        ],
+        "correctAnswer": "Cerebral aqueduct (aqueduct of Sylvius)"
+      },
+      {
+        "question": "How does CSF enter the subarachnoid space from the fourth ventricle?",
+        "options": [
+          "Through the interventricular foramen",
+          "Through the cerebral aqueduct",
+          "Through the median and lateral apertures",
+          "Through the arachnoid villi"
+        ],
+        "correctAnswer": "Through the median and lateral apertures"
+      },
+      {
+        "question": "Where is CSF ultimately reabsorbed back into the blood?",
+        "options": [
+          "Choroid plexus",
+          "Arachnoid villi",
+          "Pia mater",
+          "Dura mater"
+        ],
+        "correctAnswer": "Arachnoid villi"
+      }
+    ]
   }
 }
+
+    

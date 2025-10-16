@@ -1,4 +1,367 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "VIRUS AND FUNGUS"
+    },
+    {
+      "type": "p",
+      "text": "21. Virus:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "Viruses are the most primitive cellular and non-cytoplasmic infectious agents."
+        },
+        {
+          "type": "li",
+          "text": "Russian botanist D.J. Iwanowski (1892) first discovered virus in an infected tobacco plant."
+        },
+        {
+          "type": "li",
+          "text": "However, M.W. Beijerink (1898) coined the term virus."
+        },
+        {
+          "type": "li",
+          "text": "Then American chemist W.M. Stanley (1935) isolated pure crystal of Tobacco Mosaic Viruses"
+        },
+        {
+          "type": "li",
+          "text": "TMV concluded that viruses are made of nucleoproteins."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "22. General Characteristics of Viruses:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "Viruses are extremely small infectious agents, which are only visible under electron microscope"
+        },
+        {
+          "type": "li",
+          "text": "Their size range from 250 to the 20 nm of parvoviruses."
+        },
+        {
+          "type": "li",
+          "text": "They are 10 to 1000 times smaller than most bacteria, so they can pass through the pores of filter, from which bacteria cannot pass."
+        },
+        {
+          "type": "li",
+          "text": "Viruses cannot be grown on artificial media."
+        },
+        {
+          "type": "li",
+          "text": "They produce only in animal and plant cells or in microorganisms, where they reproduce by replication (a process by which many copies or replicas of virus are formed)."
+        },
+        {
+          "type": "li",
+          "text": "The viruses are obligate intracellular parasites."
+        },
+        {
+          "type": "li",
+          "text": "Viruses lack metabolic machinery for the synthesis of their own nucleic acid and protein."
+        },
+        {
+          "type": "li",
+          "text": "They depend on the host cell to carry out these vital functions."
+        },
+        {
+          "type": "li",
+          "text": "During reproduction in the host cells, viruses may cause disease."
+        },
+        {
+          "type": "li",
+          "text": "All viruses are generally resistant to broad range of available antibiotics such as penicillin, streptomycin and others."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "23. Generalized Structure of Viruses:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>Shape and size:</b> The shape varies considerable. They may be spherical or golf ball-like, rod-shaped, tadpole-like, helical or polyhedral. Plant viruses are smaller than bacteria."
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>Chemical structure and function:</b>-Viruses have a very simple structure. The core of the viruses is made upon of nucleic acid, which is surrounded by a protein coat called capsid. The nucleic acid always contains only a single kind of nucleic acid i.e. either DNA or RNA. The infectious property of a virus is due to its nucleic acid."
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "<b>Capsid or the protein coats:</b> - It is made up of many identical protein sub-units called capsomeres. The capsomeres are composed of either one or several type of proteins. Capsomeres are arranged in a very symmetrical manner and give a specific shape to a particular virus. The host specificity of virus is due to proteins of the capsid."
+                },
+                {
+                  "type": "li",
+                  "text": "<b>Biological position of viruses:</b> Viruses lack a cytoplasmic membrane and they do not have the basic component of a cell. They can only replicate inside the host cell. Outside the host cell, they are non-living. Thus, viruses show characters of both living and non-living."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig-micro3-1/600/400",
+      "alt": "Structures of Viruses",
+      "width": 600,
+      "height": 400,
+      "hint": "virus structure"
+    },
+    {
+      "type": "h3",
+      "text": "24. Characteristics of Fungus:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "They are heterotrophs. That is, they cannot manufacture their own food from simple compounds as plants are able to do. So they are dependent on other organisms to produce their foods, e.g., sugars, starches, proteins, fats, etc. Fungi can be further divided into saprobes, parasites,symbionts, facultative parasites and facultative saprobes."
+        },
+        {
+          "type": "li",
+          "text": "The food gathering part of a fungus is made up of either filamentous, hollow, branched tubes called mycelium or are single cells called yeasts."
+        },
+        {
+          "type": "li",
+          "text": "Structures called spores reproduce the fungus in the form of mycelium or yeast cells"
+        },
+        {
+          "type": "li",
+          "text": "They have cell walls. This is a characteristic generally attributed to plants, but unlike plants, most fungal cell walls are composed of chitin, a carbohydrate, and is the same material which makes up the exoskeletons of insects. Plant cell walls are composed of cellulose."
+        },
+        {
+          "type": "li",
+          "text": "Fungi are eukaryotes as are most other organisms. However, bacteria differ from fungi in that they are prokaryotes."
+        },
+        {
+          "type": "li",
+          "text": "Absorption: The process by which fungi “eat”. This differs from the way in which we eat in that a fungus will digest its food before eating it. Bacteria are the only other group of organisms that eat in this fashion."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "A Few Misconceptions about Fungi:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>Temperature:</b> - Fungi grow best in warm temperatures. Some species of fungi do grow better at warm temperatures (70-90°F), but there are some that thrive in very high temperatures of 130-150°F and some that will thrive in very low temperatures below 32°F (below freezing). That is why when you refrigerate meat, it needs to be in a freezer at -20°F."
+        },
+        {
+          "type": "li",
+          "text": "<b>Water:</b> - Fungi need lots of water to grow. For most fungi this is true. This is why fungi are more of a problem in the tropics than in temperate areas of the world. Personal property that is normally safe from fungi, such as clothing and shoes, can be damaged in the tropics. However, some fungi can grow in very dry conditions. Dried grains and fruits can become contaminated with fungi. Fungi contaminating grains have been a very serious health hazard. For example, when we go into a bar, it is not the beer that will kill us, but the free peanuts. At the other extreme, there are also fungi that can live under water."
+        },
+        {
+          "type": "li",
+          "text": "<b>Light:</b> - Fungi can only grow in the dark. For the most part, light does not play a role in how well fungi grow. There are some conditions where light is necessary for reproduction."
+        }
+      ]
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "वायरस और कवक"
+    },
+    {
+      "type": "p",
+      "text": "21. वायरस:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "वायरस सबसे आदिम सेलुलर और गैर-साइटोप्लाज्मिक संक्रामक एजेंट हैं।"
+        },
+        {
+          "type": "li",
+          "text": "रूसी वनस्पतिशास्त्री डी.जे. इवानोव्स्की (1892) ने पहली बार एक संक्रमित तंबाकू के पौधे में वायरस की खोज की।"
+        },
+        {
+          "type": "li",
+          "text": "हालांकि, एम.डब्ल्यू. बेजेरिंक (1898) ने वायरस शब्द गढ़ा।"
+        },
+        {
+          "type": "li",
+          "text": "फिर अमेरिकी रसायनज्ञ डब्ल्यू.एम. स्टेनली (1935) ने तंबाकू मोज़ेक वायरस के शुद्ध क्रिस्टल को अलग किया"
+        },
+        {
+          "type": "li",
+          "text": "टीएमवी ने निष्कर्ष निकाला कि वायरस न्यूक्लियोप्रोटीन से बने होते हैं।"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "22. वायरस की सामान्य विशेषताएं:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "वायरस अत्यंत छोटे संक्रामक एजेंट होते हैं, जो केवल इलेक्ट्रॉन माइक्रोस्कोप के नीचे दिखाई देते हैं"
+        },
+        {
+          "type": "li",
+          "text": "उनका आकार 250 से लेकर पार्वोवायरस के 20 एनएम तक होता है।"
+        },
+        {
+          "type": "li",
+          "text": "वे अधिकांश जीवाणुओं से 10 से 1000 गुना छोटे होते हैं, इसलिए वे फिल्टर के छिद्रों से गुजर सकते हैं, जिससे जीवाणु नहीं गुजर सकते।"
+        },
+        {
+          "type": "li",
+          "text": "वायरस को कृत्रिम मीडिया पर नहीं उगाया जा सकता है।"
+        },
+        {
+          "type": "li",
+          "text": "वे केवल पशु और पौधों की कोशिकाओं में या सूक्ष्मजीवों में उत्पन्न होते हैं, जहां वे प्रतिकृति द्वारा प्रजनन करते हैं (एक प्रक्रिया जिसके द्वारा वायरस की कई प्रतियां या प्रतिकृतियां बनती हैं)।"
+        },
+        {
+          "type": "li",
+          "text": "वायरस बाध्यकारी इंट्रासेल्युलर परजीवी हैं।"
+        },
+        {
+          "type": "li",
+          "text": "वायरस में अपने स्वयं के न्यूक्लिक एसिड और प्रोटीन के संश्लेषण के लिए चयापचय मशीनरी की कमी होती है।"
+        },
+        {
+          "type": "li",
+          "text": "वे इन महत्वपूर्ण कार्यों को करने के लिए मेजबान कोशिका पर निर्भर करते हैं।"
+        },
+        {
+          "type": "li",
+          "text": "मेजबान कोशिकाओं में प्रजनन के दौरान, वायरस बीमारी का कारण बन सकते हैं।"
+        },
+        {
+          "type": "li",
+          "text": "सभी वायरस आम तौर पर पेनिसिलिन, स्ट्रेप्टोमाइसिन और अन्य जैसे उपलब्ध एंटीबायोटिक दवाओं की व्यापक श्रेणी के प्रतिरोधी होते हैं।"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "23. वायरस की सामान्यीकृत संरचना:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>आकार और आकार:</b> आकार काफी भिन्न होता है। वे गोलाकार या गोल्फ की गेंद की तरह, रॉड के आकार के, टैडपोल की तरह, पेचदार या पॉलीहेड्रल हो सकते हैं। पौधे के वायरस बैक्टीरिया से छोटे होते हैं।"
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>रासायनिक संरचना और कार्य:</b> - वायरस की एक बहुत ही सरल संरचना होती है। वायरस का कोर न्यूक्लिक एसिड से बना होता है, जो कैप्सिड नामक प्रोटीन कोट से घिरा होता है। न्यूक्लिक एसिड में हमेशा केवल एक ही प्रकार का न्यूक्लिक एसिड होता है यानी या तो डीएनए या आरएनए। वायरस का संक्रामक गुण उसके न्यूक्लिक एसिड के कारण होता है।"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "<b>कैप्सिड या प्रोटीन कोट:</b> - यह कई समान प्रोटीन उप-इकाइयों से बना होता है जिन्हें कैप्सोमेरेस कहा जाता है। कैप्सोमेरेस या तो एक या कई प्रकार के प्रोटीन से बने होते हैं। कैप्सोमेरेस एक बहुत ही सममित तरीके से व्यवस्थित होते हैं और एक विशेष वायरस को एक विशिष्ट आकार देते हैं। वायरस की मेजबान विशिष्टता कैप्सिड के प्रोटीन के कारण होती है।"
+                },
+                {
+                  "type": "li",
+                  "text": "<b>वायरस की जैविक स्थिति:</b> वायरस में एक साइटोप्लाज्मिक झिल्ली की कमी होती है और उनके पास एक कोशिका का मूल घटक नहीं होता है। वे केवल मेजबान कोशिका के अंदर ही प्रतिकृति बना सकते हैं। मेजबान कोशिका के बाहर, वे निर्जीव होते हैं। इस प्रकार, वायरस जीवित और निर्जीव दोनों के चरित्र दिखाते हैं।"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig-micro3-1/600/400",
+      "alt": "Structures of Viruses",
+      "width": 600,
+      "height": 400,
+      "hint": "virus structure"
+    },
+    {
+      "type": "h3",
+      "text": "24. कवक की विशेषताएं:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "वे हेटरोट्रॉफ़ हैं। यानी, वे सरल यौगिकों से अपना भोजन नहीं बना सकते जैसे पौधे करने में सक्षम हैं। इसलिए वे अपने भोजन का उत्पादन करने के लिए अन्य जीवों पर निर्भर हैं, जैसे, शर्करा, स्टार्च, प्रोटीन, वसा, आदि। कवक को आगे सैप्रोब्स, परजीवी, सहजीवन, वैकल्पिक परजीवी और वैकल्पिक सैप्रोब्स में विभाजित किया जा सकता है।"
+        },
+        {
+          "type": "li",
+          "text": "एक कवक का भोजन इकट्ठा करने वाला हिस्सा या तो फिलामेंटस, खोखले, शाखित ट्यूबों से बना होता है जिसे मायसेलियम कहा जाता है या एकल कोशिकाएं होती हैं जिन्हें यीस्ट कहा जाता है।"
+        },
+        {
+          "type": "li",
+          "text": "बीजाणु नामक संरचनाएं मायसेलियम या यीस्ट कोशिकाओं के रूप में कवक का प्रजनन करती हैं"
+        },
+        {
+          "type": "li",
+          "text": "उनके पास कोशिका भित्ति होती है। यह एक विशेषता है जो आम तौर पर पौधों को दी जाती है, लेकिन पौधों के विपरीत, अधिकांश कवक कोशिका भित्ति काइटिन, एक कार्बोहाइड्रेट से बनी होती है, और यह वही सामग्री है जो कीड़ों के एक्सोस्केलेटन को बनाती है। पौधे की कोशिका भित्ति सेलूलोज़ से बनी होती है।"
+        },
+        {
+          "type": "li",
+          "text": "कवक यूकेरियोट्स हैं जैसे कि अधिकांश अन्य जीव। हालांकि, बैक्टीरिया कवक से इस बात में भिन्न हैं कि वे प्रोकैरियोट्स हैं।"
+        },
+        {
+          "type": "li",
+          "text": "अवशोषण: वह प्रक्रिया जिसके द्वारा कवक 'खाते' हैं। यह उस तरीके से भिन्न है जिसमें हम खाते हैं कि एक कवक खाने से पहले अपने भोजन को पचाएगा। बैक्टीरिया जीवों का एकमात्र अन्य समूह है जो इस तरह से खाता है।"
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "कवक के बारे में कुछ गलत धारणाएँ:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>तापमान:</b> - कवक गर्म तापमान में सबसे अच्छा बढ़ता है। कवक की कुछ प्रजातियां गर्म तापमान (70-90 ° F) पर बेहतर बढ़ती हैं, लेकिन कुछ ऐसी भी हैं जो 130-150 ° F के बहुत उच्च तापमान में पनपती हैं और कुछ जो 32 ° F (ठंड से नीचे) से नीचे बहुत कम तापमान में पनपती हैं। यही कारण है कि जब आप मांस को रेफ्रिजरेट करते हैं, तो उसे -20 ° F पर फ्रीजर में होना चाहिए।"
+        },
+        {
+          "type": "li",
+          "text": "<b>पानी:</b> - कवक को बढ़ने के लिए बहुत सारे पानी की आवश्यकता होती है। अधिकांश कवक के लिए यह सच है। यही कारण है कि कवक दुनिया के समशीतोष्ण क्षेत्रों की तुलना में उष्णकटिबंधीय में अधिक समस्या है। व्यक्तिगत संपत्ति जो सामान्य रूप से कवक से सुरक्षित है, जैसे कि कपड़े और जूते, उष्णकटिबंधीय में क्षतिग्रस्त हो सकते हैं। हालांकि, कुछ कवक बहुत शुष्क परिस्थितियों में बढ़ सकते हैं। सूखे अनाज और फल कवक से दूषित हो सकते हैं। अनाज को दूषित करने वाले कवक एक बहुत ही गंभीर स्वास्थ्य खतरा रहे हैं। उदाहरण के लिए, जब हम एक बार में जाते हैं, तो यह बीयर नहीं है जो हमें मार देगी, बल्कि मुफ्त मूंगफली है। दूसरे चरम पर, ऐसे कवक भी हैं जो पानी के नीचे रह सकते हैं।"
+        },
+        {
+          "type": "li",
+          "text": "<b>प्रकाश:</b> - कवक केवल अंधेरे में ही बढ़ सकते हैं। अधिकांश भाग के लिए, प्रकाश इस बात में कोई भूमिका नहीं निभाता है कि कवक कितनी अच्छी तरह बढ़ता है। कुछ स्थितियाँ ऐसी होती हैं जहाँ प्रजनन के लिए प्रकाश आवश्यक होता है।"
+        }
+      ]
+    }
+  ]
 }
+
+    

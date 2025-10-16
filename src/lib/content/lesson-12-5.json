@@ -1,4 +1,181 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "SKIN"
+    },
+    {
+      "type": "p",
+      "text": "362. The skin covers the external surface of the body. It is also a sensory and an excretory organ."
+    },
+    {
+      "type": "p",
+      "text": "363. The skin consists of two layers-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>Epidermis:</b> - There are several layers of cells in the epidermis, which extend from the superficial stratum corneum (Horny layer) to the deepest germinative layer. The cells on the surface are flat, thin, non-nucleated, dead cells in which the protoplasm has been replaced by keratin. Cells on the surface are constantly being rubbed off and new cells replace them, which originate in the germinative layer and undergo gradual change as they progress towards the surface."
+        },
+        {
+          "type": "li",
+          "text": "<b>Dermis:</b> -It is the deeper layer. It consists of fibrous and adipose connective tissue. Sweat glands, sebaceous glands and hair roots are located in dermis. Upper surface of dermis has elevations into epidermis. These are called papillae. In each papilla there is sensory end organ for touch. Dermis contains number of small blood vessels."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "364. Sweat glands: -These glands are situated in dermis. The duct passes through epidermis and opens on surface. Sweat is a clear watery fluid containing 0.5% solids i.e. chloride, mineral salts and urea. The most important function of sweat is in relation to maintenance of normal body temperature."
+    },
+    {
+      "type": "p",
+      "text": "365. Hair: - Each hair consists of a root and a stem. Hair root is enclosed in a hair follicle. The colour of the hair depends on the amount of melanin present. White hair is the result of the replacement of melanin by air bubbles."
+    },
+    {
+      "type": "p",
+      "text": "366. Sebaceous glands: -These glands are situated on sides of hair roots and their ducts open by the sides of hair. They secrete a fatty substance called sebum. The modified sebaceous glands are called ceruminous glands and secrete cerumen or wax. These are found in the ear."
+    },
+    {
+      "type": "h3",
+      "text": "367. Functions of the skin:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "To regulate body temperature."
+        },
+        {
+          "type": "li",
+          "text": "To excrete waste products."
+        },
+        {
+          "type": "li",
+          "text": "It is the sensory organ for touch, temperature, pain and pressure."
+        },
+        {
+          "type": "li",
+          "text": "It provides first line of defence against disease to the body."
+        },
+        {
+          "type": "li",
+          "text": "It protects the body from the harmful effects of weather and environment."
+        },
+        {
+          "type": "li",
+          "text": "It produces vitamin D through the action of ultra-violet."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "368. Tactile sensation refers to the sense of touch, specifically the information received from varying pressure or vibration against the skin. Tactile sensation is considered a somatic sensation, meaning it originates at the surface of the body, rather than internally"
+    },
+    {
+      "type": "p",
+      "text": "369. Nerve endings designed to act as tactile receptors are located in the dermis of the skin and send signals to the brain, which the brain then interprets as sensations. Some areas of the body are more sensitive than others because they have more nerve endings. For example, a fingertip, one of the most sensitive parts of the body, has about 100 nerve endings."
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig75-1/600/400",
+      "alt": "Cross section of skin",
+      "width": 600,
+      "height": 400,
+      "hint": "skin cross-section"
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "त्वचा"
+    },
+    {
+      "type": "p",
+      "text": "362. त्वचा शरीर की बाहरी सतह को ढकती है। यह एक संवेदी और एक उत्सर्जन अंग भी है।"
+    },
+    {
+      "type": "p",
+      "text": "363. त्वचा में दो परतें होती हैं-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>एपिडर्मिस:</b> - एपिडर्मिस में कोशिकाओं की कई परतें होती हैं, जो सतही स्ट्रेटम कॉर्नियम (सींग की परत) से लेकर सबसे गहरी जनन परत तक फैली होती हैं। सतह पर कोशिकाएं चपटी, पतली, गैर-नाभिकीय, मृत कोशिकाएं होती हैं जिनमें प्रोटोप्लाज्म को केराटिन द्वारा प्रतिस्थापित किया गया है। सतह पर कोशिकाएं लगातार रगड़ती रहती हैं और नई कोशिकाएं उन्हें प्रतिस्थापित करती हैं, जो जनन परत में उत्पन्न होती हैं और सतह की ओर बढ़ने पर धीरे-धीरे बदलती हैं।"
+        },
+        {
+          "type": "li",
+          "text": "<b>डर्मिस:</b> - यह गहरी परत है। इसमें रेशेदार और वसायुक्त संयोजी ऊतक होते हैं। पसीने की ग्रंथियां, वसामय ग्रंथियां और बालों की जड़ें डर्मिस में स्थित होती हैं। डर्मिस की ऊपरी सतह में एपिडर्मिस में उभार होते हैं। इन्हें पैपिला कहा जाता है। प्रत्येक पैपिला में स्पर्श के लिए संवेदी अंत अंग होता है। डर्मिस में कई छोटी रक्त वाहिकाएं होती हैं।"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "364. पसीने की ग्रंथियां: - ये ग्रंथियां डर्मिस में स्थित होती हैं। वाहिनी एपिडर्मिस से होकर गुजरती है और सतह पर खुलती है। पसीना एक स्पष्ट पानी जैसा तरल पदार्थ है जिसमें 0.5% ठोस यानी क्लोराइड, खनिज लवण और यूरिया होते हैं। पसीने का सबसे महत्वपूर्ण कार्य सामान्य शरीर के तापमान के रखरखाव के संबंध में है।"
+    },
+    {
+      "type": "p",
+      "text": "365. बाल: - प्रत्येक बाल में एक जड़ और एक तना होता है। बालों की जड़ एक बाल कूप में संलग्न होती है। बालों का रंग मौजूद मेलेनिन की मात्रा पर निर्भर करता है। सफेद बाल हवा के बुलबुले द्वारा मेलेनिन के प्रतिस्थापन का परिणाम हैं।"
+    },
+    {
+      "type": "p",
+      "text": "366. वसामय ग्रंथियां: - ये ग्रंथियां बालों की जड़ों के किनारों पर स्थित होती हैं और उनकी नलिकाएं बालों के किनारों से खुलती हैं। वे सीबम नामक एक वसायुक्त पदार्थ का स्राव करती हैं। संशोधित वसामय ग्रंथियों को सेरुमिनस ग्रंथियां कहा जाता है और वे सेरुमेन या मोम का स्राव करती हैं। ये कान में पाए जाते हैं।"
+    },
+    {
+      "type": "h3",
+      "text": "367. त्वचा के कार्य:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "शरीर के तापमान को नियंत्रित करने के लिए।"
+        },
+        {
+          "type": "li",
+          "text": "अपशिष्ट उत्पादों को उत्सर्जित करने के लिए।"
+        },
+        {
+          "type": "li",
+          "text": "यह स्पर्श, तापमान, दर्द और दबाव के लिए संवेदी अंग है।"
+        },
+        {
+          "type": "li",
+          "text": "यह शरीर को बीमारी के खिलाफ रक्षा की पहली पंक्ति प्रदान करता है।"
+        },
+        {
+          "type": "li",
+          "text": "यह शरीर को मौसम और पर्यावरण के हानिकारक प्रभावों से बचाता है।"
+        },
+        {
+          "type": "li",
+          "text": "यह पराबैंगनी की क्रिया के माध्यम से विटामिन डी का उत्पादन करता है।"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "368. स्पर्श संवेदना का अर्थ है स्पर्श की भावना, विशेष रूप से त्वचा के खिलाफ अलग-अलग दबाव या कंपन से प्राप्त जानकारी। स्पर्श संवेदना को एक दैहिक संवेदना माना जाता है, जिसका अर्थ है कि यह आंतरिक रूप से बजाय शरीर की सतह पर उत्पन्न होती है"
+    },
+    {
+      "type": "p",
+      "text": "369. स्पर्श रिसेप्टर्स के रूप में कार्य करने के लिए डिज़ाइन किए गए तंत्रिका अंत त्वचा के डर्मिस में स्थित होते हैं और मस्तिष्क को संकेत भेजते हैं, जिसे मस्तिष्क तब संवेदनाओं के रूप में व्याख्या करता है। शरीर के कुछ क्षेत्र दूसरों की तुलना में अधिक संवेदनशील होते हैं क्योंकि उनमें अधिक तंत्रिका अंत होते हैं। उदाहरण के लिए, एक उंगलियों का सिरा, शरीर के सबसे संवेदनशील भागों में से एक, में लगभग 100 तंत्रिका अंत होते हैं।"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig75-1/600/400",
+      "alt": "Cross section of skin",
+      "width": 600,
+      "height": 400,
+      "hint": "skin cross-section"
+    }
+  ]
 }
+
+    

@@ -1,4 +1,463 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "CHARACTERISTICS OF BACTERIA, VIRUS AND FUNGUS"
+    },
+    {
+      "type": "p",
+      "text": "9. Micro-organisms are minute organisms, which cannot be seen by the naked eyes. These can be both beneficial and harmful to human beings. These are divided into following categories:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>Protozoa:</b> It is the simplest form of the animal. It is unicellular. Reproduction is by fission. Important disease producing protozoa are amoeba and plasmodium."
+        },
+        {
+          "type": "li",
+          "text": "<b>Rickettsia:</b> A group of micro-organisms, which occupies a position intermediate between bacteria and virus. They differ from bacteria in that they are obligate parasite requiring living cells for their growth. They are causative agents of many diseases and are transmitted usually through arthropods (lice, ticks, mites, fleas). Diseases caused by Rickettsia include spotted fever, Q fever, trench fever."
+        },
+        {
+          "type": "li",
+          "text": "<b>Bacteria:</b> Micro-organisms that do not contain chlorophyll. They have a cell wall, plasma membrane, cytoplasm etc."
+        },
+        {
+          "type": "li",
+          "text": "<b>Virus:</b> - A minute organism visible only through electron microscope. It is a parasite dependent upon plant/animal cell for its nutrition. It causes a variety of diseases like hepatitis, mumps, measles, AIDS etc."
+        },
+        {
+          "type": "li",
+          "text": "<b>Fungi-</b> Plant like organisms that include yeast and mould. Some forms are pathogenic to men. Drugs like penicillin are extracted from fungi."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "10. CHARACTERISTICS OF BACTERIA:- Bacteria is a Prokaryotic organism. Prokaryotes are"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "Usually single cell"
+        },
+        {
+          "type": "li",
+          "text": "Cannot be seen with human eyes (microscopic)"
+        },
+        {
+          "type": "li",
+          "text": "Can be found anywhere (eg. Air and body)"
+        },
+        {
+          "type": "li",
+          "text": "Living"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "11. The Bacterial Cell: A bacterial cell has a cell wall. The appendages of a cell include flagellae, which help in locomotion, and the fimbriae, which help in adhesion of bacteria. It contains DNA, cytoplasm, ribosome, mesosome and some other granules may also be present."
+    },
+    {
+      "type": "p",
+      "text": "12. Capsule and Slime: - These are found on the outside of bacterial cell wall. Capsulated bacteria are usually non motile as capsule prevents action of flagella."
+    },
+    {
+      "type": "p",
+      "text": "13. Flagella: - If present, they are the organs of locomotion in bacteria. They are filament like Structures"
+    },
+    {
+      "type": "p",
+      "text": "14. Pilli or Fimbriae: - These are hair like structures located on the surface of certain bacteria. They help the bacteria in adhering to the surface of host cell."
+    },
+    {
+      "type": "p",
+      "text": "15. Cell Wall: - All bacteria have cell wall. The pattern of cell wall in each bacteria varies."
+    },
+    {
+      "type": "p",
+      "text": "16. Cytoplasmic Structures: Bacteria contain plasma membrane, mesosomes, ribosomes, nuclear apparatus and some granules."
+    },
+    {
+      "type": "p",
+      "text": "17. Spore Formation: Under conditions of limited food supply, certain bacteria can form spores. These are highly resistant, dehydrated forms and are also known as endospores. They are capable of surviving under extreme conditions like heat, drying, freezing, action of toxic chemicals and radiation."
+    },
+    {
+      "type": "p",
+      "text": "18. Toxins and Enzymes: Some bacteria produce toxins. There are two types of toxins; endotoxin and exotoxin. Endotoxins are released after the cell wall of bacteria has been destroyed whereas exotoxins are released as and when they are produced. Some bacteria also produce enzymes. These enzymes can be both beneficial and harmful to human tissues."
+    },
+    {
+      "type": "p",
+      "text": "19. Types or classification of bacteria: - It can be done on the basis of size, shape, colour, staining property, arrangement of cell, and other immunological and biological criteria. Some of the broad classifications of bacteria are:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>According to shape:</b> - According to shape bacteria are divided into following categories:"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "Round or oval shaped- These are known as cocci"
+                },
+                {
+                  "type": "li",
+                  "text": "Rod shaped bacteria or bacilli"
+                },
+                {
+                  "type": "li",
+                  "text": "Vibrios-Coma shaped bacteria"
+                },
+                {
+                  "type": "li",
+                  "text": "Spirochaetes or spirillar bacteria - Flexuous form"
+                },
+                {
+                  "type": "li",
+                  "text": "Spirilla- Rigid spiral form"
+                },
+                {
+                  "type": "li",
+                  "text": "Actinomycetes- Branching filamentous bacteria."
+                },
+                {
+                  "type": "li",
+                  "text": "Mycoplasm- Bacteria with deficient cell wall, therefore it does not possess a definite morphology."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": "<b>Arrangement of bacterial cell:</b> - They may occur in pairs, or may cluster together."
+        },
+        {
+          "type": "li",
+          "text": "<b>According to pathogenicity:</b> - Those bacteria which are disease producing are called pathogens and those which do not produce disease are non-pathogens."
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "On the basis of requirement of oxygen: - Those bacteria, which require oxygen for their growth, are known as aerobes and those, which cannot survive in presence of oxygen, are known as anaerobes. There are some bacteria, which are normally aerobes but can survive even in absence of oxygen; these are known as facultative anaerobes."
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": "<b>On the basis of staining:</b> - This is the most commonly used classification. Staining is a procedure in which a colorful chemical called dye is added to bacterial smear. There are different kinds of stains. Gram’s stain was introduced in 1880 and on the basis of their reaction to this stain; bacteria can be divided into gram-positive strains and gram-negative strains."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "20. Factors affecting growth of bacteria: For their optimal growth, bacteria have well defined requirements of proper nutrients, oxygen, pH and temperature."
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>Nutrition:</b> Most of the bacteria of medical importance only grow if a source of organic material as nutrient is available. Bacteria also require a source of nitrogen and a number of salts to have a supply of potassium, magnesium, iron, phosphate and sulphate. Minor or trace quantities of other elements like calcium, zinc, cobalt etc increase the growth rate of bacteria. The bacteria require food for growth. There are two types of artificial food (media), liquid and solid:"
+        },
+        {
+          "type": "li",
+          "text": "<b>Liquid media:</b> - Nutrient broth, Glucose broth, Sugar media and peptone water."
+        },
+        {
+          "type": "li",
+          "text": "<b>Solid media:</b>- Nutrient agar, blood agar, Chocolate agar and LJ media."
+        },
+        {
+          "type": "li",
+          "text": "<b>Oxygen and carbon dioxide:</b> - Aerobic bacteria require oxygen for their growth whereas anaerobes thrive in absence of oxygen."
+        },
+        {
+          "type": "li",
+          "text": "<b>Temperature:</b> - Most of the bacteria have a narrow range of temperature requirement for their optimal growth. Most of the bacteria grow well on moderate temperature but there are bacteria, which grow optimally below 15° C and some, which grow at temperature greater than 45° C."
+        },
+        {
+          "type": "li",
+          "text": "<b>Acidity or alkalinity:</b> - Most bacteria require a pH of 7.2-7.6 for their optimal growth. Some bacteria can flourish in presence of acidity, e.g. lactobacillus species."
+        },
+        {
+          "type": "li",
+          "text": "<b>Moisture:</b> - Moisture is necessary for the growth of bacteria."
+        },
+        {
+          "type": "li",
+          "text": "<b>Light and radiation:</b> - Bacterial growth is favored by darkness. Ultraviolet rays and ionizing radiation can quickly kill the bacteria."
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig-micro2-1/600/400",
+      "alt": "Structure of bacteria",
+      "width": 600,
+      "height": 400,
+      "hint": "bacteria structure"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig-micro2-2/600/400",
+      "alt": "Flagella",
+      "width": 600,
+      "height": 400,
+      "hint": "bacteria flagella"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig-micro2-3/600/400",
+      "alt": "Types of bacteria",
+      "width": 600,
+      "height": 400,
+      "hint": "bacteria shapes"
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "बैक्टीरिया, वायरस और कवक की विशेषताएं"
+    },
+    {
+      "type": "p",
+      "text": "9. सूक्ष्म जीव सूक्ष्म जीव हैं, जिन्हें नग्न आंखों से नहीं देखा जा सकता है। ये मनुष्यों के लिए फायदेमंद और हानिकारक दोनों हो सकते हैं। इन्हें निम्नलिखित श्रेणियों में बांटा गया है:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>प्रोटोजोआ:</b> यह जानवर का सबसे सरल रूप है। यह एककोशिकीय है। प्रजनन विखंडन द्वारा होता है। महत्वपूर्ण रोग पैदा करने वाले प्रोटोजोआ अमीबा और प्लास्मोडियम हैं।"
+        },
+        {
+          "type": "li",
+          "text": "<b>रिकेट्सिया:</b> सूक्ष्म जीवों का एक समूह, जो बैक्टीरिया और वायरस के बीच एक मध्यवर्ती स्थिति रखता है। वे बैक्टीरिया से इस बात में भिन्न हैं कि वे अपने विकास के लिए जीवित कोशिकाओं की आवश्यकता वाले बाध्यकारी परजीवी हैं। वे कई बीमारियों के प्रेरक एजेंट हैं और आमतौर पर आर्थ्रोपोड (जूँ, टिक, घुन, पिस्सू) के माध्यम से फैलते हैं। रिकेट्सिया के कारण होने वाली बीमारियों में स्पॉटेड फीवर, क्यू फीवर, ट्रेंच फीवर शामिल हैं।"
+        },
+        {
+          "type": "li",
+          "text": "<b>बैक्टीरिया:</b> सूक्ष्म जीव जिनमें क्लोरोफिल नहीं होता है। उनके पास एक कोशिका भित्ति, प्लाज्मा झिल्ली, कोशिका द्रव्य आदि होते हैं।"
+        },
+        {
+          "type": "li",
+          "text": "<b>वायरस:</b> - एक सूक्ष्म जीव जो केवल इलेक्ट्रॉन माइक्रोस्कोप के माध्यम से दिखाई देता है। यह एक परजीवी है जो अपने पोषण के लिए पौधे/पशु कोशिका पर निर्भर करता है। यह हेपेटाइटिस, कण्ठमाला, खसरा, एड्स आदि जैसी कई बीमारियों का कारण बनता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>कवक-</b> पौधे जैसे जीव जिनमें खमीर और मोल्ड शामिल हैं। कुछ रूप पुरुषों के लिए रोगजनक होते हैं। पेनिसिलिन जैसी दवाएं कवक से निकाली जाती हैं।"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "10. बैक्टीरिया की विशेषताएं:- बैक्टीरिया एक प्रोकैरियोटिक जीव है। प्रोकैरियोट्स हैं"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "आमतौर पर एकल कोशिका"
+        },
+        {
+          "type": "li",
+          "text": "मानव आंखों से नहीं देखा जा सकता (सूक्ष्म)"
+        },
+        {
+          "type": "li",
+          "text": "कहीं भी पाया जा सकता है (जैसे वायु और शरीर)"
+        },
+        {
+          "type": "li",
+          "text": "जीवित"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "11. बैक्टीरियल सेल: एक बैक्टीरियल सेल में एक सेल की दीवार होती है। एक सेल के उपांगों में फ्लैगेला शामिल हैं, जो हरकत में मदद करते हैं, और फिम्ब्रिया, जो बैक्टीरिया के आसंजन में मदद करते हैं। इसमें डीएनए, साइटोप्लाज्म, राइबोसोम, मेसोसोम होता है और कुछ अन्य कणिकाएं भी मौजूद हो सकती हैं।"
+    },
+    {
+      "type": "p",
+      "text": "12. कैप्सूल और स्लाइम: - ये बैक्टीरियल सेल की दीवार के बाहर पाए जाते हैं। कैप्सूलयुक्त बैक्टीरिया आमतौर पर गैर-गतिशील होते हैं क्योंकि कैप्सूल फ्लैगेला की क्रिया को रोकता है।"
+    },
+    {
+      "type": "p",
+      "text": "13. फ्लैगेला: - यदि मौजूद हो, तो वे बैक्टीरिया में हरकत के अंग हैं। वे फिलामेंट जैसी संरचनाएं हैं"
+    },
+    {
+      "type": "p",
+      "text": "14. पिली या फिम्ब्रिया: - ये कुछ बैक्टीरिया की सतह पर स्थित बालों जैसी संरचनाएं हैं। वे मेजबान कोशिका की सतह पर बैक्टीरिया को चिपकाने में मदद करते हैं।"
+    },
+    {
+      "type": "p",
+      "text": "15. कोशिका भित्ति: - सभी जीवाणुओं में कोशिका भित्ति होती है। प्रत्येक जीवाणु में कोशिका भित्ति का पैटर्न भिन्न होता है।"
+    },
+    {
+      "type": "p",
+      "text": "16. साइटोप्लाज्मिक संरचनाएं: बैक्टीरिया में प्लाज्मा झिल्ली, मेसोसोम, राइबोसोम, परमाणु उपकरण और कुछ कणिकाएं होती हैं।"
+    },
+    {
+      "type": "p",
+      "text": "17. बीजाणु निर्माण: सीमित खाद्य आपूर्ति की स्थितियों में, कुछ जीवाणु बीजाणु बना सकते हैं। ये अत्यधिक प्रतिरोधी, निर्जलित रूप हैं और इन्हें एंडोस्पोर के रूप में भी जाना जाता है। वे गर्मी, सुखाने, ठंड, विषाक्त रसायनों और विकिरण की क्रिया जैसी चरम स्थितियों में जीवित रहने में सक्षम हैं।"
+    },
+    {
+      "type": "p",
+      "text": "18. विषाक्त पदार्थ और एंजाइम: कुछ जीवाणु विषाक्त पदार्थ उत्पन्न करते हैं। दो प्रकार के विषाक्त पदार्थ होते हैं; एंडोटॉक्सिन और एक्सोटॉक्सिन। एंडोटॉक्सिन जीवाणु की कोशिका भित्ति के नष्ट हो जाने के बाद निकलते हैं जबकि एक्सोटॉक्सिन तब निकलते हैं जब वे उत्पन्न होते हैं। कुछ जीवाणु एंजाइम भी उत्पन्न करते हैं। ये एंजाइम मानव ऊतकों के लिए फायदेमंद और हानिकारक दोनों हो सकते हैं।"
+    },
+    {
+      "type": "p",
+      "text": "19. बैक्टीरिया के प्रकार या वर्गीकरण: - यह आकार, आकृति, रंग, धुंधलापन गुण, कोशिका की व्यवस्था, और अन्य प्रतिरक्षात्मक और जैविक मानदंडों के आधार पर किया जा सकता है। बैक्टीरिया के कुछ व्यापक वर्गीकरण हैं:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>आकार के अनुसार:</b> - आकार के अनुसार बैक्टीरिया को निम्नलिखित श्रेणियों में बांटा गया है:"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "गोल या अंडाकार आकार- इन्हें कोक्सी के रूप में जाना जाता है"
+                },
+                {
+                  "type": "li",
+                  "text": "रॉड के आकार के बैक्टीरिया या बेसिली"
+                },
+                {
+                  "type": "li",
+                  "text": "विब्रियोस-कोमा के आकार के बैक्टीरिया"
+                },
+                {
+                  "type": "li",
+                  "text": "स्पाइरोकेट्स या स्पिरिलर बैक्टीरिया - फ्लेक्सुअस रूप"
+                },
+                {
+                  "type": "li",
+                  "text": "स्पिरिला- कठोर सर्पिल रूप"
+                },
+                {
+                  "type": "li",
+                  "text": "एक्टिनोमाइसेट्स- शाखाओं वाले फिलामेंटस बैक्टीरिया।"
+                },
+                {
+                  "type": "li",
+                  "text": "माइकोप्लाज्म- कोशिका भित्ति की कमी वाले बैक्टीरिया, इसलिए इसमें एक निश्चित आकृति विज्ञान नहीं होता है।"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": "<b>बैक्टीरियल कोशिका की व्यवस्था:</b> - वे जोड़े में हो सकते हैं, या एक साथ समूह बना सकते हैं।"
+        },
+        {
+          "type": "li",
+          "text": "<b>रोगजनकता के अनुसार:</b> - जो बैक्टीरिया रोग उत्पन्न करते हैं उन्हें रोगजनक कहा जाता है और जो रोग उत्पन्न नहीं करते हैं वे गैर-रोगजनक हैं।"
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "ऑक्सीजन की आवश्यकता के आधार पर: - जिन जीवाणुओं को अपने विकास के लिए ऑक्सीजन की आवश्यकता होती है, उन्हें एरोब के रूप में जाना जाता है और जो ऑक्सीजन की उपस्थिति में जीवित नहीं रह सकते हैं, उन्हें एनारोब के रूप में जाना जाता है। कुछ जीवाणु हैं, जो सामान्य रूप से एरोब हैं लेकिन ऑक्सीजन की अनुपस्थिति में भी जीवित रह सकते हैं; इन्हें वैकल्पिक एनारोब के रूप में जाना जाता है।"
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": "<b>धुंधलापन के आधार पर:</b> - यह सबसे अधिक इस्तेमाल किया जाने वाला वर्गीकरण है। धुंधलापन एक ऐसी प्रक्रिया है जिसमें डाई नामक एक रंगीन रसायन को जीवाणु स्मीयर में जोड़ा जाता है। विभिन्न प्रकार के दाग होते हैं। ग्राम का दाग 1880 में पेश किया गया था और इस दाग पर उनकी प्रतिक्रिया के आधार पर; बैक्टीरिया को ग्राम-पॉजिटिव उपभेदों और ग्राम-नकारात्मक उपभेदों में विभाजित किया जा सकता है।"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "20. बैक्टीरिया के विकास को प्रभावित करने वाले कारक: उनके इष्टतम विकास के लिए, बैक्टीरिया को उचित पोषक तत्वों, ऑक्सीजन, पीएच और तापमान की अच्छी तरह से परिभाषित आवश्यकताओं की आवश्यकता होती है।"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>पोषण:</b> चिकित्सा महत्व के अधिकांश बैक्टीरिया तभी बढ़ते हैं जब पोषक तत्व के रूप में कार्बनिक पदार्थ का स्रोत उपलब्ध हो। बैक्टीरिया को नाइट्रोजन के स्रोत और पोटेशियम, मैग्नीशियम, लोहा, फॉस्फेट और सल्फेट की आपूर्ति के लिए कई लवणों की भी आवश्यकता होती है। कैल्शियम, जस्ता, कोबाल्ट आदि जैसे अन्य तत्वों की मामूली या ट्रेस मात्रा बैक्टीरिया की विकास दर को बढ़ाती है। बैक्टीरिया को विकास के लिए भोजन की आवश्यकता होती है। दो प्रकार के कृत्रिम भोजन (मीडिया), तरल और ठोस होते हैं:"
+        },
+        {
+          "type": "li",
+          "text": "<b>तरल मीडिया:</b> - पोषक तत्व शोरबा, ग्लूकोज शोरबा, चीनी मीडिया और पेप्टोन पानी।"
+        },
+        {
+          "type": "li",
+          "text": "<b>ठोस मीडिया:</b>- पोषक तत्व अगर, रक्त अगर, चॉकलेट अगर और एलजे मीडिया।"
+        },
+        {
+          "type": "li",
+          "text": "<b>ऑक्सीजन और कार्बन डाइऑक्साइड:</b> - एरोबिक बैक्टीरिया को अपने विकास के लिए ऑक्सीजन की आवश्यकता होती है जबकि एनारोब ऑक्सीजन की अनुपस्थिति में पनपते हैं।"
+        },
+        {
+          "type": "li",
+          "text": "<b>तापमान:</b> - अधिकांश बैक्टीरिया के इष्टतम विकास के लिए तापमान की आवश्यकता की एक संकीर्ण सीमा होती है। अधिकांश बैक्टीरिया मध्यम तापमान पर अच्छी तरह से बढ़ते हैं लेकिन ऐसे बैक्टीरिया भी हैं, जो 15 डिग्री सेल्सियस से नीचे बेहतर रूप से बढ़ते हैं और कुछ, जो 45 डिग्री सेल्सियस से अधिक तापमान पर बढ़ते हैं।"
+        },
+        {
+          "type": "li",
+          "text": "<b>अम्लता या क्षारीयता:</b> - अधिकांश बैक्टीरिया को अपने इष्टतम विकास के लिए 7.2-7.6 के पीएच की आवश्यकता होती है। कुछ बैक्टीरिया अम्लता की उपस्थिति में पनप सकते हैं, जैसे लैक्टोबैसिलस प्रजातियां।"
+        },
+        {
+          "type": "li",
+          "text": "<b>नमी:</b> - बैक्टीरिया के विकास के लिए नमी आवश्यक है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>प्रकाश और विकिरण:</b> - बैक्टीरिया का विकास अंधेरे से अनुकूल होता है। पराबैंगनी किरणें और आयनकारी विकिरण बैक्टीरिया को जल्दी से मार सकते हैं।"
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig-micro2-1/600/400",
+      "alt": "Structure of bacteria",
+      "width": 600,
+      "height": 400,
+      "hint": "bacteria structure"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig-micro2-2/600/400",
+      "alt": "Flagella",
+      "width": 600,
+      "height": 400,
+      "hint": "bacteria flagella"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig-micro2-3/600/400",
+      "alt": "Types of bacteria",
+      "width": 600,
+      "height": 400,
+      "hint": "bacteria shapes"
+    }
+  ]
 }
+
+    

@@ -1,4 +1,199 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "CRANIAL NERVES"
+    },
+    {
+      "type": "p",
+      "text": "311. The nerves are collections of nerve fibres. Those nerves that carry impulses towards brain are called sensory nerves or afferent nerves. The impulses thus carried towards brain are known as afferent or sensory impulses. The nerves carrying impulses away from the brain are called motor nerves or efferent nerves. Nerves impulses resulting in movement or action of some sort traveling away from the brain are called motor or efferent impulses. These nerves are responsible for various sensations like pain, touch, temperature, pressure and position and movements, voluntary and involuntary."
+    },
+    {
+      "type": "p",
+      "text": "312. Cranial Nerves: - Of the 12 pairs of cranial nerves 10 originate from the brain stem but all pass through foramina of the skull. Some cranial nerves contain only sensory fibers and are called sensory nerves. Those, which contain only motor fibers, are called motor nerve and those remaining, which contain both fibers, are called the mixed nerves. The cranial nerves and their summary is as under:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "No of cranial nerve",
+        "Name",
+        "Type",
+        "Main function"
+      ],
+      "rows": [
+        [
+          "I",
+          "Olfactory",
+          "Sensory",
+          "Smell"
+        ],
+        [
+          "II",
+          "Optic",
+          "Sensory",
+          "Vision"
+        ],
+        [
+          "III",
+          "Oculomotor",
+          "Motor",
+          "Movements of eyelids and eyeball"
+        ],
+        [
+          "IV",
+          "Trochlear",
+          "Motor",
+          "Movements of eyeball"
+        ],
+        [
+          "V",
+          "Trigeminal",
+          "Mixed",
+          "Chewing, conveys sensation of touch, pain and temperature from head and face,"
+        ],
+        [
+          "VI",
+          "Abducent",
+          "Motor",
+          "Movements of the eyeball"
+        ],
+        [
+          "VII",
+          "Facial",
+          "Mixed",
+          "Facial expressions, secretions of saliva and tears, muscle sense and taste"
+        ],
+        [
+          "VIII",
+          "Vestibulocochlear",
+          "Sensory",
+          "Hearing and equilibrium"
+        ],
+        [
+          "IX",
+          "Glossopharyngeal",
+          "Mixed",
+          "Secretion of saliva, taste and regulation of BP, muscle sense"
+        ],
+        [
+          "X",
+          "Vagus",
+          "Mixed",
+          "Smooth muscle contraction and relaxation, secretions of digestive fluids, sensations from organs supplied i.e. airways, heart, lungs, GI tract and smooth muscles."
+        ],
+        [
+          "XI",
+          "Accessory",
+          "Motor",
+          "Swallowing, movement of head"
+        ],
+        [
+          "XII",
+          "Hypoglossal",
+          "Motor",
+          "Movement of tongue"
+        ]
+      ]
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "कपालीय नसें"
+    },
+    {
+      "type": "p",
+      "text": "311. नसें तंत्रिका तंतुओं का संग्रह होती हैं। वे नसें जो मस्तिष्क की ओर आवेग ले जाती हैं, उन्हें संवेदी नसें या अभिवाही नसें कहा जाता है। इस प्रकार मस्तिष्क की ओर ले जाए गए आवेगों को अभिवाही या संवेदी आवेग के रूप में जाना जाता है। मस्तिष्क से दूर आवेग ले जाने वाली नसों को मोटर नसें या अपवाही नसें कहा जाता है। मस्तिष्क से दूर जाने वाली किसी प्रकार की गति या क्रिया के परिणामस्वरूप होने वाले तंत्रिका आवेगों को मोटर या अपवाही आवेग कहा जाता है। ये नसें दर्द, स्पर्श, तापमान, दबाव और स्थिति और स्वैच्छिक और अनैच्छिक गतिविधियों जैसी विभिन्न संवेदनाओं के लिए जिम्मेदार होती हैं।"
+    },
+    {
+      "type": "p",
+      "text": "312. कपालीय नसें: - 12 जोड़ी कपालीय नसों में से 10 मस्तिष्क स्तंभ से निकलती हैं लेकिन सभी खोपड़ी के रंध्रों से होकर गुजरती हैं। कुछ कपालीय नसों में केवल संवेदी तंतु होते हैं और उन्हें संवेदी नसें कहा जाता है। जिनमें केवल मोटर तंतु होते हैं, उन्हें मोटर तंत्रिका कहा जाता है और शेष, जिनमें दोनों तंतु होते हैं, उन्हें मिश्रित नसें कहा जाता है। कपालीय नसें और उनका सारांश इस प्रकार है:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "कपालीय नस की संख्या",
+        "नाम",
+        "प्रकार",
+        "मुख्य कार्य"
+      ],
+      "rows": [
+        [
+          "I",
+          "घ्राण",
+          "संवेदी",
+          "गंध"
+        ],
+        [
+          "II",
+          "दृष्टि",
+          "संवेदी",
+          "दृष्टि"
+        ],
+        [
+          "III",
+          "ऑकुलोमोटर",
+          "मोटर",
+          "पलकों और नेत्रगोलक की गति"
+        ],
+        [
+          "IV",
+          "ट्रोक्लियर",
+          "मोटर",
+          "नेत्रगोलक की गति"
+        ],
+        [
+          "V",
+          "ट्राइजेमिनल",
+          "मिश्रित",
+          "चबाना, सिर और चेहरे से स्पर्श, दर्द और तापमान की अनुभूति कराता है,"
+        ],
+        [
+          "VI",
+          "एबड्यूसेंट",
+          "मोटर",
+          "नेत्रगोलक की गति"
+        ],
+        [
+          "VII",
+          "चेहरे का",
+          "मिश्रित",
+          "चेहरे के भाव, लार और आँसू का स्राव, मांसपेशियों की भावना और स्वाद"
+        ],
+        [
+          "VIII",
+          "वेस्टिबुलोकोक्लियर",
+          "संवेदी",
+          "सुनवाई और संतुलन"
+        ],
+        [
+          "IX",
+          "ग्लोसोफैरिंजियल",
+          "मिश्रित",
+          "लार का स्राव, स्वाद और रक्तचाप का नियमन, मांसपेशियों की भावना"
+        ],
+        [
+          "X",
+          "वेगस",
+          "मिश्रित",
+          "चिकनी मांसपेशियों का संकुचन और विश्राम, पाचन तरल पदार्थ का स्राव, आपूर्ति किए गए अंगों से संवेदनाएं यानी वायुमार्ग, हृदय, फेफड़े, जीआई पथ और चिकनी मांसपेशियां।"
+        ],
+        [
+          "XI",
+          "सहायक",
+          "मोटर",
+          "निगलना, सिर की गति"
+        ],
+        [
+          "XII",
+          "हाइपोग्लोसल",
+          "मोटर",
+          "जीभ की गति"
+        ]
+      ]
+    }
+  ]
 }
+
+    

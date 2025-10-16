@@ -1,4 +1,561 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "AUTONOMIC NERVOUS SYSTEM"
+    },
+    {
+      "type": "p",
+      "text": "317. The autonomic nervous system (ANS) regulates the activities of the smooth muscles, the cardiac muscles and some glands. Functionally it usually operates without conscious control. It was named autonomic as it was thought to function autonomously but it is not so. The functions of autonomic nervous systems are regulated by centres in the brain namely hypothalamus and medulla, which receive input from cerebrum and convey it to ANS."
+    },
+    {
+      "type": "p",
+      "text": "318. The efferent or motor nerves of the ANS arise from the nerve cells in the brain. The ANS is divided into two parts: -"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "Sympathetic (thoracolumbar outflow)"
+        },
+        {
+          "type": "li",
+          "text": "Parasympathetic (craniosacral outflow)"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "319. The Effects of Autonomic stimulation on the various systems of the body"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>On the cardiovascular system</b>"
+            },
+            {
+              "type": "p",
+              "text": "Sympathetic stimulation"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "Increases the rate and force of the heartbeat."
+                },
+                {
+                  "type": "li",
+                  "text": "Increases the blood supply to the heart muscles."
+                },
+                {
+                  "type": "li",
+                  "text": "Causes dilation of the blood vessels supplying skeletal muscles, increasing the supply of the oxygen and nutritional materials and the removal of metabolic waste products, thus increasing the capacity of the muscle to do work."
+                },
+                {
+                  "type": "li",
+                  "text": "Increases the volume of circulating blood by sustained contraction of the spleen."
+                },
+                {
+                  "type": "li",
+                  "text": "Raises the blood pressure."
+                },
+                {
+                  "type": "li",
+                  "text": "Constricts the blood vessels in the secretory glands of the digestive system thus reducing the flow of digestive juices."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "Parasympathetic stimulation: -"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "Exerts an inhibitory action on the sino-atrial node in the heart, decreasing its rate and force of contraction."
+                },
+                {
+                  "type": "li",
+                  "text": "Produces constriction of the coronary arteries thus reducing the flow of blood to the heart muscle."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>On the Respiratory system</b>"
+            },
+            {
+              "type": "p",
+              "text": "Sympathetic stimulation"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "Produces dilation of the bronchi allowing."
+                },
+                {
+                  "type": "li",
+                  "text": "Increase in the oxygen intake and carbon dioxide output of the body."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Parasympathetic stimulation"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "Produces constriction of the bronchi"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>On the Digestive and urinary systems</b>"
+            },
+            {
+              "type": "p",
+              "text": "Sympathetic stimulation"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "The liver converts an increased amount of glycogen to glucose, thus making more carbohydrate immediately available to provide energy."
+                },
+                {
+                  "type": "li",
+                  "text": "The adrenal (suprarenal) glands secrete adrenaline and nor adrenaline, which means increasing the effects of sympathetic stimulation."
+                },
+                {
+                  "type": "li",
+                  "text": "The stomach and small intestine delays the digestion, onward movement and absorption of food."
+                },
+                {
+                  "type": "li",
+                  "text": "In the urethral and anal sphincters, the muscle tone of the sphincters is increased which inhibits micturition and defecation."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Parasympathetic stimulation"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "The stomach and small intestine: - The activity of these two organs is increased, thus speeding up digestion and absorption of food."
+                },
+                {
+                  "type": "li",
+                  "text": "Pancreas: - There is an increase in the secretion of pancreatic juice and the hormone, insulin."
+                },
+                {
+                  "type": "li",
+                  "text": "Urethral and anal sphincters: - Relaxation of the internal urethral sphincter is accompanied by contraction of the muscle of the bladder wall and micturition occurs"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>On the eye</b>"
+            },
+            {
+              "type": "p",
+              "text": "Sympathetic stimulation"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "This causes contraction of the radiating muscles fibres of the iris thus dilatation of the pupil occurs. Retraction of the eyelids takes place producing a look of alertness and excitement."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Parasympathetic stimulation: - This causes contraction of the circular muscle fibres of the iris thus the pupil constricts. The eyelids tend to close producing the appearance of sleepiness. Under normal healthy conditions there is a very fine balance between these two effects ensuring the optimum size of pupil."
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>On the skin</b>"
+            },
+            {
+              "type": "p",
+              "text": "Sympathetic stimulation"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "Causes greater activity of the sweat glands, therefore more sweat is produced and heat loss from the body is increased."
+                },
+                {
+                  "type": "li",
+                  "text": "Produces contraction of the erectors and appearance of “goose flesh”. There is no parasympathetic nerve supply to the skin."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "320. The two parts have structural and functional differences. They normally work in opposing manner. The sympathetic part tends to dominate during stress situations and the parasympathetic part during rest."
+    },
+    {
+      "type": "p",
+      "text": "321. Sympathetic Nervous System (thoracolumbar outflow):- Three neurons are involved in conveying impulses from their origin in the hypothalamus, medulla and pons to effector organs and tissues."
+    },
+    {
+      "type": "p",
+      "text": "322. Neuron 1 has its cell body in the brain and its fibres extend to the spinal cord. Neuron 2 has its cell body in the lateral column of gray matter of the spinal cord and its fibres terminates in one of the ganglion in the lateral chains of sympathetic ganglion or passes through it to one of the prevertebral ganglion. Neuron 3 has its cell body in the ganglion and terminates in the organ or tissues supplied."
+    },
+    {
+      "type": "p",
+      "text": "323. Parasympathetic nervous System (craniosacral outflow). Two neurons are involved in the transmission of impulse from their source to the effector organ. Neuron 1 has its cell body either in the brain or in the spinal cord. Their fibres leave the spinal cord in sacral segments 2, 3 and 4 and synapse with 2nd neuron cells in the walls of pelvic organs. Neuron 2 has its cell body either in a ganglion or in the wall of organ supplied."
+    },
+    {
+      "type": "p",
+      "text": "324. Ganglion: A ganglion is a collection of neuronal cell bodies outside the CNS."
+    },
+    {
+      "type": "p",
+      "text": "325. Sympathetic ganglion: - These are ganglions, which lie in a vertical row on either side of vertebral column from the base of the skull to coccyx. They are also known as paravertebral ganglion. The prevertebral ganglion lie anterior to the spinal column and close to the large abdominal arteries."
+    },
+    {
+      "type": "p",
+      "text": "326. Parasympathetic ganglion: These ganglions are located at the end of an autonomic motor pathway very close to or actually within the walls of the visceral organs."
+    },
+    {
+      "type": "p",
+      "text": "327. Normally the two systems work together to produce a regular heartbeat, normal temperature, and an internal environment compatible with the immediate external surroundings."
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "स्वायत्त तंत्रिका तंत्र"
+    },
+    {
+      "type": "p",
+      "text": "317. स्वायत्त तंत्रिका तंत्र (एएनएस) चिकनी मांसपेशियों, हृदय की मांसपेशियों और कुछ ग्रंथियों की गतिविधियों को नियंत्रित करता है। कार्यात्मक रूप से यह आमतौर पर सचेत नियंत्रण के बिना संचालित होता है। इसका नाम स्वायत्त रखा गया क्योंकि ऐसा माना जाता था कि यह स्वायत्त रूप से कार्य करता है लेकिन ऐसा नहीं है। स्वायत्त तंत्रिका तंत्र के कार्यों को मस्तिष्क में केंद्रों अर्थात् हाइपोथैलेमस और मज्जा द्वारा नियंत्रित किया जाता है, जो सेरिब्रम से इनपुट प्राप्त करते हैं और इसे एएनएस तक पहुंचाते हैं।"
+    },
+    {
+      "type": "p",
+      "text": "318. एएनएस की अपवाही या मोटर नसें मस्तिष्क में तंत्रिका कोशिकाओं से उत्पन्न होती हैं। एएनएस को दो भागों में बांटा गया है: -"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "अनुकंपी (थोरैकोलम्बर बहिर्वाह)"
+        },
+        {
+          "type": "li",
+          "text": "पराानुकंपी (क्रानियोसेक्रल बहिर्वाह)"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "319. शरीर की विभिन्न प्रणालियों पर स्वायत्त उत्तेजना के प्रभाव"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>हृदय प्रणाली पर</b>"
+            },
+            {
+              "type": "p",
+              "text": "अनुकंपी उत्तेजना"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "दिल की धड़कन की दर और बल को बढ़ाता है।"
+                },
+                {
+                  "type": "li",
+                  "text": "हृदय की मांसपेशियों को रक्त की आपूर्ति बढ़ाता है।"
+                },
+                {
+                  "type": "li",
+                  "text": "कंकाल की मांसपेशियों को आपूर्ति करने वाली रक्त वाहिकाओं के फैलाव का कारण बनता है, जिससे ऑक्सीजन और पोषक तत्वों की आपूर्ति बढ़ती है और चयापचय अपशिष्ट उत्पादों को हटाया जाता है, इस प्रकार काम करने के लिए मांसपेशियों की क्षमता बढ़ जाती है।"
+                },
+                {
+                  "type": "li",
+                  "text": "प्लीहा के निरंतर संकुचन द्वारा परिसंचारी रक्त की मात्रा बढ़ाता है।"
+                },
+                {
+                  "type": "li",
+                  "text": "रक्तचाप बढ़ाता है।"
+                },
+                {
+                  "type": "li",
+                  "text": "पाचन तंत्र की स्रावी ग्रंथियों में रक्त वाहिकाओं को संकुचित करता है जिससे पाचन रस का प्रवाह कम हो जाता है।"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "पराानुकंपी उत्तेजना: -"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "हृदय में साइनो-एट्रियल नोड पर एक निरोधात्मक क्रिया करता है, जिससे इसकी दर और संकुचन का बल कम हो जाता है।"
+                },
+                {
+                  "type": "li",
+                  "text": "कोरोनरी धमनियों का संकुचन उत्पन्न करता है जिससे हृदय की मांसपेशियों में रक्त का प्रवाह कम हो जाता है।"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>श्वसन प्रणाली पर</b>"
+            },
+            {
+              "type": "p",
+              "text": "अनुकंपी उत्तेजना"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "ब्रांकाई के फैलाव का उत्पादन करता है।"
+                },
+                {
+                  "type": "li",
+                  "text": "शरीर के ऑक्सीजन सेवन और कार्बन डाइऑक्साइड उत्पादन में वृद्धि।"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "पराानुकंपी उत्तेजना"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "ब्रांकाई का संकुचन उत्पन्न करता है"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>पाचन और मूत्र प्रणाली पर</b>"
+            },
+            {
+              "type": "p",
+              "text": "अनुकंपी उत्तेजना"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "यकृत ग्लाइकोजन की बढ़ी हुई मात्रा को ग्लूकोज में परिवर्तित करता है, इस प्रकार ऊर्जा प्रदान करने के लिए अधिक कार्बोहाइड्रेट तुरंत उपलब्ध कराता है।"
+                },
+                {
+                  "type": "li",
+                  "text": "अधिवृक्क (सुपरारेनल) ग्रंथियां एड्रेनालाईन और नॉर एड्रेनालाईन का स्राव करती हैं, जिसका अर्थ है सहानुभूति उत्तेजना के प्रभावों को बढ़ाना।"
+                },
+                {
+                  "type": "li",
+                  "text": "पेट और छोटी आंत भोजन के पाचन, आगे की गति और अवशोषण में देरी करते हैं।"
+                },
+                {
+                  "type": "li",
+                  "text": "मूत्रमार्ग और गुदा दबानेवाला यंत्र में, दबानेवाला यंत्र की मांसपेशियों की टोन बढ़ जाती है जो पेशाब और शौच को रोकती है।"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "पराानुकंपी उत्तेजना"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "पेट और छोटी आंत: - इन दोनों अंगों की गतिविधि बढ़ जाती है, इस प्रकार भोजन का पाचन और अवशोषण तेज हो जाता है।"
+                },
+                {
+                  "type": "li",
+                  "text": "अग्न्याशय: - अग्नाशयी रस और हार्मोन, इंसुलिन के स्राव में वृद्धि होती है।"
+                },
+                {
+                  "type": "li",
+                  "text": "मूत्रमार्ग और गुदा दबानेवाला यंत्र: - आंतरिक मूत्रमार्ग दबानेवाला यंत्र की छूट के साथ मूत्राशय की दीवार की मांसपेशियों का संकुचन होता है और पेशाब होता है"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>आंख पर</b>"
+            },
+            {
+              "type": "p",
+              "text": "अनुकंपी उत्तेजना"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "यह परितारिका के विकीर्ण मांसपेशियों के तंतुओं के संकुचन का कारण बनता है जिससे पुतली का फैलाव होता है। पलकों का पीछे हटना होता है जिससे सतर्कता और उत्तेजना का रूप उत्पन्न होता है।"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "पराानुकंपी उत्तेजना: - यह परितारिका के गोलाकार मांसपेशी तंतुओं के संकुचन का कारण बनता है जिससे पुतली सिकुड़ जाती है। पलकें बंद हो जाती हैं जिससे नींद आने लगती है। सामान्य स्वस्थ परिस्थितियों में इन दोनों प्रभावों के बीच एक बहुत ही अच्छा संतुलन होता है जो पुतली के इष्टतम आकार को सुनिश्चित करता है।"
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>त्वचा पर</b>"
+            },
+            {
+              "type": "p",
+              "text": "अनुकंपी उत्तेजना"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "पसीने की ग्रंथियों की अधिक गतिविधि का कारण बनता है, इसलिए अधिक पसीना उत्पन्न होता है और शरीर से गर्मी का नुकसान बढ़ जाता है।"
+                },
+                {
+                  "type": "li",
+                  "text": "एरेक्टर के संकुचन और 'रोंगटे खड़े' होने की उपस्थिति का उत्पादन करता है। त्वचा को कोई पैरासिम्पेथेटिक तंत्रिका आपूर्ति नहीं है।"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "320. दोनों भागों में संरचनात्मक और कार्यात्मक अंतर हैं। वे सामान्य रूप से विरोधी तरीके से काम करते हैं। सहानुभूति वाला हिस्सा तनाव की स्थितियों के दौरान हावी होता है और पैरासिम्पेथेटिक हिस्सा आराम के दौरान हावी होता है।"
+    },
+    {
+      "type": "p",
+      "text": "321. सहानुभूति तंत्रिका तंत्र (थोरैकोलम्बर बहिर्वाह):- हाइपोथैलेमस, मज्जा और पोन्स में उनकी उत्पत्ति से प्रभावकारी अंगों और ऊतकों तक आवेगों को पहुंचाने में तीन न्यूरॉन्स शामिल होते हैं।"
+    },
+    {
+      "type": "p",
+      "text": "322. न्यूरॉन 1 का कोशिका शरीर मस्तिष्क में होता है और इसके तंतु रीढ़ की हड्डी तक फैले होते हैं। न्यूरॉन 2 का कोशिका शरीर रीढ़ की हड्डी के ग्रे मैटर के पार्श्व स्तंभ में होता है और इसके तंतु सहानुभूति नाड़ीग्रन्थि की पार्श्व श्रृंखलाओं में से एक नाड़ीग्रन्थि में समाप्त होते हैं या इसके माध्यम से प्रीवर्टेब्रल नाड़ीग्रन्थि में से एक में जाते हैं। न्यूरॉन 3 का कोशिका शरीर नाड़ीग्रन्थि में होता है और आपूर्ति किए गए अंग या ऊतकों में समाप्त होता है।"
+    },
+    {
+      "type": "p",
+      "text": "323. पैरासिम्पेथेटिक तंत्रिका तंत्र (क्रानियोसेक्रल बहिर्वाह)। उनके स्रोत से प्रभावकारी अंग तक आवेग के संचरण में दो न्यूरॉन्स शामिल होते हैं। न्यूरॉन 1 का कोशिका शरीर या तो मस्तिष्क में या रीढ़ की हड्डी में होता है। उनके तंतु रीढ़ की हड्डी को त्रिक खंडों 2, 3 और 4 में छोड़ देते हैं और श्रोणि अंगों की दीवारों में दूसरे न्यूरॉन कोशिकाओं के साथ अन्तर्ग्रथन करते हैं। न्यूरॉन 2 का कोशिका शरीर या तो एक नाड़ीग्रन्थि में या आपूर्ति किए गए अंग की दीवार में होता है।"
+    },
+    {
+      "type": "p",
+      "text": "324. नाड़ीग्रन्थि: एक नाड़ीग्रन्थि सीएनएस के बाहर न्यूरोनल कोशिका निकायों का एक संग्रह है।"
+    },
+    {
+      "type": "p",
+      "text": "325. सहानुभूति नाड़ीग्रन्थि: - ये नाड़ीग्रन्थि हैं, जो खोपड़ी के आधार से कोक्सीक्स तक कशेरुका स्तंभ के दोनों ओर एक ऊर्ध्वाधर पंक्ति में स्थित हैं। इन्हें पैरावेर्टेब्रल नाड़ीग्रन्थि के रूप में भी जाना जाता है। प्रीवर्टेब्रल नाड़ीग्रन्थि रीढ़ की हड्डी के स्तंभ के पूर्वकाल में और बड़ी पेट की धमनियों के करीब स्थित है।"
+    },
+    {
+      "type": "p",
+      "text": "326. पैरासिम्पेथेटिक नाड़ीग्रन्थि: ये नाड़ीग्रन्थि एक स्वायत्त मोटर मार्ग के अंत में स्थित होते हैं जो आंत के अंगों की दीवारों के बहुत करीब या वास्तव में भीतर होते हैं।"
+    },
+    {
+      "type": "p",
+      "text": "327. आम तौर पर दोनों प्रणालियाँ एक नियमित दिल की धड़कन, सामान्य तापमान और तत्काल बाहरी परिवेश के अनुकूल एक आंतरिक वातावरण का उत्पादन करने के लिए एक साथ काम करती हैं।"
+    }
+  ]
 }
+
+    

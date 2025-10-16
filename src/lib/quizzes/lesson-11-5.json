@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-11-5",
-    "questions": []
+    "questions": [
+      {
+        "question": "How many pairs of spinal nerves are there in total?",
+        "options": [
+          "12",
+          "24",
+          "31",
+          "33"
+        ],
+        "correctAnswer": "31"
+      },
+      {
+        "question": "A network of nerves formed by the ventral rami of spinal nerves is called a:",
+        "options": [
+          "Ganglion",
+          "Nucleus",
+          "Plexus",
+          "Ramus"
+        ],
+        "correctAnswer": "Plexus"
+      },
+      {
+        "question": "Which plexus supplies the entire nerve supply for the shoulder and upper limb?",
+        "options": [
+          "Cervical plexus",
+          "Brachial plexus",
+          "Lumbar plexus",
+          "Sacral plexus"
+        ],
+        "correctAnswer": "Brachial plexus"
+      },
+      {
+        "question": "The sacral plexus supplies which parts of the body?",
+        "options": [
+          "Head, neck, and shoulders",
+          "Anterolateral abdominal wall",
+          "Buttocks, perineum, and lower extremities",
+          "Diaphragm"
+        ],
+        "correctAnswer": "Buttocks, perineum, and lower extremities"
+      },
+      {
+        "question": "Which spinal nerve rami serve the deep muscles and skin of the dorsal surface of the trunk?",
+        "options": [
+          "Dorsal ramus",
+          "Ventral ramus",
+          "Communicating ramus",
+          "Meningeal ramus"
+        ],
+        "correctAnswer": "Dorsal ramus"
+      }
+    ]
   }
 }
+
+    

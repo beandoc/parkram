@@ -1,4 +1,217 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "ELEMENTARY PATHOLOGY AND MICROBIOLOGY: INTRODUCTION, AIM AND SCOPE OF MICROBIOLOGY"
+    },
+    {
+      "type": "p",
+      "text": "1. Mankind has always been affected by diseases, which at times have spread through entire communities. These epidemics were originally believed to be visitations by gods to punish the evil. Nobody could however explain the mechanism for the occurrences and spread of these diseases. At a very early stage man developed concept that contagious disease was caused by invisible living things, but it was not until the invention of microscope that the idea could be shown as reality."
+    },
+    {
+      "type": "p",
+      "text": "2. Anthony van Leewenhoek (1632-1723) designed a single lens microscope and made several observations by looking through the microscope. He was the first to show the shape of human red blood cells as well as little agents of disease. However, it was not for another two hundred years that this idea was finally accepted. The present day microbiology is also influenced by the contributions of two men, Louis Pasteur and Robert Koch. Pasteur provided foundation for bacteriology as a science as he for the first time hypothesized that microorganisms did not rise spontaneously in the media but were introduced from outside. Pasteur opened the field of sterilization by stating that boiling rendered the fluids sterile. He also established the practice for heating fluid material to 120° C under pressure for sterilisation. He then introduced autoclaves in the laboratory. He also developed vaccines against chicken pox, anthrax and rabies."
+    },
+    {
+      "type": "h3",
+      "text": "3. Microscope:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "Compound microscope"
+        },
+        {
+          "type": "li",
+          "text": "Dark field microscope"
+        },
+        {
+          "type": "li",
+          "text": "Bright field microscope"
+        },
+        {
+          "type": "li",
+          "text": "Fluorescent microscope"
+        },
+        {
+          "type": "li",
+          "text": "Electronic microscope"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "4. Robert Koch, who was 20 years younger to Pasteur, demonstrated the use of laboratory animals for experimental infections. His method for preparing cultures on solid media made it possible to isolate the pure strains of bacteria from single colony."
+    },
+    {
+      "type": "p",
+      "text": "5. Scope of Medical Microbiology: - Medical microbiology is the biological study of micro-organisms. Micro-organisms are those organisms which cannot be seen without the help of a microscope and include bacteria, viruses, fungi, protozoa and algae."
+    },
+    {
+      "type": "p",
+      "text": "6. Microbiology and individual: - The science of microbiology has influence on the life of an individual both during his sickness as well as when he is healthy."
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>Microbiology and patient:</b> - Medical microbiology is concerned with causes, pathogenesis, laboratory diagnosis and treatment of infection. It also deals with the occurrence and control of infection in the community."
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "It helps in monitoring of treatment."
+                },
+                {
+                  "type": "li",
+                  "text": "Measurement of anti-microbial agent in the body fluids."
+                },
+                {
+                  "type": "li",
+                  "text": "Confirmation of bacteriological cure."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": "<b>Microbiology and healthy individual:</b> - Immunization against large number of diseases is very common. Appropriate action for control of epidemics is also suggested on the basis of causes, source and mode of spread of disease."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "7. Microbiology And Community:- It helps in control of diseases in a community by providing laboratory diagnosis, data and methods of disease control. Microbiology has not only influenced medical science, it also has affected development in fields of agriculture and other basic sciences."
+    },
+    {
+      "type": "p",
+      "text": "8. Zoonosis: - An infection or infectious disease transmissible under natural conditions from vertebrate animals to man. Diseases like non-enteric fever; salmonellosis, brucellosis, rabies and plague are transmitted between animals and human beings."
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig-micro1-1/600/400",
+      "alt": "Compound microscope",
+      "width": 600,
+      "height": 400,
+      "hint": "compound microscope"
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "प्रारंभिक विकृति विज्ञान और सूक्ष्म जीव विज्ञान: सूक्ष्म जीव विज्ञान का परिचय, उद्देश्य और दायरा"
+    },
+    {
+      "type": "p",
+      "text": "1. मानव जाति हमेशा से बीमारियों से प्रभावित रही है, जो कभी-कभी पूरे समुदायों में फैल जाती थीं। इन महामारियों को मूल रूप से बुराई को दंडित करने के लिए देवताओं का दौरा माना जाता था। हालांकि, कोई भी इन बीमारियों की घटनाओं और प्रसार के लिए तंत्र की व्याख्या नहीं कर सका। बहुत प्रारंभिक चरण में मनुष्य ने यह अवधारणा विकसित की कि संक्रामक रोग अदृश्य जीवित चीजों के कारण होता है, लेकिन यह सूक्ष्मदर्शी के आविष्कार तक नहीं था कि इस विचार को वास्तविकता के रूप में दिखाया जा सका।"
+    },
+    {
+      "type": "p",
+      "text": "2. एंथोनी वैन लीवेनहोएक (1632-1723) ने एक एकल लेंस माइक्रोस्कोप डिजाइन किया और माइक्रोस्कोप के माध्यम से देखकर कई अवलोकन किए। वह मानव लाल रक्त कोशिकाओं के आकार के साथ-साथ बीमारी के छोटे एजेंटों को दिखाने वाले पहले व्यक्ति थे। हालांकि, इस विचार को अंततः स्वीकार करने में और दो सौ साल लग गए। वर्तमान सूक्ष्म जीव विज्ञान भी दो पुरुषों, लुई पाश्चर और रॉबर्ट कोच के योगदान से प्रभावित है। पाश्चर ने विज्ञान के रूप में जीवाणु विज्ञान की नींव प्रदान की क्योंकि उन्होंने पहली बार यह परिकल्पना की थी कि सूक्ष्मजीव मीडिया में अनायास नहीं उठते हैं बल्कि बाहर से पेश किए जाते हैं। पाश्चर ने यह कहकर नसबंदी का क्षेत्र खोला कि उबालने से तरल पदार्थ बाँझ हो जाते हैं। उन्होंने नसबंदी के लिए द्रव सामग्री को दबाव में 120 डिग्री सेल्सियस तक गर्म करने की प्रथा भी स्थापित की। फिर उन्होंने प्रयोगशाला में आटोक्लेव पेश किए। उन्होंने चेचक, एंथ्रेक्स और रेबीज के खिलाफ टीके भी विकसित किए।"
+    },
+    {
+      "type": "h3",
+      "text": "3. माइक्रोस्कोप:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "यौगिक सूक्ष्मदर्शी"
+        },
+        {
+          "type": "li",
+          "text": "डार्क फील्ड माइक्रोस्कोप"
+        },
+        {
+          "type": "li",
+          "text": "ब्राइट फील्ड माइक्रोस्कोप"
+        },
+        {
+          "type": "li",
+          "text": "फ्लोरोसेंट माइक्रोस्कोप"
+        },
+        {
+          "type": "li",
+          "text": "इलेक्ट्रॉनिक माइक्रोस्कोप"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "4. रॉबर्ट कोच, जो पाश्चर से 20 साल छोटे थे, ने प्रयोगात्मक संक्रमणों के लिए प्रयोगशाला जानवरों के उपयोग का प्रदर्शन किया। ठोस मीडिया पर संस्कृतियों को तैयार करने की उनकी विधि ने एकल कॉलोनी से बैक्टीरिया के शुद्ध उपभेदों को अलग करना संभव बना दिया।"
+    },
+    {
+      "type": "p",
+      "text": "5. चिकित्सा सूक्ष्म जीव विज्ञान का दायरा: - चिकित्सा सूक्ष्म जीव विज्ञान सूक्ष्म जीवों का जैविक अध्ययन है। सूक्ष्म जीव वे जीव हैं जिन्हें सूक्ष्मदर्शी की सहायता के बिना नहीं देखा जा सकता है और इसमें बैक्टीरिया, वायरस, कवक, प्रोटोजोआ और शैवाल शामिल हैं।"
+    },
+    {
+      "type": "p",
+      "text": "6. सूक्ष्म जीव विज्ञान और व्यक्ति: - सूक्ष्म जीव विज्ञान के विज्ञान का किसी व्यक्ति के जीवन पर उसकी बीमारी के दौरान और साथ ही जब वह स्वस्थ होता है, दोनों पर प्रभाव पड़ता है।"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": [
+            {
+              "type": "p",
+              "text": "<b>सूक्ष्म जीव विज्ञान और रोगी:</b> - चिकित्सा सूक्ष्म जीव विज्ञान संक्रमण के कारणों, रोगजनन, प्रयोगशाला निदान और उपचार से संबंधित है। यह समुदाय में संक्रमण की घटना और नियंत्रण से भी संबंधित है।"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "type": "li",
+                  "text": "यह उपचार की निगरानी में मदद करता है।"
+                },
+                {
+                  "type": "li",
+                  "text": "शरीर के तरल पदार्थों में एंटी-माइक्रोबियल एजेंट का मापन।"
+                },
+                {
+                  "type": "li",
+                  "text": "जीवाणुविज्ञानी इलाज की पुष्टि।"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "text": "<b>सूक्ष्म जीव विज्ञान और स्वस्थ व्यक्ति:</b> - बड़ी संख्या में बीमारियों के खिलाफ टीकाकरण बहुत आम है। महामारियों के नियंत्रण के लिए उचित कार्रवाई भी बीमारी के कारणों, स्रोत और प्रसार के तरीके के आधार पर सुझाई जाती है।"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "7. सूक्ष्म जीव विज्ञान और समुदाय: - यह प्रयोगशाला निदान, डेटा और रोग नियंत्रण के तरीके प्रदान करके एक समुदाय में बीमारियों को नियंत्रित करने में मदद करता है। सूक्ष्म जीव विज्ञान ने न केवल चिकित्सा विज्ञान को प्रभावित किया है, इसने कृषि और अन्य बुनियादी विज्ञान के क्षेत्रों में विकास को भी प्रभावित किया है।"
+    },
+    {
+      "type": "p",
+      "text": "8. ज़ूनोसिस: - एक संक्रमण या संक्रामक रोग जो प्राकृतिक परिस्थितियों में कशेरुकी जानवरों से मनुष्यों में फैलता है। गैर-आंत्र ज्वर जैसी बीमारियाँ; साल्मोनेलोसिस, ब्रुसेलोसिस, रेबीज और प्लेग जानवरों और मनुष्यों के बीच फैलते हैं।"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig-micro1-1/600/400",
+      "alt": "Compound microscope",
+      "width": 600,
+      "height": 400,
+      "hint": "compound microscope"
+    }
+  ]
 }
+
+    

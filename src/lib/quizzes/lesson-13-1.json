@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-13-1",
-    "questions": []
+    "questions": [
+      {
+        "question": "What are the primary male sex organs that produce spermatozoa?",
+        "options": [
+          "Penis",
+          "Prostate gland",
+          "Testes",
+          "Seminal vesicles"
+        ],
+        "correctAnswer": "Testes"
+      },
+      {
+        "question": "Which hormone is produced by the testes and is essential for secondary sex characters?",
+        "options": [
+          "Estrogen",
+          "Progesterone",
+          "Testosterone",
+          "FSH"
+        ],
+        "correctAnswer": "Testosterone"
+      },
+      {
+        "question": "Which tube conveys sperm from the epididymis towards the urethra?",
+        "options": [
+          "Ejaculatory duct",
+          "Vas deferens",
+          "Ureter",
+          "Seminal duct"
+        ],
+        "correctAnswer": "Vas deferens"
+      },
+      {
+        "question": "The surgical procedure for male sterilization that involves cutting the vas deferens is called:",
+        "options": [
+          "Tubectomy",
+          "Orchiectomy",
+          "Vasectomy",
+          "Prostatectomy"
+        ],
+        "correctAnswer": "Vasectomy"
+      },
+      {
+        "question": "Which gland is situated just below the bladder and surrounds the first part of the male urethra?",
+        "options": [
+          "Seminal vesicle",
+          "Bulbourethral gland",
+          "Prostate gland",
+          "Adrenal gland"
+        ],
+        "correctAnswer": "Prostate gland"
+      }
+    ]
   }
 }
+
+    

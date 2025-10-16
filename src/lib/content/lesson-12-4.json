@@ -1,4 +1,89 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "TONGUE"
+    },
+    {
+      "type": "p",
+      "text": "355. The tongue is actually a collection of muscles; proportional to their size, they’re the strongest muscles in our body. Four pairs of muscles lie inside the tongue, running down its full length."
+    },
+    {
+      "type": "p",
+      "text": "356. The tongue performs many functions in our mouth. The flexible front part can move to different spots, helping us to form different sounds as you speak. The tongue also helps move food around so that the teeth can chew it, and the back part of the tongue then helps push chewed food, wet with saliva, into the esophagus on its way to the stomach. Underneath the tongue is a membrane that connects the tongue to the bottom of the mouth, preventing it from being swallowed."
+    },
+    {
+      "type": "p",
+      "text": "357. The top of the tongue is covered with tiny bumps called papillae (picture at left). Papillae give the tongue a rough surface so it can push food around while we chew. Papillae also contain the taste buds, which allow us to distinguish flavours. We were born with about 10,000 taste buds, but they begin to die as we get older; elderly people may have only 5,000."
+    },
+    {
+      "type": "p",
+      "text": "358. Each taste bud is made up of cells which contain tiny, sensitive hairs called microvilli; they send messages to the brain, which interprets the signals and identifies the taste. Taste buds can recognize four distinct tastes: sweet, bitter, salty and sour. Some foods can make your taste bud cells less sensitive, especially if they’re cold. For example, frozen juice doesn’t taste as sweet as the same juice in liquid form."
+    },
+    {
+      "type": "p",
+      "text": "359. The taste buds are helped out by our nose, which actually contributes to our sense of taste by adding odour signals to those sent to the brain by our tongue. We can verify this by holding our nose while eating something; the taste sensations will be greatly diminished. This is also the reason why we can’t taste our food when we have a cold our sense of smell isn’t working very well because of the nasal congestion."
+    },
+    {
+      "type": "p",
+      "text": "360. Our tongue also helps our body to fight infections. The back part of the tongue contains the lingual tonsil, which helps filter germs; together with the palatine tonsils (two masses of tissue on either side of the tongue) and the adenoids, these help fight infections throughout our body. (When we have tonsilitis, it’s the palatine tonsils that are affected). The back and front parts of the tongue are separated by a V-shaped groove called the sulcus terminalis."
+    },
+    {
+      "type": "p",
+      "text": "361. It’s on the front part of the tongue where the papillae are. There are four types of papillae, and all but one contains taste buds. These are the filiform (thread-shape), fungiform (mushroom-shape), foliate (leaf-shape), and vallate (ringed-circle) papillae. All papillae except the filiform (whose function is solely to help grip food) have taste buds on their surfaces. Just in front of the sulcus terminalis are the largest of the taste-bud papillae, the vallate papillae; there are between 8 and 14 of them."
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig74-1/600/400",
+      "alt": "The Tongue",
+      "width": 600,
+      "height": 400,
+      "hint": "human tongue anatomy"
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "जीभ"
+    },
+    {
+      "type": "p",
+      "text": "355. जीभ वास्तव में मांसपेशियों का एक संग्रह है; उनके आकार के अनुपात में, वे हमारे शरीर की सबसे मजबूत मांसपेशियां हैं। जीभ के अंदर चार जोड़ी मांसपेशियां होती हैं, जो इसकी पूरी लंबाई तक चलती हैं।"
+    },
+    {
+      "type": "p",
+      "text": "356. जीभ हमारे मुंह में कई कार्य करती है। लचीला सामने का हिस्सा अलग-अलग जगहों पर जा सकता है, जिससे हमें बोलते समय अलग-अलग ध्वनियाँ बनाने में मदद मिलती है। जीभ भोजन को इधर-उधर घुमाने में भी मदद करती है ताकि दाँत उसे चबा सकें, और फिर जीभ का पिछला हिस्सा चबाए हुए भोजन, लार से गीला, को अन्नप्रणाली में पेट के रास्ते धकेलने में मदद करता है। जीभ के नीचे एक झिल्ली होती है जो जीभ को मुंह के निचले हिस्से से जोड़ती है, जिससे इसे निगलने से रोका जा सके।"
+    },
+    {
+      "type": "p",
+      "text": "357. जीभ का ऊपरी हिस्सा पैपिला नामक छोटे उभारों से ढका होता है (बाईं ओर चित्र)। पैपिला जीभ को एक खुरदरी सतह देते हैं ताकि यह चबाते समय भोजन को इधर-उधर धकेल सके। पैपिला में स्वाद कलिकाएं भी होती हैं, जो हमें स्वाद में अंतर करने की अनुमति देती हैं। हम लगभग 10,000 स्वाद कलिकाओं के साथ पैदा हुए थे, लेकिन जैसे-जैसे हम बड़े होते हैं वे मरने लगते हैं; बुजुर्ग लोगों में केवल 5,000 हो सकते हैं।"
+    },
+    {
+      "type": "p",
+      "text": "358. प्रत्येक स्वाद कली कोशिकाओं से बनी होती है जिनमें माइक्रोविली नामक छोटे, संवेदनशील बाल होते हैं; वे मस्तिष्क को संदेश भेजते हैं, जो संकेतों की व्याख्या करता है और स्वाद की पहचान करता है। स्वाद कलिकाएं चार अलग-अलग स्वादों को पहचान सकती हैं: मीठा, कड़वा, नमकीन और खट्टा। कुछ खाद्य पदार्थ आपकी स्वाद कली कोशिकाओं को कम संवेदनशील बना सकते हैं, खासकर यदि वे ठंडे हों। उदाहरण के लिए, जमे हुए रस का स्वाद तरल रूप में उसी रस जितना मीठा नहीं होता है।"
+    },
+    {
+      "type": "p",
+      "text": "359. स्वाद कलिकाओं को हमारी नाक से मदद मिलती है, जो वास्तव में हमारी जीभ द्वारा मस्तिष्क को भेजे गए गंध संकेतों को जोड़कर हमारे स्वाद की भावना में योगदान करती है। हम कुछ खाते समय अपनी नाक पकड़कर इसकी पुष्टि कर सकते हैं; स्वाद संवेदनाएं बहुत कम हो जाएंगी। यही कारण है कि जब हमें सर्दी होती है तो हम अपने भोजन का स्वाद नहीं ले पाते हैं - हमारी सूंघने की शक्ति नाक की भीड़ के कारण बहुत अच्छी तरह से काम नहीं कर रही है।"
+    },
+    {
+      "type": "p",
+      "text": "360. हमारी जीभ हमारे शरीर को संक्रमण से लड़ने में भी मदद करती है। जीभ के पिछले हिस्से में लिंगीय टॉन्सिल होता है, जो कीटाणुओं को छानने में मदद करता है; तालु टॉन्सिल (जीभ के दोनों ओर ऊतक के दो द्रव्यमान) और एडेनोइड्स के साथ मिलकर, ये हमारे पूरे शरीर में संक्रमण से लड़ने में मदद करते हैं। (जब हमें टॉन्सिलिटिस होता है, तो यह तालु टॉन्सिल होता है जो प्रभावित होता है)। जीभ के पिछले और सामने के हिस्से सल्कस टर्मिनलिस नामक वी-आकार के खांचे से अलग होते हैं।"
+    },
+    {
+      "type": "p",
+      "text": "361. यह जीभ के सामने के हिस्से पर है जहां पैपिला हैं। चार प्रकार के पैपिला हैं, और एक को छोड़कर सभी में स्वाद कलिकाएं होती हैं। ये फिलीफॉर्म (धागे-आकार), फंगिफॉर्म (मशरूम-आकार), फोलिएट (पत्ती-आकार), और वैलेट (रिंग-सर्कल) पैपिला हैं। फिलीफॉर्म (जिसका कार्य पूरी तरह से भोजन को पकड़ने में मदद करना है) को छोड़कर सभी पैपिला में उनकी सतहों पर स्वाद कलिकाएं होती हैं। सल्कस टर्मिनलिस के ठीक सामने स्वाद-कली पैपिला में से सबसे बड़े, वैलेट पैपिला हैं; उनमें से 8 और 14 के बीच हैं।"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig74-1/600/400",
+      "alt": "The Tongue",
+      "width": 600,
+      "height": 400,
+      "hint": "human tongue anatomy"
+    }
+  ]
 }
+
+    

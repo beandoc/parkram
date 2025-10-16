@@ -1,4 +1,173 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "FEMALE REPRODUCTIVE SYSTEM"
+    },
+    {
+      "type": "p",
+      "text": "372. The female reproductive system consists of"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>Ovaries:</b> -They are two in number situated in the pelvic cavity. Their shape resembles an almond. They are the primary organs of reproduction as they produce the germ cell or ovum in female. In addition to formation of ova, ovaries also secrete female sex hormones namely oestrogen and progesterone. Oestrogen is responsible for development of secondary sex character and progesterone is responsible for maintenance of pregnancy and ready the endometrium for pregnancy. Only one ovum matures every month after the age of puberty."
+        },
+        {
+          "type": "li",
+          "text": "<b>Fallopian tubes:</b> -The fallopian or uterine tubes transport ova from ovaries to uterus. The ovum moves due to ciliated cells and peristaltic contractions."
+        },
+        {
+          "type": "li",
+          "text": "<b>Uterus:</b> -It is a pear shaped muscular organ. It is situated in the pelvic cavity between urinary bladder and rectum. Normally uterus is small in size but increases enormously during pregnancy. The upper convex portion of uterus above the fallopian tubes is fundus. Middle portion is body. Lower part, which extends into the vagina is called cervix. Uterus receives fertilized ovum from fallopian tubes and retains it for development for nine months. When the ovum has developed into foetus, it is expelled from the uterus. It consists of an outer perimetrium, middle myometrium and inner endometrium."
+        },
+        {
+          "type": "li",
+          "text": "<b>Vagina:</b> - It is a passageway for spermatozoa and menstrual flow. It is also a receptacle for penis during sexual intercourse and the lower portion of the birth canal. It is capable of considerable distension."
+        },
+        {
+          "type": "li",
+          "text": "<b>Vulva:</b> - The vulva is a collective term for the external genitals of the female. It consists of the mons pubis, labia majora, labia minora, clitoris, vestibule, vaginal and urethral orifices, hymen, and some glands."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "373. Female Reproductive Cycle: - During their reproductive years, non-pregnant females normally experience a cyclical sequence of changes in the ovaries and uterus. Each cycle takes about a month and involves both oogenesis and preparation of the uterus to receive a fertilized ovum. The hormones control all the principal events. The ovarian cycle is a series of events associated with maturity of an ovum. The uterine (menstrual) cycle is a series of changes in the endometrium of the uterus. Each month the endometrium is prepared for the arrival of a fertilized ovum that will develop in the uterus until birth. If fertilization does not occur, the stratum functionalis portion of the endometrium is shed. The general term female reproductive cycle, includes the ovarian cycle, the uterine cycle, the hormonal changes that regulate them and cyclical changes in the breasts and the cervix."
+    },
+    {
+      "type": "p",
+      "text": "374. The reproductive cycle is divided into three phases: -"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>Menstrual Phase (Menstruation):</b> -The menstrual phase also called as menstruation or menses lasts for the first five days of the cycle. Menstrual flow consists of 50-150 ml of blood, tissue fluid, mucus, and epithelial cells derived from the endometrium. The discharge occurs because of the declining levels of estrogen and progesterone causes the uterine spiral arteries to constrict. As a result the cells they supply die. Eventually the endometrial lining sloughs off. The menstrual flow passes from the uterine cavity to the cervix and through vagina to the exterior. The hormones FSH and LH control the menstrual and ovarian cycles. The FSH stimulates the initial development of ovarian follicles and secretion of estrogen by the ovaries. LH stimulates further development of ovarian follicle, ovulation and the secretion of estrogen and progesterone by the ovaries. During follicular phase, primary follicles develop into secondary follicles."
+        },
+        {
+          "type": "li",
+          "text": "<b>Pre ovulatory phase:</b> -It is the time between menstruation and ovulation. It lasts from days 6-13 in a 28 days cycle. The ovarian follicle further matures and is ready for ovulation."
+        },
+        {
+          "type": "li",
+          "text": "<b>Ovulation:</b> - It is the rupture of the matured ovarian follicle and release of oocyte (ovum) into the pelvic cavity. It usually occurs on day 14 in a 28-day cycle. This is brought about by the LH. Signs of ovulation include increased body temperature, clear, stretchy cervical mucosa, changes in the uterine cervix and ovarian pain."
+        },
+        {
+          "type": "li",
+          "text": "<b>Post ovulatory phase:</b> - It is most constant in duration and lasts from day 15 to 28 in a 28-day cycle. It represents the time between ovulation and the next menses. Corpus luteum, which is the remnant after the expulsion of the ovum from the follicle, secretes increasing quantities of estrogen and progesterone. The progesterone prepares the endometrium to receive a fertilized ovum. These preparatory changes are maximal about one week after ovulation. This phase is also called secretory phase. If fertilization and implantation do not occur the increased levels of both progesterone and estrogens decline as the corpus luteum degenerates. This results in initiation of menstruation."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "375. Physiology of Reproduction: - During sexual intercourse, the seminal fluid (containing spermatozoa) is deposited in the upper parts of vagina. The spermatozoa are mobile and they travel through the uterus and reach the fallopian tubes. In the tubes it unites with ovum (if it is there) to form the fertilized ovum. Normally only one sperm succeeds in entering one ovum. The fertilized ovum comes to uterus where it is retained for 280 days for development. This period is called pregnancy. After 280 days when foetus is fully developed it is expelled out"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig77-1/600/400",
+      "alt": "Female reproductive organ",
+      "width": 600,
+      "height": 400,
+      "hint": "female reproductive anatomy"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig77-2/600/400",
+      "alt": "Female reproductive organ",
+      "width": 600,
+      "height": 400,
+      "hint": "uterus anatomy"
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "महिला प्रजनन प्रणाली"
+    },
+    {
+      "type": "p",
+      "text": "372. महिला प्रजनन प्रणाली में शामिल हैं"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>अंडाशय:</b> - वे श्रोणि गुहा में स्थित संख्या में दो हैं। उनका आकार बादाम जैसा होता है। वे प्रजनन के प्राथमिक अंग हैं क्योंकि वे महिला में रोगाणु कोशिका या डिंब का उत्पादन करते हैं। डिंब के निर्माण के अलावा, अंडाशय महिला यौन हार्मोन अर्थात् एस्ट्रोजन और प्रोजेस्टेरोन का भी स्राव करते हैं। एस्ट्रोजन द्वितीयक यौन चरित्र के विकास के लिए जिम्मेदार है और प्रोजेस्टेरोन गर्भावस्था के रखरखाव और गर्भावस्था के लिए एंडोमेट्रियम को तैयार करने के लिए जिम्मेदार है। यौवन की उम्र के बाद हर महीने केवल एक डिंब परिपक्व होता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>फैलोपियन ट्यूब:</b> - फैलोपियन या गर्भाशय ट्यूब डिंब को अंडाशय से गर्भाशय तक पहुंचाती है। डिंब सिलिअटेड कोशिकाओं और पेरिस्टाल्टिक संकुचन के कारण चलता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>गर्भाशय:</b> - यह एक नाशपाती के आकार का पेशी अंग है। यह मूत्राशय और मलाशय के बीच श्रोणि गुहा में स्थित है। आम तौर पर गर्भाशय आकार में छोटा होता है लेकिन गर्भावस्था के दौरान बहुत बढ़ जाता है। फैलोपियन ट्यूब के ऊपर गर्भाशय का ऊपरी उत्तल भाग फंडस है। मध्य भाग शरीर है। निचला भाग, जो योनि में फैलता है, गर्भाशय ग्रीवा कहलाता है। गर्भाशय फैलोपियन ट्यूब से निषेचित डिंब प्राप्त करता है और इसे नौ महीने के विकास के लिए बनाए रखता है। जब डिंब भ्रूण में विकसित हो जाता है, तो इसे गर्भाशय से बाहर निकाल दिया जाता है। इसमें एक बाहरी परिधि, मध्य मायोमेट्रियम और आंतरिक एंडोमेट्रियम होता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>योनि:</b> - यह शुक्राणु और मासिक धर्म के प्रवाह के लिए एक मार्ग है। यह संभोग के दौरान लिंग के लिए एक पात्र और जन्म नहर का निचला हिस्सा भी है। यह काफी विस्तार में सक्षम है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>भग:</b> - भग महिला के बाहरी जननांगों के लिए एक सामूहिक शब्द है। इसमें मॉन्स प्यूबिस, लेबिया मेजा, लेबिया मिनोरा, भगशेफ, वेस्टिबुल, योनि और मूत्रमार्ग के छिद्र, हाइमन और कुछ ग्रंथियां होती हैं।"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "373. महिला प्रजनन चक्र: - अपने प्रजनन वर्षों के दौरान, गैर-गर्भवती महिलाएं सामान्य रूप से अंडाशय और गर्भाशय में परिवर्तनों का एक चक्रीय क्रम अनुभव करती हैं। प्रत्येक चक्र में लगभग एक महीना लगता है और इसमें ओजनेसिस और निषेचित डिंब प्राप्त करने के लिए गर्भाशय की तैयारी दोनों शामिल हैं। हार्मोन सभी प्रमुख घटनाओं को नियंत्रित करते हैं। डिम्बग्रंथि चक्र एक डिंब की परिपक्वता से जुड़ी घटनाओं की एक श्रृंखला है। गर्भाशय (मासिक धर्म) चक्र गर्भाशय के एंडोमेट्रियम में परिवर्तनों की एक श्रृंखला है। हर महीने एंडोमेट्रियम एक निषेचित डिंब के आगमन के लिए तैयार किया जाता है जो जन्म तक गर्भाशय में विकसित होगा। यदि निषेचन नहीं होता है, तो एंडोमेट्रियम का स्ट्रेटम फंक्शनलिस हिस्सा बहा दिया जाता है। सामान्य शब्द महिला प्रजनन चक्र, में डिम्बग्रंथि चक्र, गर्भाशय चक्र, उन्हें नियंत्रित करने वाले हार्मोनल परिवर्तन और स्तनों और गर्भाशय ग्रीवा में चक्रीय परिवर्तन शामिल हैं।"
+    },
+    {
+      "type": "p",
+      "text": "374. प्रजनन चक्र को तीन चरणों में बांटा गया है: -"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>मासिक धर्म चरण (मासिक धर्म):</b> - मासिक धर्म चरण जिसे मासिक धर्म या माहवारी भी कहा जाता है, चक्र के पहले पांच दिनों तक रहता है। मासिक धर्म के प्रवाह में 50-150 मिलीलीटर रक्त, ऊतक द्रव, बलगम और एंडोमेट्रियम से प्राप्त उपकला कोशिकाएं होती हैं। निर्वहन एस्ट्रोजन और प्रोजेस्टेरोन के घटते स्तर के कारण होता है जिससे गर्भाशय की सर्पिल धमनियां सिकुड़ जाती हैं। नतीजतन वे आपूर्ति करने वाली कोशिकाएं मर जाती हैं। अंततः एंडोमेट्रियल अस्तर उतर जाता है। मासिक धर्म का प्रवाह गर्भाशय गुहा से गर्भाशय ग्रीवा तक और योनि के माध्यम से बाहर तक जाता है। हार्मोन एफएसएच और एलएच मासिक धर्म और डिम्बग्रंथि चक्र को नियंत्रित करते हैं। एफएसएच डिम्बग्रंथि के रोम के प्रारंभिक विकास और अंडाशय द्वारा एस्ट्रोजन के स्राव को उत्तेजित करता है। एलएच डिम्बग्रंथि के कूप, ओव्यूलेशन और अंडाशय द्वारा एस्ट्रोजन और प्रोजेस्टेरोन के स्राव के आगे के विकास को उत्तेजित करता है। कूपिक चरण के दौरान, प्राथमिक रोम द्वितीयक रोम में विकसित होते हैं।"
+        },
+        {
+          "type": "li",
+          "text": "<b>प्री ओव्यूलेटरी चरण:</b> - यह मासिक धर्म और ओव्यूलेशन के बीच का समय है। यह 28 दिनों के चक्र में 6-13 दिनों तक रहता है। डिम्बग्रंथि का कूप और परिपक्व होता है और ओव्यूलेशन के लिए तैयार होता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>ओव्यूलेशन:</b> - यह परिपक्व डिम्बग्रंथि के कूप का टूटना और श्रोणि गुहा में ओसाइट (डिंब) का विमोचन है। यह आमतौर पर 28-दिवसीय चक्र में 14 वें दिन होता है। यह एलएच द्वारा लाया जाता है। ओव्यूलेशन के लक्षणों में शरीर के तापमान में वृद्धि, स्पष्ट, खिंचाव वाला गर्भाशय ग्रीवा का बलगम, गर्भाशय ग्रीवा और डिम्बग्रंथि के दर्द में परिवर्तन शामिल हैं।"
+        },
+        {
+          "type": "li",
+          "text": "<b>पोस्ट ओव्यूलेटरी चरण:</b> - यह अवधि में सबसे स्थिर है और 28-दिवसीय चक्र में 15 से 28 दिनों तक रहता है। यह ओव्यूलेशन और अगले माहवारी के बीच के समय का प्रतिनिधित्व करता है। कॉर्पस ल्यूटियम, जो कूप से डिंब के निष्कासन के बाद अवशेष है, एस्ट्रोजन और प्रोजेस्टेरोन की बढ़ती मात्रा का स्राव करता है। प्रोजेस्टेरोन एंडोमेट्रियम को एक निषेचित डिंब प्राप्त करने के लिए तैयार करता है। ये प्रारंभिक परिवर्तन ओव्यूलेशन के लगभग एक सप्ताह बाद अधिकतम होते हैं। इस चरण को स्रावी चरण भी कहा जाता है। यदि निषेचन और आरोपण नहीं होता है तो प्रोजेस्टेरोन और एस्ट्रोजेन दोनों के बढ़े हुए स्तर में गिरावट आती है क्योंकि कॉर्पस ल्यूटियम का पतन होता है। इसके परिणामस्वरूप मासिक धर्म की शुरुआत होती है।"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "375. प्रजनन का शरीर विज्ञान: - संभोग के दौरान, वीर्य द्रव (जिसमें शुक्राणु होते हैं) योनि के ऊपरी हिस्सों में जमा हो जाता है। शुक्राणु गतिशील होते हैं और वे गर्भाशय के माध्यम से यात्रा करते हैं और फैलोपियन ट्यूब तक पहुंचते हैं। ट्यूबों में यह निषेचित डिंब बनाने के लिए डिंब (यदि यह वहां है) के साथ एकजुट होता है। आम तौर पर केवल एक शुक्राणु एक डिंब में प्रवेश करने में सफल होता है। निषेचित डिंब गर्भाशय में आता है जहां इसे विकास के लिए 280 दिनों तक बनाए रखा जाता है। इस अवधि को गर्भावस्था कहा जाता है। 280 दिनों के बाद जब भ्रूण पूरी तरह से विकसित हो जाता है तो इसे बाहर निकाल दिया जाता है"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig77-1/600/400",
+      "alt": "Female reproductive organ",
+      "width": 600,
+      "height": 400,
+      "hint": "female reproductive anatomy"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig77-2/600/400",
+      "alt": "Female reproductive organ",
+      "width": 600,
+      "height": 400,
+      "hint": "uterus anatomy"
+    }
+  ]
 }
+
+    

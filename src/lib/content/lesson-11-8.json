@@ -1,4 +1,73 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "SENSORY AND MOTOR PATHWAYS"
+    },
+    {
+      "type": "p",
+      "text": "328. The Nerve Impulse: - An impulse is initiated by stimulation of sensory nerve ending or by the passage of nerve impulse from another nerve. Transmission of impulse is due to movement of ions across the nerve cell membrane. In the resting stage the nerve cell is polarized due to differences in the concentration of ions across the plasma membrane. This means that there is a different electrical charge on each side of the membrane. This is called as resting membrane potential. At rest the charge outside is positive and charge inside is negative. The main ions involved are Na+ (main extracellular cation) and K+ (intracellular cation)."
+    },
+    {
+      "type": "p",
+      "text": "329. In resting stage, there is tendency for these ions to diffuse across the membrane, that is K+ outwards and Na+ into cell. When stimulated the permeability of membrane to these ions changes. Initially the Na+ floods into the neuron from extracellular fluid, then K+ floods outwards causing depolarization, creating a nerve impulse or action potential. Depolarization occurs rapidly, enabling the conduction of a nerve impulse along the entire length of a neuron in a few milliseconds. It passes from point of stimulation in one direction only. The direction of transmission is ensured because following depolarization it takes time for repolarisation to occur. This is called the refractory period during which restimulation is not possible."
+    },
+    {
+      "type": "p",
+      "text": "330. In myelinated neuron, the insulating properties of the myelin sheath prevent the movement of the ions. Therefore electrical changes across the membrane can occur only in gaps or nodes in myelin sheath. When an impulse occurs at one node depolarization passes along the myelin sheath to the next node so that the flow of current appears to leap from one node to another. The speed of conduction depends on the diameter of the neuron. The larger the diameter, faster is conduction. Myelinated fibres conduct impulses faster."
+    },
+    {
+      "type": "h3",
+      "text": "331. Sensory pathways: -"
+    },
+    {
+      "type": "p",
+      "text": "Sensory information from all parts of the body terminates in a specific area of cerebral cortex. Most input from somatic receptors on one side of the body crosses over to the opposite side in the spinal cord or brain stem before ascending to the thalamus. It then projects from thalamus to the sensory area in cortex where conscious sensation results. The pathways to the cerebellum are involved in transmitting impulses for subconscious muscles and joint position sense."
+    },
+    {
+      "type": "h3",
+      "text": "332. Motor pathways: -"
+    },
+    {
+      "type": "p",
+      "text": "The most direct motor pathways extend from the cortex of the brain to skeletal muscles. Other pathways are less direct and include synapses in the basal ganglia, thalamus and cerebellum. The motor cortex is the major control region for initiating voluntary movements. The motor impulses, which are generated in the motor cortex, are transmitted to efferent neurons that innervate voluntary muscles."
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "संवेदी और मोटर मार्ग"
+    },
+    {
+      "type": "p",
+      "text": "328. तंत्रिका आवेग: - एक आवेग संवेदी तंत्रिका अंत की उत्तेजना से या किसी अन्य तंत्रिका से तंत्रिका आवेग के पारित होने से शुरू होता है। आवेग का संचरण तंत्रिका कोशिका झिल्ली के पार आयनों की गति के कारण होता है। आराम की अवस्था में तंत्रिका कोशिका प्लाज्मा झिल्ली के पार आयनों की सांद्रता में अंतर के कारण ध्रुवीकृत होती है। इसका मतलब है कि झिल्ली के प्रत्येक तरफ एक अलग विद्युत आवेश होता है। इसे रेस्टिंग मेम्ब्रेन पोटेंशिअल कहा जाता है। आराम की स्थिति में बाहर का आवेश धनात्मक और अंदर का आवेश ऋणात्मक होता है। इसमें शामिल मुख्य आयन Na+ (मुख्य बाह्य धनायन) और K+ (अंतःकोशिकीय धनायन) हैं।"
+    },
+    {
+      "type": "p",
+      "text": "329. आराम की अवस्था में, इन आयनों के लिए झिल्ली के पार फैलने की प्रवृत्ति होती है, अर्थात K+ बाहर की ओर और Na+ कोशिका में। जब उत्तेजित किया जाता है तो इन आयनों के लिए झिल्ली की पारगम्यता बदल जाती है। प्रारंभ में Na+ बाह्य तरल पदार्थ से न्यूरॉन में बाढ़ लाता है, फिर K+ बाहर की ओर बाढ़ लाता है जिससे विध्रुवण होता है, एक तंत्रिका आवेग या क्रिया क्षमता पैदा होती है। विध्रुवण तेजी से होता है, जिससे कुछ मिलीसेकंड में एक न्यूरॉन की पूरी लंबाई के साथ एक तंत्रिका आवेग का संचालन सक्षम होता है। यह केवल एक दिशा में उत्तेजना के बिंदु से गुजरता है। संचरण की दिशा सुनिश्चित की जाती है क्योंकि विध्रुवण के बाद पुन: ध्रुवीकरण होने में समय लगता है। इसे दुर्दम्य अवधि कहा जाता है जिसके दौरान पुन: उत्तेजना संभव नहीं है।"
+    },
+    {
+      "type": "p",
+      "text": "330. माइलिनेटेड न्यूरॉन में, माइलिन म्यान के इन्सुलेटिंग गुण आयनों की गति को रोकते हैं। इसलिए झिल्ली के पार विद्युत परिवर्तन केवल माइलिन म्यान में अंतराल या नोड्स में हो सकते हैं। जब एक नोड पर एक आवेग होता है तो विध्रुवण माइलिन म्यान के साथ अगले नोड तक जाता है ताकि करंट का प्रवाह एक नोड से दूसरे नोड तक कूदता हुआ प्रतीत हो। चालन की गति न्यूरॉन के व्यास पर निर्भर करती है। व्यास जितना बड़ा होगा, चालन उतना ही तेज होगा। माइलिनेटेड फाइबर आवेगों को तेजी से संचालित करते हैं।"
+    },
+    {
+      "type": "h3",
+      "text": "331. संवेदी मार्ग: -"
+    },
+    {
+      "type": "p",
+      "text": "शरीर के सभी भागों से संवेदी जानकारी सेरेब्रल कॉर्टेक्स के एक विशिष्ट क्षेत्र में समाप्त होती है। शरीर के एक तरफ के दैहिक रिसेप्टर्स से अधिकांश इनपुट थैलेमस में चढ़ने से पहले रीढ़ की हड्डी या मस्तिष्क स्तंभ में विपरीत दिशा में पार हो जाता है। यह फिर थैलेमस से कॉर्टेक्स में संवेदी क्षेत्र में प्रोजेक्ट करता है जहां सचेत सनसनी का परिणाम होता है। सेरिबैलम के रास्ते अवचेतन मांसपेशियों और संयुक्त स्थिति भावना के लिए आवेगों को प्रसारित करने में शामिल होते हैं।"
+    },
+    {
+      "type": "h3",
+      "text": "332. मोटर मार्ग: -"
+    },
+    {
+      "type": "p",
+      "text": "सबसे प्रत्यक्ष मोटर मार्ग मस्तिष्क के कॉर्टेक्स से कंकाल की मांसपेशियों तक फैले हुए हैं। अन्य मार्ग कम प्रत्यक्ष हैं और इसमें बेसल गैन्ग्लिया, थैलेमस और सेरिबैलम में सिनैप्स शामिल हैं। मोटर कॉर्टेक्स स्वैच्छिक आंदोलनों को शुरू करने के लिए प्रमुख नियंत्रण क्षेत्र है। मोटर आवेग, जो मोटर कॉर्टेक्स में उत्पन्न होते हैं, अपवाही न्यूरॉन्स को प्रेषित होते हैं जो स्वैच्छिक मांसपेशियों को संक्रमित करते हैं।"
+    }
+  ]
 }
+
+    

@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-12-5",
-    "questions": []
+    "questions": [
+      {
+        "question": "What are the two main layers of the skin?",
+        "options": [
+          "Epidermis and Dermis",
+          "Corneum and Germinative",
+          "Fibrous and Adipose",
+          "Superficial and Deep"
+        ],
+        "correctAnswer": "Epidermis and Dermis"
+      },
+      {
+        "question": "What is the primary function of sweat glands?",
+        "options": [
+          "To produce oil",
+          "To regulate body temperature",
+          "To produce Vitamin D",
+          "To sense pressure"
+        ],
+        "correctAnswer": "To regulate body temperature"
+      },
+      {
+        "question": "Sebaceous glands secrete a fatty substance called:",
+        "options": [
+          "Sweat",
+          "Cerumen",
+          "Sebum",
+          "Keratin"
+        ],
+        "correctAnswer": "Sebum"
+      },
+      {
+        "question": "Which of the following is NOT a function of the skin?",
+        "options": [
+          "Protection",
+          "Excretion",
+          "Regulation of blood sugar",
+          "Sensation (touch, temperature)"
+        ],
+        "correctAnswer": "Regulation of blood sugar"
+      },
+      {
+        "question": "The protein that replaces protoplasm in the dead cells of the epidermis is:",
+        "options": [
+          "Melanin",
+          "Collagen",
+          "Elastin",
+          "Keratin"
+        ],
+        "correctAnswer": "Keratin"
+      }
+    ]
   }
 }
+
+    

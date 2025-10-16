@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-12-3",
-    "questions": []
+    "questions": [
+      {
+        "question": "The receptors for the sense of smell (olfaction) are located in the:",
+        "options": [
+          "Sinuses",
+          "Nasal epithelium",
+          "Tongue",
+          "Lungs"
+        ],
+        "correctAnswer": "Nasal epithelium"
+      },
+      {
+        "question": "What is the function of the cilia in the mucous membranes of the sinuses?",
+        "options": [
+          "To detect odors",
+          "To warm the air",
+          "To move mucous and trapped particles",
+          "To produce mucous"
+        ],
+        "correctAnswer": "To move mucous and trapped particles"
+      },
+      {
+        "question": "Which sinus cavity is located between the eyes?",
+        "options": [
+          "Frontal Sinus",
+          "Maxillary Sinus",
+          "Ethmoid Sinus",
+          "Sphenoid Sinus"
+        ],
+        "correctAnswer": "Ethmoid Sinus"
+      },
+      {
+        "question": "What are the molecules that float into our nose and stimulate receptors called?",
+        "options": [
+          "Odorants",
+          "Receptors",
+          "Cilia",
+          "Mucous"
+        ],
+        "correctAnswer": "Odorants"
+      },
+      {
+        "question": "The trigeminal nerve provides sensations for all of the following EXCEPT:",
+        "options": [
+          "Touch",
+          "Pain",
+          "Smell",
+          "Temperature"
+        ],
+        "correctAnswer": "Smell"
+      }
+    ]
   }
 }
+
+    

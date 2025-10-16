@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-12-4",
-    "questions": []
+    "questions": [
+      {
+        "question": "What are the tiny bumps on the tongue that contain taste buds called?",
+        "options": [
+          "Microvilli",
+          "Papillae",
+          "Cilia",
+          "Follicles"
+        ],
+        "correctAnswer": "Papillae"
+      },
+      {
+        "question": "Which of the following is NOT one of the four distinct tastes recognized by taste buds?",
+        "options": [
+          "Sweet",
+          "Spicy",
+          "Salty",
+          "Sour"
+        ],
+        "correctAnswer": "Spicy"
+      },
+      {
+        "question": "How does the nose contribute to the sense of taste?",
+        "options": [
+          "By cooling the food",
+          "By adding odour signals",
+          "By producing saliva",
+          "It does not contribute to taste"
+        ],
+        "correctAnswer": "By adding odour signals"
+      },
+      {
+        "question": "Which type of papillae on the tongue does NOT contain taste buds?",
+        "options": [
+          "Filiform",
+          "Fungiform",
+          "Foliate",
+          "Vallate"
+        ],
+        "correctAnswer": "Filiform"
+      },
+      {
+        "question": "The back part of the tongue contains the lingual tonsil, which helps to:",
+        "options": [
+          "Detect bitter tastes",
+          "Push food down the esophagus",
+          "Filter germs and fight infections",
+          "Form sounds for speech"
+        ],
+        "correctAnswer": "Filter germs and fight infections"
+      }
+    ]
   }
 }
+
+    

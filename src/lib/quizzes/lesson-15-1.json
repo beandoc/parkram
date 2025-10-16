@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-15-1",
-    "questions": []
+    "questions": [
+      {
+        "question": "Which category of micro-organisms are obligate parasites requiring living cells for their growth?",
+        "options": [
+          "Protozoa",
+          "Bacteria",
+          "Rickettsia",
+          "Fungi"
+        ],
+        "correctAnswer": "Rickettsia"
+      },
+      {
+        "question": "Round or oval-shaped bacteria are known as:",
+        "options": [
+          "Bacilli",
+          "Cocci",
+          "Vibrios",
+          "Spirochaetes"
+        ],
+        "correctAnswer": "Cocci"
+      },
+      {
+        "question": "What is the primary function of flagella in bacteria?",
+        "options": [
+          "Adhesion",
+          "Reproduction",
+          "Locomotion",
+          "Protection"
+        ],
+        "correctAnswer": "Locomotion"
+      },
+      {
+        "question": "Bacteria that require oxygen for their growth are known as:",
+        "options": [
+          "Anaerobes",
+          "Aerobes",
+          "Facultative anaerobes",
+          "Pathogens"
+        ],
+        "correctAnswer": "Aerobes"
+      },
+      {
+        "question": "What are the highly resistant, dehydrated forms that some bacteria can form to survive extreme conditions?",
+        "options": [
+          "Capsules",
+          "Spores",
+          "Toxins",
+          "Pilli"
+        ],
+        "correctAnswer": "Spores"
+      }
+    ]
   }
 }
+
+    

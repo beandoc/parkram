@@ -1,4 +1,141 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "SPINAL NERVES AND PLEXUS"
+    },
+    {
+      "type": "p",
+      "text": "313. Spinal nerves: -The 31 pairs of spinal nerves are numbered and named according to the region and level of the spinal cord from which they emerge. These are-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "Cervical - 8"
+        },
+        {
+          "type": "li",
+          "text": "Thoracic - 12"
+        },
+        {
+          "type": "li",
+          "text": "Lumbar - 5"
+        },
+        {
+          "type": "li",
+          "text": "Sacral - 5"
+        },
+        {
+          "type": "li",
+          "text": "Coccygeal - 1"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "314. After passing through intervertebral foramen, a spinal nerve is divided into several branches. These are known as rami. The dorsal ramus serves the deep muscles and skin of the dorsal surface of the trunk. The ventral ramus serves the muscles and structures of the upper and the lower extremities and the lateral and ventral trunk."
+    },
+    {
+      "type": "h3",
+      "text": "315. Plexus: -"
+    },
+    {
+      "type": "p",
+      "text": "The ventral rami of spinal nerves except T2-T12, form network of the nerves on both right and left side of the body by joining with varying number of fibres of adjacent nerves. These are called plexus. From plexus emerge the nerves, which generally bear the name of the region they serve, and the course they take. The principle plexus are-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>Cervical plexus:</b> - Formed by the first four cervical and part of the fifth cervical nerve. It supplies the skin and muscles of the head, neck and upper part of the shoulders."
+        },
+        {
+          "type": "li",
+          "text": "<b>Brachial plexus:</b>- Spinal nerves C5-C8 and T1 form the brachial plexus. It supplies entire nerve supply of the shoulder and upper limb."
+        },
+        {
+          "type": "li",
+          "text": "<b>Lumbar plexus:</b> - Formed by L1-L4 spinal nerves. It supplies the anterolateral abdominal wall, external genitals and part of the lower extremity."
+        },
+        {
+          "type": "li",
+          "text": "<b>Sacral plexus:</b>- Spinal nerve L4-L5 and S1-S4 form the sacral plexus. It supplies the buttocks, perineum, and lower extremities."
+        }
+      ]
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "रीढ़ की नसें और जाल"
+    },
+    {
+      "type": "p",
+      "text": "313. रीढ़ की नसें: - 31 जोड़ी रीढ़ की नसों को उस क्षेत्र और स्तर के अनुसार क्रमांकित और नामित किया जाता है जहां से वे निकलती हैं। ये हैं-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "ग्रीवा - 8"
+        },
+        {
+          "type": "li",
+          "text": "वक्ष - 12"
+        },
+        {
+          "type": "li",
+          "text": "काठ - 5"
+        },
+        {
+          "type": "li",
+          "text": "त्रिक - 5"
+        },
+        {
+          "type": "li",
+          "text": "कोक्सीक्स - 1"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "314. इंटरवर्टेब्रल फोरामेन से गुजरने के बाद, एक रीढ़ की हड्डी कई शाखाओं में विभाजित हो जाती है। इन्हें रमी के रूप में जाना जाता है। पृष्ठीय रमस धड़ की पृष्ठीय सतह की गहरी मांसपेशियों और त्वचा की सेवा करता है। उदर रमस ऊपरी और निचले छोरों और पार्श्व और उदर धड़ की मांसपेशियों और संरचनाओं की सेवा करता है।"
+    },
+    {
+      "type": "h3",
+      "text": "315. जाल: -"
+    },
+    {
+      "type": "p",
+      "text": "T2-T12 को छोड़कर रीढ़ की नसों के उदर रमी, आसन्न नसों के तंतुओं की अलग-अलग संख्या के साथ जुड़कर शरीर के दाएं और बाएं दोनों तरफ नसों का नेटवर्क बनाते हैं। इन्हें जाल कहा जाता है। जाल से नसें निकलती हैं, जो आम तौर पर उस क्षेत्र का नाम रखती हैं जिसकी वे सेवा करती हैं, और वे जो मार्ग अपनाती हैं। सिद्धांत जाल हैं-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>ग्रीवा जाल:</b> - पहली चार ग्रीवा और पांचवीं ग्रीवा तंत्रिका के हिस्से द्वारा निर्मित। यह सिर, गर्दन और कंधों के ऊपरी हिस्से की त्वचा और मांसपेशियों को आपूर्ति करता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>ब्रेकियल जाल:</b>- रीढ़ की हड्डी की नसें C5-C8 और T1 ब्रेकियल जाल बनाती हैं। यह कंधे और ऊपरी अंग की पूरी तंत्रिका आपूर्ति की आपूर्ति करता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>काठ का जाल:</b> - L1-L4 रीढ़ की हड्डी की नसों द्वारा निर्मित। यह एंटेरोलेटरल पेट की दीवार, बाहरी जननांगों और निचले छोर के हिस्से की आपूर्ति करता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>त्रिक जाल:</b>- रीढ़ की हड्डी की नस L4-L5 और S1-S4 त्रिक जाल बनाती है। यह नितंबों, पेरिनेम और निचले छोरों की आपूर्ति करता है।"
+        }
+      ]
+    }
+  ]
 }
+
+    

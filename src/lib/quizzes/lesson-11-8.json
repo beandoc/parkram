@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-11-8",
-    "questions": []
+    "questions": [
+      {
+        "question": "What is the state of a nerve cell membrane at rest called?",
+        "options": [
+          "Action potential",
+          "Depolarized",
+          "Resting membrane potential",
+          "Refractory period"
+        ],
+        "correctAnswer": "Resting membrane potential"
+      },
+      {
+        "question": "During the initiation of a nerve impulse, which ion floods into the neuron?",
+        "options": [
+          "Potassium (K+)",
+          "Calcium (Ca2+)",
+          "Chloride (Cl-)",
+          "Sodium (Na+)"
+        ],
+        "correctAnswer": "Sodium (Na+)"
+      },
+      {
+        "question": "What is the period following depolarization during which a neuron cannot be restimulated?",
+        "options": [
+          "Resting period",
+          "Action period",
+          "Refractory period",
+          "Synaptic period"
+        ],
+        "correctAnswer": "Refractory period"
+      },
+      {
+        "question": "In myelinated neurons, the nerve impulse appears to leap from one node to the next. What is this process called?",
+        "options": [
+          "Continuous conduction",
+          "Synaptic transmission",
+          "Saltatory conduction",
+          "Polarized conduction"
+        ],
+        "correctAnswer": "Saltatory conduction"
+      },
+      {
+        "question": "Where is the major control region for initiating voluntary movements located?",
+        "options": [
+          "Cerebellum",
+          "Motor cortex",
+          "Brain stem",
+          "Thalamus"
+        ],
+        "correctAnswer": "Motor cortex"
+      }
+    ]
   }
 }
+
+    

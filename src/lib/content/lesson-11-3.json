@@ -1,4 +1,107 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "THE SPINAL CORD"
+    },
+    {
+      "type": "p",
+      "text": "308. The Spinal Cord: - It is long cylindrical continuation of brain stem into the neural canal of the vertebral column. It extends from brain stem to first lumbar vertebrae. It is protected by the vertebral column, CSF and meninges. The spinal cord contains enlargements that serve as point of origin for nerves to the extremities. It is divided partially into right and left side by the anterior median fissure and posterior median sulcus. In the centre of the spinal cord is the spinal canal. In a cross section the grey matter of the spinal cord is arranged in the shape of H and is surrounded by the white matter."
+    },
+    {
+      "type": "h3",
+      "text": "309. Functions of spinal cord:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "It conveys nerve impulses from periphery to the brain and from brain to periphery."
+        },
+        {
+          "type": "li",
+          "text": "It helps in reflex actions"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "310. Reflex Arc: -"
+    },
+    {
+      "type": "p",
+      "text": "The route followed by a series of nerve impulses from their origin in the dendrites or cell body of a neuron in one part of the body to their arrival elsewhere in the body is called a pathway. The simplest kind of pathway is known as a reflex arc. Its components are receptors, sensory neurons, integrating centre, motor neuron and effecter organ or tissues. There are different kinds of reflex arcs"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig65-1/600/400",
+      "alt": "Reflex Arc",
+      "width": 600,
+      "height": 400,
+      "hint": "reflex arc diagram"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig65-2/600/400",
+      "alt": "Spinal Cord Cross-section",
+      "width": 600,
+      "height": 400,
+      "hint": "spinal cord anatomy"
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "रीढ़ की हड्डी"
+    },
+    {
+      "type": "p",
+      "text": "308. रीढ़ की हड्डी: - यह कशेरुका स्तंभ के तंत्रिका नहर में मस्तिष्क स्तंभ का लंबा बेलनाकार विस्तार है। यह मस्तिष्क स्तंभ से पहली काठ कशेरुका तक फैली हुई है। यह कशेरुका स्तंभ, सीएसएफ और मेनिन्जेस द्वारा संरक्षित है। रीढ़ की हड्डी में विस्तार होते हैं जो छोरों तक नसों के लिए उत्पत्ति के बिंदु के रूप में काम करते हैं। यह पूर्वकाल मध्य विदर और पश्च मध्य सल्कस द्वारा आंशिक रूप से दाएं और बाएं तरफ विभाजित है। रीढ़ की हड्डी के केंद्र में रीढ़ की हड्डी की नहर है। एक क्रॉस सेक्शन में रीढ़ की हड्डी का ग्रे पदार्थ एच के आकार में व्यवस्थित होता है और सफेद पदार्थ से घिरा होता है।"
+    },
+    {
+      "type": "h3",
+      "text": "309. रीढ़ की हड्डी के कार्य:-"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "यह परिधि से मस्तिष्क तक और मस्तिष्क से परिधि तक तंत्रिका आवेगों को पहुंचाता है।"
+        },
+        {
+          "type": "li",
+          "text": "यह प्रतिवर्त क्रियाओं में मदद करता है"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "310. प्रतिवर्त चाप: -"
+    },
+    {
+      "type": "p",
+      "text": "शरीर के एक हिस्से में एक न्यूरॉन के डेन्ड्राइट या कोशिका शरीर में उनकी उत्पत्ति से शरीर में कहीं और उनके आगमन तक तंत्रिका आवेगों की एक श्रृंखला द्वारा अपनाए गए मार्ग को एक मार्ग कहा जाता है। सबसे सरल प्रकार का मार्ग एक प्रतिवर्त चाप के रूप में जाना जाता है। इसके घटक रिसेप्टर्स, संवेदी न्यूरॉन्स, एकीकृत केंद्र, मोटर न्यूरॉन और प्रभावकारी अंग या ऊतक हैं। विभिन्न प्रकार के प्रतिवर्त चाप होते हैं"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig65-1/600/400",
+      "alt": "Reflex Arc",
+      "width": 600,
+      "height": 400,
+      "hint": "reflex arc diagram"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig65-2/600/400",
+      "alt": "Spinal Cord Cross-section",
+      "width": 600,
+      "height": 400,
+      "hint": "spinal cord anatomy"
+    }
+  ]
 }
+
+    

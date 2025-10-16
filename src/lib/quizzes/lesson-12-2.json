@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-12-2",
-    "questions": []
+    "questions": [
+      {
+        "question": "Which part of the ear collects and directs sound waves into the external auditory canal?",
+        "options": [
+          "Tympanic membrane",
+          "Cochlea",
+          "Pinna",
+          "Ossicles"
+        ],
+        "correctAnswer": "Pinna"
+      },
+      {
+        "question": "What is the common name for the tympanic membrane?",
+        "options": [
+          "Anvil",
+          "Eardrum",
+          "Stirrup",
+          "Hammer"
+        ],
+        "correctAnswer": "Eardrum"
+      },
+      {
+        "question": "The three small bones in the middle ear are collectively called:",
+        "options": [
+          "Labyrinths",
+          "Ossicles",
+          "Canals",
+          "Vestibules"
+        ],
+        "correctAnswer": "Ossicles"
+      },
+      {
+        "question": "Which part of the inner ear contains the receptors for hearing (organ of Corti)?",
+        "options": [
+          "Vestibule",
+          "Semicircular canals",
+          "Cochlea",
+          "Eustachian tube"
+        ],
+        "correctAnswer": "Cochlea"
+      },
+      {
+        "question": "The semicircular canals are primarily associated with which sense?",
+        "options": [
+          "Hearing",
+          "Taste",
+          "Smell",
+          "Equilibrium (balance)"
+        ],
+        "correctAnswer": "Equilibrium (balance)"
+      }
+    ]
   }
 }
+
+    

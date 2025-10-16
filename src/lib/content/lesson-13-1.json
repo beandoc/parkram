@@ -1,4 +1,123 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "MALE REPRODUCTIVE SYSTEM"
+    },
+    {
+      "type": "p",
+      "text": "370. The power of reproduction is one of the essential characteristics of life. It is illustrated in its primitive form in the action of the single celled amoeba in dividing into two. Reproduction of the species in man and the higher animal is a complicated process involving the existence of two sexes, both of which play their part in the formation of a new individual. The reproductive organs of the male and female differ in anatomical structure and arrangement, each being adapted to the functional activities they require to perform. The function of the male organ is to form spermatozoa or sperms and implant them within the female so that they can meet the ova. The female organs are adapted to form ova or eggs, which if fertilized by spermatozoa, remains in the cavity of uterus. Here an embryo or foetus is formed and is retained until it is capable of separation and independent existence."
+    },
+    {
+      "type": "p",
+      "text": "371. Male Reproductive System: - It consists of following organs"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>Testes:</b> -Testes are the essential male sex organs. They are two in number. These are situated in the pouch of the skin called scrotum outside the inguinal region. They are oval in shape. Testes produce spermatozoa (germ cells) and a hormone, which is called testosterone. The testes normally start functioning at the age of puberty. Testosterones are essential for development of secondary sex characters, development of sex organs and maturation of sperms."
+        },
+        {
+          "type": "li",
+          "text": "<b>Epididymis:</b> - It is a long narrow body lying on posterior surface of the testes. It conveys the reproductive fluid from testes to seminal ducts."
+        },
+        {
+          "type": "li",
+          "text": "<b>Vas deferens:</b> - It stores sperm and propels them towards urethra during ejaculation. Cutting the vas deferens to prevent fertilization is known as vasectomy."
+        },
+        {
+          "type": "li",
+          "text": "<b>Seminal Ducts:</b> -They are two in number. Each duct starts from epididymis, and ascends upward and enters the pelvic cavity where it ends into the corresponding seminal vesicle."
+        },
+        {
+          "type": "li",
+          "text": "<b>Seminal vesicles:</b> -They are two small pouches situated between the bladder and rectum. The seminal duct ends into them and ejaculatory ducts start from them."
+        },
+        {
+          "type": "li",
+          "text": "<b>Ejaculatory ducts:</b> -They are two small ducts, which connect seminal vesicles to urethra. These ducts pass through the prostate gland."
+        },
+        {
+          "type": "li",
+          "text": "<b>Penis:</b> - It is an elongated organ made of erectile tissue. It consists of urethra. At its end there is a slight enlargement known as the glans penis. The glans is covered by retractable skin called prepuce."
+        },
+        {
+          "type": "li",
+          "text": "<b>Prostate gland:</b> -This gland is situated just below the lower end of bladder around the first part of male urethra. The secretion of this gland forms a part of seminal fluid."
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig76-1/600/400",
+      "alt": "Male reproductive system",
+      "width": 600,
+      "height": 400,
+      "hint": "male reproductive anatomy"
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "पुरुष प्रजनन प्रणाली"
+    },
+    {
+      "type": "p",
+      "text": "370. प्रजनन की शक्ति जीवन की आवश्यक विशेषताओं में से एक है। यह अपने आदिम रूप में एकल-कोशिका वाले अमीबा की दो में विभाजित होने की क्रिया में चित्रित है। मनुष्य और उच्चतर जानवरों में प्रजातियों का प्रजनन एक जटिल प्रक्रिया है जिसमें दो लिंगों का अस्तित्व शामिल है, जो दोनों एक नए व्यक्ति के निर्माण में अपनी भूमिका निभाते हैं। पुरुष और महिला के प्रजनन अंग शारीरिक संरचना और व्यवस्था में भिन्न होते हैं, प्रत्येक को उन कार्यात्मक गतिविधियों के लिए अनुकूलित किया जाता है जिन्हें उन्हें करने की आवश्यकता होती है। पुरुष अंग का कार्य शुक्राणु या शुक्राणु बनाना और उन्हें महिला के भीतर प्रत्यारोपित करना है ताकि वे डिंब से मिल सकें। मादा अंग डिंब या अंडे बनाने के लिए अनुकूलित होते हैं, जो यदि शुक्राणु द्वारा निषेचित हो जाते हैं, तो गर्भाशय के गुहा में रहते हैं। यहाँ एक भ्रूण या भ्रूण बनता है और तब तक बना रहता है जब तक कि यह अलगाव और स्वतंत्र अस्तित्व में सक्षम न हो जाए।"
+    },
+    {
+      "type": "p",
+      "text": "371. पुरुष प्रजनन प्रणाली: - इसमें निम्नलिखित अंग होते हैं"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>वृषण:</b> - वृषण आवश्यक पुरुष यौन अंग हैं। वे संख्या में दो हैं। ये वंक्षण क्षेत्र के बाहर अंडकोश नामक त्वचा की थैली में स्थित होते हैं। वे आकार में अंडाकार होते हैं। वृषण शुक्राणु (जनन कोशिकाएं) और एक हार्मोन का उत्पादन करते हैं, जिसे टेस्टोस्टेरोन कहा जाता है। वृषण सामान्य रूप से यौवन की उम्र में कार्य करना शुरू कर देते हैं। टेस्टोस्टेरोन द्वितीयक यौन पात्रों के विकास, यौन अंगों के विकास और शुक्राणुओं की परिपक्वता के लिए आवश्यक हैं।"
+        },
+        {
+          "type": "li",
+          "text": "<b>अधिवृषण:</b> - यह एक लंबा संकीर्ण शरीर है जो वृषण की पिछली सतह पर स्थित होता है। यह वृषण से वीर्य नलिकाओं तक प्रजनन द्रव पहुंचाता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>वास डेफेरेंस:</b> - यह शुक्राणु संग्रहीत करता है और स्खलन के दौरान उन्हें मूत्रमार्ग की ओर धकेलता है। निषेचन को रोकने के लिए वास डेफेरेंस को काटना पुरुष नसबंदी के रूप में जाना जाता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>वीर्य नलिकाएं:</b> - वे संख्या में दो हैं। प्रत्येक वाहिनी अधिवृषण से शुरू होती है, और ऊपर की ओर चढ़ती है और श्रोणि गुहा में प्रवेश करती है जहां यह संबंधित वीर्य पुटिका में समाप्त होती है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>वीर्य पुटिका:</b> - वे मूत्राशय और मलाशय के बीच स्थित दो छोटी थैलियां हैं। वीर्य वाहिनी उनमें समाप्त होती है और स्खलन नलिकाएं उनसे शुरू होती हैं।"
+        },
+        {
+          "type": "li",
+          "text": "<b>स्खलन नलिकाएं:</b> - वे दो छोटी नलिकाएं हैं, जो वीर्य पुटिकाओं को मूत्रमार्ग से जोड़ती हैं। ये नलिकाएं प्रोस्टेट ग्रंथि से होकर गुजरती हैं।"
+        },
+        {
+          "type": "li",
+          "text": "<b>शिश्न:</b> - यह स्तंभन ऊतक से बना एक लम्बा अंग है। इसमें मूत्रमार्ग होता है। इसके अंत में एक मामूली वृद्धि होती है जिसे ग्लान्स लिंग के रूप में जाना जाता है। ग्लान्स को वापस लेने योग्य त्वचा से ढका होता है जिसे प्रिप्यूस कहा जाता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>प्रोस्टेट ग्रंथि:</b> - यह ग्रंथि पुरुष मूत्रमार्ग के पहले भाग के चारों ओर मूत्राशय के निचले सिरे के ठीक नीचे स्थित होती है। इस ग्रंथि का स्राव वीर्य द्रव का एक हिस्सा बनाता है।"
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig76-1/600/400",
+      "alt": "Male reproductive system",
+      "width": 600,
+      "height": 400,
+      "hint": "male reproductive anatomy"
+    }
+  ]
 }
+
+    

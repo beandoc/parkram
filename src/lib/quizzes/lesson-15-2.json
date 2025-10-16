@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-15-2",
-    "questions": []
+    "questions": [
+      {
+        "question": "Which of the following is a key characteristic of viruses?",
+        "options": [
+          "They can be grown on artificial media.",
+          "They are obligate intracellular parasites.",
+          "They have both DNA and RNA.",
+          "They are easily treated with antibiotics."
+        ],
+        "correctAnswer": "They are obligate intracellular parasites."
+      },
+      {
+        "question": "The protein coat that surrounds the nucleic acid of a virus is called:",
+        "options": [
+          "Capsomere",
+          "Nucleoprotein",
+          "Capsid",
+          "Cell wall"
+        ],
+        "correctAnswer": "Capsid"
+      },
+      {
+        "question": "Fungi are classified as what type of organism?",
+        "options": [
+          "Prokaryotes",
+          "Autotrophs",
+          "Eukaryotes",
+          "Viruses"
+        ],
+        "correctAnswer": "Eukaryotes"
+      },
+      {
+        "question": "Most fungal cell walls are composed of what substance?",
+        "options": [
+          "Cellulose",
+          "Peptidoglycan",
+          "Chitin",
+          "Lipids"
+        ],
+        "correctAnswer": "Chitin"
+      },
+      {
+        "question": "The food gathering part of a fungus, made of filamentous tubes, is called:",
+        "options": [
+          "Spore",
+          "Yeast",
+          "Mycelium",
+          "Capsid"
+        ],
+        "correctAnswer": "Mycelium"
+      }
+    ]
   }
 }
+
+    

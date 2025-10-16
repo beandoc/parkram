@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-14-1",
-    "questions": []
+    "questions": [
+      {
+        "question": "Who is credited with designing the first single-lens microscope and observing microorganisms?",
+        "options": [
+          "Louis Pasteur",
+          "Robert Koch",
+          "Anthony van Leewenhoek",
+          "Alexander Fleming"
+        ],
+        "correctAnswer": "Anthony van Leewenhoek"
+      },
+      {
+        "question": "Which scientist developed vaccines against diseases like anthrax and rabies?",
+        "options": [
+          "Robert Koch",
+          "Anthony van Leewenhoek",
+          "Louis Pasteur",
+          "Joseph Lister"
+        ],
+        "correctAnswer": "Louis Pasteur"
+      },
+      {
+        "question": "Medical microbiology is the study of which of the following?",
+        "options": [
+          "Only bacteria",
+          "Only viruses",
+          "Large animals",
+          "Micro-organisms like bacteria, viruses, and fungi"
+        ],
+        "correctAnswer": "Micro-organisms like bacteria, viruses, and fungi"
+      },
+      {
+        "question": "What is Zoonosis?",
+        "options": [
+          "A disease affecting only animals",
+          "An infection transmissible from vertebrate animals to man",
+          "A disease caused by poor sanitation",
+          "A type of bacteria"
+        ],
+        "correctAnswer": "An infection transmissible from vertebrate animals to man"
+      },
+      {
+        "question": "Which microscope is mentioned as being used to view viruses?",
+        "options": [
+          "Compound microscope",
+          "Dark field microscope",
+          "Bright field microscope",
+          "Electronic microscope"
+        ],
+        "correctAnswer": "Electronic microscope"
+      }
+    ]
   }
 }
+
+    

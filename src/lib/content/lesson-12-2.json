@@ -1,4 +1,131 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "EAR"
+    },
+    {
+      "type": "p",
+      "text": "345. Ear: - The ear is the organ of hearing. The ear consists of three parts, each with different roles in the mechanism of hearing."
+    },
+    {
+      "type": "p",
+      "text": "346. External ear: - It is the outer part of the ear. It consists of: -"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>Pinna:</b> It is the outer cartilaginous flap, which collects and directs sound waves into the external auditory canal."
+        },
+        {
+          "type": "li",
+          "text": "<b>External auditory canal:</b> - It is a narrow curved canal of about 1” length, which leads inwards from the centre of the pinna. This canal consists of cartilage and Bone."
+        },
+        {
+          "type": "li",
+          "text": "<b>The skin, which lines this canal, has cerumenous (wax) glands.</b> At the inner end of this canal, there is a thin membrane, which separates the external ear from the middle ear. The membrane is called Tympanic membrane or eardrum."
+        },
+        {
+          "type": "li",
+          "text": "<b>Middle ear:</b> -This is a box shaped cavity situated inside the petrous part of temporal bone. The outer wall is formed by tympanic membrane. The surrounding walls are bony. This cavity is in communication with pharynx by a tube called Eustachian tube. Inside the cavity there are three small bones called Ossicles. These are malleus, incus and stapes. The handle of malleus is in touch with tympanic membrane and the stapes is in touch with internal ear through oval window. Stapes is the smallest bone in the body."
+        },
+        {
+          "type": "li",
+          "text": "<b>Internal Ear:</b> -It is situated in the temporal bone and is hollow from inside. It consists of two parts: the bony labyrinth and the membranous labyrinth. A fluid called perilymph occupies the space between the bony labyrinth and membranous labyrinth. Endolymph fills the space inside membranous labyrinth. They are in communication in a place known as vestibule. Inner ear has three components: the vestibule, cochlea and the semicircular canals."
+        },
+        {
+          "type": "li",
+          "text": "<b>Cochlea:</b> -It contains the receptors for hearing (organ of corti) and is associated with hearing."
+        },
+        {
+          "type": "li",
+          "text": "<b>Vestibule:</b> - It is the oval central portion of the bony labyrinth. The membranous labyrinth consists of two sacs called the utricle and the saccule. These are connected to each other by a small duct. Along with semicircular canals, it is responsible for equilibrium."
+        },
+        {
+          "type": "li",
+          "text": "<b>Semicircular canals:</b> - These are three in number placed at right angle to each other in different planes and are associated with equilibrium."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "347. Process of hearing: -Sound waves enter the external auditory canal, strike the tympanic membrane, pass through the Ossicles, set up waves in the perilymph, increase pressure in the Endolymph and stimulate hair on the organ of Corti. From this the nerve impulse is generated. The cochlear branch of VIII cranial nerve is responsible for hearing"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig72-1/600/400",
+      "alt": "Process of hearing",
+      "width": 600,
+      "height": 400,
+      "hint": "ear anatomy hearing"
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "कान"
+    },
+    {
+      "type": "p",
+      "text": "345. कान: - कान सुनने का अंग है। कान के तीन भाग होते हैं, जिनमें से प्रत्येक की सुनने की क्रियाविधि में अलग-अलग भूमिका होती है।"
+    },
+    {
+      "type": "p",
+      "text": "346. बाहरी कान: - यह कान का बाहरी हिस्सा है। इसमें शामिल हैं: -"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "<b>पिन्ना:</b> यह बाहरी कार्टिलाजिनस फ्लैप है, जो ध्वनि तरंगों को इकट्ठा करता है और बाहरी श्रवण नहर में निर्देशित करता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>बाहरी श्रवण नहर:</b> - यह लगभग 1” लंबाई की एक संकीर्ण घुमावदार नहर है, जो पिन्ना के केंद्र से अंदर की ओर जाती है। इस नहर में उपास्थि और हड्डी होती है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>इस नहर को रेखांकित करने वाली त्वचा में सेरुमेनियस (मोम) ग्रंथियां होती हैं।</b> इस नहर के भीतरी सिरे पर एक पतली झिल्ली होती है, जो बाहरी कान को मध्य कान से अलग करती है। इस झिल्ली को टिम्पेनिक झिल्ली या ईयरड्रम कहा जाता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>मध्य कान:</b> - यह टेम्पोरल हड्डी के पेट्रस भाग के अंदर स्थित एक बॉक्स के आकार का गुहा है। बाहरी दीवार टिम्पेनिक झिल्ली द्वारा बनाई गई है। आसपास की दीवारें हड्डीदार हैं। यह गुहा यूस्टेशियन ट्यूब नामक एक ट्यूब द्वारा ग्रसनी के साथ संचार में है। गुहा के अंदर तीन छोटी हड्डियाँ होती हैं जिन्हें ओसिकल्स कहा जाता है। ये हैं मैलियस, इनकस और स्टेप्स। मैलियस का हैंडल टिम्पेनिक झिल्ली के संपर्क में है और स्टेप्स अंडाकार खिड़की के माध्यम से आंतरिक कान के संपर्क में है। स्टेप्स शरीर की सबसे छोटी हड्डी है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>आंतरिक कान:</b> - यह टेम्पोरल हड्डी में स्थित है और अंदर से खोखला है। इसके दो भाग होते हैं: बोनी लेबिरिंथ और झिल्लीदार लेबिरिंथ। पेरीलिम्फ नामक एक तरल पदार्थ बोनी लेबिरिंथ और झिल्लीदार लेबिरिंथ के बीच की जगह घेरता है। एंडोलिम्फ झिल्लीदार लेबिरिंथ के अंदर की जगह को भरता है। वे वेस्टिबुल नामक स्थान पर संचार में हैं। आंतरिक कान के तीन घटक होते हैं: वेस्टिबुल, कोक्लीअ और अर्धवृत्ताकार नहरें।"
+        },
+        {
+          "type": "li",
+          "text": "<b>कोक्लीअ:</b> - इसमें सुनने के लिए रिसेप्टर्स (कोर्टि का अंग) होते हैं और यह सुनने से जुड़ा होता है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>वेस्टिबुल:</b> - यह बोनी लेबिरिंथ का अंडाकार मध्य भाग है। झिल्लीदार लेबिरिंथ में दो थैली होती हैं जिन्हें यूट्रिकल और सैक्यूल कहा जाता है। ये एक छोटी वाहिनी द्वारा एक दूसरे से जुड़े होते हैं। अर्धवृत्ताकार नहरों के साथ, यह संतुलन के लिए जिम्मेदार है।"
+        },
+        {
+          "type": "li",
+          "text": "<b>अर्धवृत्ताकार नहरें:</b> - ये संख्या में तीन हैं जो एक दूसरे के समकोण पर अलग-अलग तलों में रखी गई हैं और संतुलन से जुड़ी हैं।"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "347. सुनने की प्रक्रिया: - ध्वनि तरंगें बाहरी श्रवण नहर में प्रवेश करती हैं, टिम्पेनिक झिल्ली से टकराती हैं, ओसिकल्स से होकर गुजरती हैं, पेरीलिम्फ में तरंगें स्थापित करती हैं, एंडोलिम्फ में दबाव बढ़ाती हैं और कोर्टि के अंग पर बालों को उत्तेजित करती हैं। इससे तंत्रिका आवेग उत्पन्न होता है। VIII कपाल तंत्रिका की कोक्लियर शाखा सुनने के लिए जिम्मेदार है"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig72-1/600/400",
+      "alt": "Process of hearing",
+      "width": 600,
+      "height": 400,
+      "hint": "ear anatomy hearing"
+    }
+  ]
 }
+
+    

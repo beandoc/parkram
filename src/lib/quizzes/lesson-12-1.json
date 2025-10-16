@@ -1,6 +1,60 @@
+
 {
   "default": {
     "lessonId": "lesson-12-1",
-    "questions": []
+    "questions": [
+      {
+        "question": "What is the transparent, nonvascular anterior portion of the eye's fibrous tunic?",
+        "options": [
+          "Sclera",
+          "Retina",
+          "Cornea",
+          "Iris"
+        ],
+        "correctAnswer": "Cornea"
+      },
+      {
+        "question": "The coloured portion of the eyeball that regulates the amount of light entering is the:",
+        "options": [
+          "Pupil",
+          "Lens",
+          "Iris",
+          "Retina"
+        ],
+        "correctAnswer": "Iris"
+      },
+      {
+        "question": "Which part of the retina is responsible for color vision?",
+        "options": [
+          "Rods",
+          "Cones",
+          "Macula",
+          "Optic nerve"
+        ],
+        "correctAnswer": "Cones"
+      },
+      {
+        "question": "What is the function of the lens in the eye?",
+        "options": [
+          "To produce tears",
+          "To focus rays of light on the retina",
+          "To control pupil size",
+          "To provide nutrients to the cornea"
+        ],
+        "correctAnswer": "To focus rays of light on the retina"
+      },
+      {
+        "question": "The jelly-like substance that fills the space between the lens and the retina is called:",
+        "options": [
+          "Aqueous humor",
+          "Vitreous humor",
+          "Plasma",
+          "Cerebrospinal fluid"
+        ],
+        "correctAnswer": "Vitreous humor"
+      }
+    ]
   }
 }
+
+    

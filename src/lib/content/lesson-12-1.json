@@ -1,4 +1,197 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    {
+      "type": "h2",
+      "text": "EYE"
+    },
+    {
+      "type": "p",
+      "text": "333. In human beings, awareness of the world is limited to those forms of energy, physical or chemical to which he has receptors designed to receive and respond (many event in the universe go unnoticed by man because he has no sense organ to receive these senses or responds to them). Each sense organ is designed to receive these and respond to one type of stimulation. The receptors in the body can be divided onto four main groups:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "Exteroceptors"
+        },
+        {
+          "type": "li",
+          "text": "Interoceptors"
+        },
+        {
+          "type": "li",
+          "text": "Proprioceptors"
+        },
+        {
+          "type": "li",
+          "text": "Chemoreceptors"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "334. Exteroceptors: - These receptors are stimulated by events in the external environment and man has five important exteroceptors, which together are termed as the special senses these are: exteroceptors for vision, smell, touch, pain and temperature. Exteroceptors may convey the information of consciousness with awareness of sensation leading to suitable responses planned in the cerebral cortex or they may serve as different pathway for reflex (or involuntary) action with or with out rising to consciousness."
+    },
+    {
+      "type": "p",
+      "text": "335. Interoceptors: -These are in viscera and are stimulated by changes in the internal environment (distension of hollow organs)."
+    },
+    {
+      "type": "p",
+      "text": "336. Proprioceptors: - These receptors are stimulated by changes in the locomotor system of the body. The proprioceptors are in the locomotor system of the body, and these are; Labyrinth- movement and positions of head, Muscles – stretch, Tendons – tension and stretch, Joints – stretch and pressure. The Proprioceptors are therefore concerned with the sense of equilibrium or balance, awareness of position and movement of the body in relation to the earth."
+    },
+    {
+      "type": "p",
+      "text": "337. Chemoreceptors: - These respond to changes in the blood level of various substances like glucose, minerals, hormones and gases."
+    },
+    {
+      "type": "p",
+      "text": "338. Eye: -The eye is the organ of sight. Each eye is a globe or ball about one inch in diameter and is situated in the orbital cavity of the skull where it is supported by a pad of orbital fat and controlled by six external orbital muscles of which 4 are straight muscles i.e. superior, inferior, medial and lateral recti and 2 obliques, superior and inferior oblique. The eyeball has the following three coats from outwards."
+    },
+    {
+      "type": "p",
+      "text": "339. Fibrous Tunic (sclera): - Sclera is outer most tough fibrous coat and it forms the white of the eye. The anterior 1/6th of this coat is nonvascular and transparent and is called the cornea. The cornea acts as a window to admit rays of light to the eyeball. Behind the cornea the sclera gives attachment to muscles of the eyeball. The sclera’s function is to protect the delicate structures of the eye and help to maintain the shape of the eyeball."
+    },
+    {
+      "type": "p",
+      "text": "340. Vascular Tunic (Choroid): - It is the middle layer of the eyeball and contains choroid, ciliary body and iris. Choroid contains large number of blood vessels and pigment. It lines most of the internal surface of the sclera. It provides nutrients to the posterior surface of the eyeball. In the anterior portion, the choroid becomes the ciliary body. It consists of ciliary processes and ciliary muscle. The ciliary muscle is a circular band of smooth muscle, which alters the shape of the lens. The iris is the coloured portion of the eyeball. It is suspended between the cornea and the lens and is attached on its outer surface to the ciliary processes. The hole in the centre of the iris is called pupil. It regulates the amount of light entering the eye."
+    },
+    {
+      "type": "p",
+      "text": "341. Retina: - This is the innermost and the most important layer of the eye and is made up entirely of nervous tissue. In the retina, there are Rods and cones, which are specialized cells for the purpose of vision and it is in them, that the light energy is converted into a nerve impulse. The macula is the most sensitive part of the retina, which is continuous posteriorly with the second cranial nerve, the optic nerve that conveys the nerve impulse to the visual centers in occipital (posterior) part of the brain. There are two types of receptors in the retina:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "Rods: receptors required for black and white vision or dim vision."
+        },
+        {
+          "type": "li",
+          "text": "Cones: receptors required for color vision."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "342. Lens: - The lens lies immediately behind the iris. It is a biconvex transparent structure, which is attached to the ciliary body by the suspensory ligament. The function of the lens is to focus the rays of light on the retina. Its convexity can increase or decrease."
+    },
+    {
+      "type": "p",
+      "text": "343. Chambers of the eye: - The eye has two chambers. The anterior chamber is the chamber between the cornea and the iris. The posterior chamber is between the iris and the lens. The anterior and posterior chambers are filled with clear aqueous humor secreted by the ciliary body. The vitreous space is filled with white body called vitreous humor, which is a jelly like substance that fills the space between the lens and retina. The function of the aqueous humor is to provide nutrition of the structures anterior to the lens including the lens. The function of the vitreous body is to maintain the firmness of the eyeball."
+    },
+    {
+      "type": "p",
+      "text": "344. Vision: - Light rays start from the object and pass through the pupil. Then the rays pass through the lens and transparent fluid of the eye, which makes the rays to focus, on retina. From retina, the information is carried to the visual centers in the occipital lobe by optic nerve. In brain, the information so received is interpreted and then a person sees."
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig71-1/600/400",
+      "alt": "Structure of Eye",
+      "width": 600,
+      "height": 400,
+      "hint": "human eye anatomy"
+    }
+  ],
+  "hi": [
+    {
+      "type": "h2",
+      "text": "आंख"
+    },
+    {
+      "type": "p",
+      "text": "333. मनुष्यों में, दुनिया की जागरूकता ऊर्जा, भौतिक या रासायनिक के उन रूपों तक सीमित है, जिनके लिए उसके पास प्राप्त करने और प्रतिक्रिया करने के लिए डिज़ाइन किए गए रिसेप्टर्स हैं (ब्रह्मांड में कई घटनाएं मनुष्य द्वारा ध्यान नहीं दी जाती हैं क्योंकि उसके पास इन इंद्रियों को प्राप्त करने या उन पर प्रतिक्रिया करने के लिए कोई इंद्रिय अंग नहीं है)। प्रत्येक इंद्रिय अंग को इन्हें प्राप्त करने और एक प्रकार की उत्तेजना पर प्रतिक्रिया करने के लिए डिज़ाइन किया गया है। शरीर में रिसेप्टर्स को चार मुख्य समूहों में विभाजित किया जा सकता है:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "बाह्य ग्राहक"
+        },
+        {
+          "type": "li",
+          "text": "अंतराग्राहक"
+        },
+        {
+          "type": "li",
+          "text": "प्रोप्रियोसेप्टर्स"
+        },
+        {
+          "type": "li",
+          "text": "कीमोरिसेप्टर्स"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "334. बाह्य ग्राहक: - इन रिसेप्टर्स को बाहरी वातावरण की घटनाओं से उत्तेजित किया जाता है और मनुष्य के पास पांच महत्वपूर्ण बाह्य ग्राहक होते हैं, जिन्हें एक साथ विशेष इंद्रियों के रूप में कहा जाता है, ये हैं: दृष्टि, गंध, स्पर्श, दर्द और तापमान के लिए बाह्य ग्राहक। बाह्य ग्राहक चेतना की जानकारी को सेरेब्रल कॉर्टेक्स में नियोजित उपयुक्त प्रतिक्रियाओं के लिए सनसनी की जागरूकता के साथ व्यक्त कर सकते हैं या वे चेतना के प्रति जागृत होने के साथ या बिना प्रतिवर्त (या अनैच्छिक) क्रिया के लिए अलग-अलग मार्ग के रूप में काम कर सकते हैं।"
+    },
+    {
+      "type": "p",
+      "text": "335. अंतराग्राहक: - ये आंत में होते हैं और आंतरिक वातावरण में परिवर्तन (खोखले अंगों का फैलाव) से उत्तेजित होते हैं।"
+    },
+    {
+      "type": "p",
+      "text": "336. प्रोप्रियोसेप्टर्स: - इन रिसेप्टर्स को शरीर की लोकोमोटर प्रणाली में परिवर्तन से उत्तेजित किया जाता है। प्रोप्रियोसेप्टर्स शरीर की लोकोमोटर प्रणाली में होते हैं, और ये हैं; भूलभुलैया- सिर की गति और स्थिति, मांसपेशियां - खिंचाव, टेंडन - तनाव और खिंचाव, जोड़ - खिंचाव और दबाव। इसलिए प्रोप्रियोसेप्टर्स संतुलन या संतुलन की भावना, पृथ्वी के संबंध में शरीर की स्थिति और गति की जागरूकता से संबंधित हैं।"
+    },
+    {
+      "type": "p",
+      "text": "337. कीमोरिसेप्टर्स: - ये ग्लूकोज, खनिज, हार्मोन और गैसों जैसे विभिन्न पदार्थों के रक्त स्तर में परिवर्तन पर प्रतिक्रिया करते हैं।"
+    },
+    {
+      "type": "p",
+      "text": "338. आँख: - आँख दृष्टि का अंग है। प्रत्येक आँख एक इंच व्यास का एक गोला या गेंद है और खोपड़ी के कक्षीय गुहा में स्थित है जहाँ इसे कक्षीय वसा के एक पैड द्वारा समर्थित किया जाता है और छह बाहरी कक्षीय मांसपेशियों द्वारा नियंत्रित किया जाता है जिनमें से 4 सीधी मांसपेशियां हैं अर्थात बेहतर, अवर, औसत दर्जे का और पार्श्व रेक्टी और 2 तिर्यक, बेहतर और अवर तिर्यक। नेत्रगोलक में बाहर से निम्नलिखित तीन परतें होती हैं।"
+    },
+    {
+      "type": "p",
+      "text": "339. रेशेदार ट्यूनिक (श्वेतपटल): - श्वेतपटल सबसे बाहरी सख्त रेशेदार परत है और यह आंख का सफेद भाग बनाती है। इस परत का पूर्वकाल 1/6 भाग गैर-संवहनी और पारदर्शी होता है और इसे कॉर्निया कहा जाता है। कॉर्निया नेत्रगोलक में प्रकाश की किरणों को प्रवेश करने के लिए एक खिड़की के रूप में कार्य करता है। कॉर्निया के पीछे श्वेतपटल नेत्रगोलक की मांसपेशियों को लगाव देता है। श्वेतपटल का कार्य आंख की नाजुक संरचनाओं की रक्षा करना और नेत्रगोलक के आकार को बनाए रखने में मदद करना है।"
+    },
+    {
+      "type": "p",
+      "text": "340. संवहनी ट्यूनिक (कोरॉइड): - यह नेत्रगोलक की मध्य परत है और इसमें कोरॉइड, सिलिअरी बॉडी और आईरिस होते हैं। कोरॉइड में बड़ी संख्या में रक्त वाहिकाएं और वर्णक होते हैं। यह श्वेतपटल की अधिकांश आंतरिक सतह को रेखाबद्ध करता है। यह नेत्रगोलक की पिछली सतह को पोषक तत्व प्रदान करता है। पूर्वकाल भाग में, कोरॉइड सिलिअरी बॉडी बन जाता है। इसमें सिलिअरी प्रक्रियाएं और सिलिअरी मांसपेशी होती है। सिलिअरी मांसपेशी चिकनी मांसपेशियों का एक गोलाकार बैंड है, जो लेंस के आकार को बदलता है। आईरिस नेत्रगोलक का रंगीन हिस्सा है। यह कॉर्निया और लेंस के बीच निलंबित है और इसकी बाहरी सतह पर सिलिअरी प्रक्रियाओं से जुड़ा हुआ है। आईरिस के केंद्र में छेद को पुतली कहा जाता है। यह आंख में प्रवेश करने वाले प्रकाश की मात्रा को नियंत्रित करता है।"
+    },
+    {
+      "type": "p",
+      "text": "341. रेटिना: - यह आंख की सबसे भीतरी और सबसे महत्वपूर्ण परत है और यह पूरी तरह से तंत्रिका ऊतक से बनी होती है। रेटिना में, छड़ें और शंकु होते हैं, जो दृष्टि के उद्देश्य के लिए विशेष कोशिकाएं हैं और यह उनमें है, कि प्रकाश ऊर्जा को एक तंत्रिका आवेग में परिवर्तित किया जाता है। मैक्युला रेटिना का सबसे संवेदनशील हिस्सा है, जो दूसरी कपाल तंत्रिका के साथ पीछे की ओर निरंतर है, ऑप्टिक तंत्रिका जो तंत्रिका आवेग को मस्तिष्क के पश्चकपाल (पीछे) भाग में दृश्य केंद्रों तक पहुंचाती है। रेटिना में दो प्रकार के रिसेप्टर्स होते हैं:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        {
+          "type": "li",
+          "text": "छड़ें: काले और सफेद दृष्टि या मंद दृष्टि के लिए आवश्यक रिसेप्टर्स।"
+        },
+        {
+          "type": "li",
+          "text": "शंकु: रंग दृष्टि के लिए आवश्यक रिसेप्टर्स।"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "342. लेंस: - लेंस आईरिस के ठीक पीछे स्थित होता है। यह एक उभयलिंगी पारदर्शी संरचना है, जो सस्पेंसरी लिगामेंट द्वारा सिलिअरी बॉडी से जुड़ी होती है। लेंस का कार्य रेटिना पर प्रकाश की किरणों को केंद्रित करना है। इसकी उत्तलता बढ़ या घट सकती है।"
+    },
+    {
+      "type": "p",
+      "text": "343. आंख के कक्ष: - आंख में दो कक्ष होते हैं। पूर्वकाल कक्ष कॉर्निया और आईरिस के बीच का कक्ष है। पश्च कक्ष आईरिस और लेंस के बीच है। पूर्वकाल और पश्च कक्ष सिलिअरी बॉडी द्वारा स्रावित स्पष्ट जलीय हास्य से भरे होते हैं। कांच का स्थान सफेद शरीर से भरा होता है जिसे कांच का हास्य कहा जाता है, जो एक जेली जैसा पदार्थ है जो लेंस और रेटिना के बीच की जगह को भरता है। जलीय हास्य का कार्य लेंस सहित लेंस के पूर्वकाल की संरचनाओं को पोषण प्रदान करना है। कांच के शरीर का कार्य नेत्रगोलक की दृढ़ता को बनाए रखना है।"
+    },
+    {
+      "type": "p",
+      "text": "344. दृष्टि: - प्रकाश किरणें वस्तु से शुरू होती हैं और पुतली से होकर गुजरती हैं। फिर किरणें आंख के लेंस और पारदर्शी तरल पदार्थ से होकर गुजरती हैं, जिससे किरणें रेटिना पर केंद्रित हो जाती हैं। रेटिना से, जानकारी ऑप्टिक तंत्रिका द्वारा पश्चकपाल लोब में दृश्य केंद्रों तक ले जाई जाती है। मस्तिष्क में, प्राप्त जानकारी की व्याख्या की जाती है और फिर एक व्यक्ति देखता है।"
+    },
+    {
+      "type": "img",
+      "src": "https://picsum.photos/seed/fig71-1/600/400",
+      "alt": "Structure of Eye",
+      "width": 600,
+      "height": 400,
+      "hint": "human eye anatomy"
+    }
+  ]
 }
+
+    
