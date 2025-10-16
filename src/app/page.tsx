@@ -23,15 +23,7 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import {
-  ChartContainer,
-  ChartTooltip,
-  ChartTooltipContent,
-  ChartLegend,
-  ChartLegendContent,
-} from "@/components/ui/chart";
 import { Progress } from "@/components/ui/progress";
-import { Separator } from "@/components/ui/separator";
 import {
   Sidebar,
   SidebarContent,
@@ -42,14 +34,10 @@ import {
   SidebarMenuButton,
   SidebarProvider,
   SidebarTrigger,
-  useSidebar,
 } from "@/components/ui/sidebar";
 import {
   BookOpen,
-  ChevronDown,
   ChevronRight,
-  ClipboardCheck,
-  LayoutDashboard,
   Settings,
   Target,
   FileText,
@@ -57,19 +45,14 @@ import {
   BrainCircuit,
   LogOut,
   HelpCircle,
+  ClipboardCheck,
+  LayoutDashboard,
 } from "lucide-react";
-import { Bar, BarChart, CartesianGrid, XAxis, YAxis } from "recharts";
 import { modules, user, userProgress } from "@/lib/data";
 import { Icons } from "@/components/icons";
 import AiRecommendations from "@/components/ai-recommendations";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-
-const chartConfig = {
-  score: {
-    label: "Score",
-    color: "hsl(var(--primary))",
-  },
-};
+import PerformanceChart from "@/components/performance-chart";
 
 const avatar = PlaceHolderImages.find((img) => img.id === "user-avatar");
 
@@ -77,22 +60,17 @@ export default function DashboardPage() {
   const completedLessons = Object.values(userProgress.completion).filter(
     (c) => c
   ).length;
-  const totalLessons = Object.keys(userProgress.completion).length;
-  const completionPercentage = Math.round(
-    (completedLessons / totalLessons) * 100
-  );
+  const totalLessons = modules.reduce((acc, m) => acc + m.lessons.length, 0);
+  const completionPercentage =
+    totalLessons > 0
+      ? Math.round((completedLessons / totalLessons) * 100)
+      : 0;
 
   const quizScores = Object.values(userProgress.quizScores);
-  const averageScore = Math.round(
-    quizScores.reduce((a, b) => a + b, 0) / quizScores.length
-  );
-
-  const chartData = modules.map((module) => ({
-    name: module.title.split(" ")[0],
-    score:
-      userProgress.quizScores[module.lessons[0]?.id] ||
-      Math.floor(Math.random() * 40) + 40,
-  }));
+  const averageScore =
+    quizScores.length > 0
+      ? Math.round(quizScores.reduce((a, b) => a + b, 0) / quizScores.length)
+      : 0;
 
   return (
     <SidebarProvider>
@@ -260,49 +238,7 @@ export default function DashboardPage() {
               </Card>
             </div>
             <div className="grid gap-4 md:gap-8 lg:grid-cols-2 xl:grid-cols-3">
-              <Card className="xl:col-span-2">
-                <CardHeader>
-                  <CardTitle className="font-headline">
-                    Performance by Module
-                  </CardTitle>
-                  <CardDescription>
-                    Your recent quiz scores for each module.
-                  </CardDescription>
-                </CardHeader>
-                <CardContent className="pl-2">
-                  <ChartContainer
-                    config={chartConfig}
-                    className="min-h-[250px] w-full"
-                  >
-                    <BarChart accessibilityLayer data={chartData}>
-                      <CartesianGrid vertical={false} />
-                      <XAxis
-                        dataKey="name"
-                        tickLine={false}
-                        tickMargin={10}
-                        axisLine={false}
-                        tickFormatter={(value) => value.slice(0, 3)}
-                      />
-                      <YAxis
-                        tickLine={false}
-                        axisLine={false}
-                        tickMargin={10}
-                        domain={[0, 100]}
-                      />
-                      <ChartTooltip
-                        content={<ChartTooltipContent />}
-                        cursor={false}
-                      />
-                      <ChartLegend content={<ChartLegendContent />} />
-                      <Bar
-                        dataKey="score"
-                        fill="var(--color-score)"
-                        radius={4}
-                      />
-                    </BarChart>
-                  </ChartContainer>
-                </CardContent>
-              </Card>
+              <PerformanceChart />
               <AiRecommendations />
             </div>
             <Card>
