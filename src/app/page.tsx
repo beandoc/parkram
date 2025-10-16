@@ -31,8 +31,7 @@ import {
 } from "lucide-react";
 import { modules, userProgress, user } from "@/lib/data";
 import PerformanceChart from "@/components/performance-chart";
-import StudyRecommendations from "@/components/study-recommendations";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import StudyFocus from "@/components/study-recommendations";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const avatar = PlaceHolderImages.find((img) => img.id === "user-avatar");
@@ -60,7 +59,7 @@ export default function DashboardPage() {
   return (
     <>
       <div className="mb-6">
-        <h1 className="text-3xl font-bold font-headline">Welcome back, {user.name.split(' ')[1]}!</h1>
+        <h1 className="text-3xl font-bold font-headline">Welcome back, {user.name.split(' ')[0]}!</h1>
         <p className="text-muted-foreground mt-1">Let's continue your learning journey.</p>
       </div>
 
@@ -136,7 +135,7 @@ export default function DashboardPage() {
       </div>
       <div className="grid gap-4 md:gap-8 lg:grid-cols-2 xl:grid-cols-3">
         <PerformanceChart />
-        <StudyRecommendations />
+        <StudyFocus />
       </div>
       <Card>
         <CardHeader>

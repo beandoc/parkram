@@ -456,6 +456,29 @@ export const modules: Module[] = [
         { id: 'lesson-27-17', title: 'Recording of TPR', type: 'text', duration: 10 },
         { id: 'lesson-27-18', title: 'Blood Pressure', type: 'text', duration: 10 },
     ]
+  },
+  {
+    id: 'module-28',
+    title: 'Nutrition and Dietetics (Vol. 2)',
+    description: 'Learn about the principles of nutrition and dietetics.',
+    lessons: [
+        { id: 'lesson-28-1', title: 'Calories and BMR', type: 'text', duration: 15 },
+        { id: 'lesson-28-2', title: 'Caloric Requirements', type: 'text', duration: 15 },
+        { id: 'lesson-28-3', title: 'Hospital Diets', type: 'text', duration: 15 },
+        { id: 'lesson-28-4', title: 'Therapeutic Diet', type: 'text', duration: 15 },
+        { id: 'lesson-28-5', title: 'Nutritional Diseases', type: 'text', duration: 15 },
+    ]
+  },
+  {
+    id: 'module-29',
+    title: 'Equipment Management (Vol. 2)',
+    description: 'Learn about the management of hospital equipment.',
+    lessons: [
+        { id: 'lesson-29-1', title: 'Introduction to Equipment Management', type: 'text', duration: 15 },
+        { id: 'lesson-29-2', title: 'Pulse Oximeter', type: 'text', duration: 15 },
+        { id: 'lesson-29-3', title: 'Nebulizer', type: 'text', duration: 15 },
+        { id: 'lesson-29-4', title: 'Glucometer', type: 'text', duration: 15 },
+    ]
   }
 ];
 

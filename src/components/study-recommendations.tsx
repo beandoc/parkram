@@ -1,131 +1,118 @@
 'use client';
 
-import { useState } from 'react';
-import { generatePersonalizedStudyRecommendations } from '@/ai/flows/generate-personalized-study-recommendations';
-import type { GeneratePersonalizedStudyRecommendationsOutput } from '@/ai/flows/generate-personalized-study-recommendations.schema';
+import { useMemo } from 'react';
+import Link from 'next/link';
 import { modules, userProgress } from '@/lib/data';
 import { Button } from '@/components/ui/button';
 import {
   Card,
   CardContent,
   CardDescription,
-  CardFooter,
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
-import { Lightbulb, Loader2, Sparkles } from 'lucide-react';
-import { Separator } from './ui/separator';
+import { Lightbulb, BookCheck } from 'lucide-react';
+import { Badge } from './ui/badge';
 
-export default function StudyRecommendations() {
-  const [loading, setLoading] = useState(false);
-  const [recommendations, setRecommendations] =
-    useState<GeneratePersonalizedStudyRecommendationsOutput | null>(null);
+export default function StudyFocus() {
+  const recommendations = useMemo(() => {
+    const recommendedModules = new Set<string>();
+    const reasons: { [key: string]: string } = {};
 
-  const handleGenerate = async () => {
-    setLoading(true);
-    setRecommendations(null);
-
-    const allModuleNames = modules.map((m) => m.title);
-    const quizScoresWithModuleTitle = Object.fromEntries(
-      Object.entries(userProgress.quizScores).map(([lessonId, score]) => {
-        const module = modules.find((m) => m.lessons.some((l) => l.id === lessonId));
-        return [module ? module.title : 'Unknown Module', score];
-      })
-    );
-    const moduleCompletionWithModuleTitle = Object.fromEntries(
-      modules.map((module) => [
-        module.title,
-        module.lessons.every((l) => userProgress.completion[l.id]),
-      ])
-    );
-
-    try {
-      const result = await generatePersonalizedStudyRecommendations({
-        quizScores: quizScoresWithModuleTitle,
-        moduleCompletion: moduleCompletionWithModuleTitle,
-        allModules: allModuleNames,
-      });
-      setRecommendations(result);
-    } catch (error) {
-      console.error('Failed to generate recommendations:', error);
-      // You could add a state to show an error message to the user
-    } finally {
-      setLoading(false);
+    // 1. Find modules with low quiz scores (< 70)
+    for (const lessonId in userProgress.quizScores) {
+      if (userProgress.quizScores[lessonId] < 70) {
+        const module = modules.find((m) =>
+          m.lessons.some((l) => l.id === lessonId)
+        );
+        if (module && !recommendedModules.has(module.title)) {
+          recommendedModules.add(module.title);
+          reasons[module.title] = `You scored below 70% on a quiz in this module.`;
+        }
+      }
     }
-  };
+
+    // 2. Find modules that are started but not completed
+    for (const module of modules) {
+      if (recommendedModules.size >= 3) break;
+
+      const lessons = module.lessons;
+      const completedLessons = lessons.filter(
+        (l) => userProgress.completion[l.id]
+      ).length;
+      const isStarted = completedLessons > 0;
+      const isCompleted = completedLessons === lessons.length;
+
+      if (isStarted && !isCompleted && !recommendedModules.has(module.title)) {
+        recommendedModules.add(module.title);
+        reasons[module.title] = `You've started this module but haven't completed it yet.`;
+      }
+    }
+    
+    // 3. If still not enough recommendations, suggest next unstarted modules
+    if (recommendedModules.size < 3) {
+        for (const module of modules) {
+            if (recommendedModules.size >= 3) break;
+            const isStarted = module.lessons.some(l => userProgress.completion[l.id]);
+            if (!isStarted && !recommendedModules.has(module.title)) {
+                recommendedModules.add(module.title);
+                reasons[module.title] = `This is a great place to start a new topic.`;
+            }
+        }
+    }
+
+    return Array.from(recommendedModules)
+      .slice(0, 3)
+      .map((title) => ({
+        title,
+        reason: reasons[title],
+        moduleId: modules.find(m => m.title === title)!.id,
+      }));
+  }, []);
+
+  if (recommendations.length === 0) {
+    return (
+        <Card className="h-full flex flex-col">
+            <CardHeader>
+                <CardTitle className="font-headline flex items-center gap-2">
+                <BookCheck className="h-5 w-5 text-primary" />
+                All Caught Up!
+                </CardTitle>
+                <CardDescription>
+                You've made great progress.
+                </CardDescription>
+            </CardHeader>
+            <CardContent className="flex-grow flex flex-col items-center justify-center text-center">
+                <p className="text-muted-foreground">
+                    You have no specific recommendations right now. Feel free to explore any module you'd like to review or start.
+                </p>
+            </CardContent>
+        </Card>
+    );
+  }
 
   return (
     <Card className="h-full flex flex-col">
       <CardHeader>
         <CardTitle className="font-headline flex items-center gap-2">
-          <Sparkles className="h-5 w-5 text-primary" />
-          AI Study Advisor
+          <Lightbulb className="h-5 w-5 text-primary" />
+          Your Study Focus
         </CardTitle>
         <CardDescription>
-          Get personalized recommendations on what to study next based on your
-          performance.
+          Here are some recommended areas to focus on next based on your progress.
         </CardDescription>
       </CardHeader>
-      <CardContent className="flex-grow">
-        {loading ? (
-          <div className="flex flex-col items-center justify-center h-full text-muted-foreground">
-            <Loader2 className="h-8 w-8 animate-spin mb-4" />
-            <p className="font-semibold">Analyzing your progress...</p>
-            <p className="text-sm">This may take a moment.</p>
+      <CardContent className="flex-grow space-y-4">
+        {recommendations.map((rec, index) => (
+          <div key={index} className="p-3 bg-muted/50 rounded-lg">
+            <h4 className="font-semibold font-headline text-base">{rec.title}</h4>
+            <p className="text-sm text-muted-foreground mt-1">{rec.reason}</p>
+             <Button size="sm" variant="link" asChild className="p-0 h-auto mt-2">
+                <Link href={`#${rec.moduleId}`}>Jump to Module</Link>
+            </Button>
           </div>
-        ) : recommendations ? (
-          <div className="space-y-4">
-            <div>
-              <h4 className="font-semibold font-headline text-sm">
-                Recommended Modules
-              </h4>
-              <ul className="mt-2 space-y-2">
-                {recommendations.recommendedModules.map((module, index) => (
-                  <li key={index} className="flex items-start gap-3">
-                    <div className="mt-1 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-primary-foreground text-xs font-bold">
-                      {index + 1}
-                    </div>
-                    <span className="flex-1">{module}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <Separator />
-            <div>
-              <h4 className="font-semibold font-headline text-sm">Reasoning</h4>
-              <p className="mt-2 text-sm text-muted-foreground">
-                {recommendations.explanation}
-              </p>
-            </div>
-          </div>
-        ) : (
-          <div className="flex flex-col items-center justify-center h-full text-center text-muted-foreground p-4 bg-muted/50 rounded-lg">
-            <Lightbulb className="h-10 w-10 mb-4" />
-            <p className="font-semibold">Ready for some guidance?</p>
-            <p className="text-sm mt-1">
-              Click the button below to let our AI find the best areas for you
-              to focus on.
-            </p>
-          </div>
-        )}
+        ))}
       </CardContent>
-      <CardFooter>
-        <Button onClick={handleGenerate} disabled={loading} className="w-full">
-          {loading ? (
-            <>
-              <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-              Generating...
-            </>
-          ) : (
-            <>
-              <Sparkles className="mr-2 h-4 w-4" />
-              {recommendations
-                ? 'Generate New Recommendations'
-                : 'Get Recommendations'}
-            </>
-          )}
-        </Button>
-      </CardFooter>
     </Card>
   );
 }
