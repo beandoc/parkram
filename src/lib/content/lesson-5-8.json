@@ -1,4 +1,31 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    { "type": "h2", "text": "PRESSURE POINTS" },
+    { "type": "p", "text": "138. Pressure Points: - Pressure point is an area where an artery along its course can be pressed against an underlying bone to prevent the flow of blood beyond that point. Generally, pulsation can be felt at these points. It is important to know the exact site of pressure point so that bleeding from a site can be stopped by pressing on the particular pressure point." },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>Carotid Pressure Points:</b> -Two in number, in neck on either side of trachea. Pressure is applied by placing the thumb, in the hollow beneath the voice box." },
+      { "type": "li", "text": "<b>Subclavian Pressure Point:</b> - These two arteries run behind the clavicle on either side. Pressure is applied by pressing one thumb on top of the other in the hollow above and behind the middle of the collarbone." },
+      { "type": "li", "text": "<b>Facial Pressure Point :</b> - The palm is placed across the upper part of the neck in such a way that the thumb is on the lower portion of the lower jaw and the fingers on the back of the head and neck." },
+      { "type": "li", "text": "<b>Temporal Pressure Point :</b> - The palm is placed so that the thumb is in a line with upper margin of the ear and the rest of palm over the back of the head. Pressure is applied against temporal bone." },
+      { "type": "li", "text": "<b>Brachial Pressure Point:</b> - The pressure is applied on the middle third of the arm, by pressing fingers over the area." },
+      { "type": "li", "text": "<b>Radial or Ulnar Pressure Point:</b> - Can be compressed by pressing the thumb against the bone just above the wrist." },
+      { "type": "li", "text": "<b>Palmer Arch Pressure Point:</b> - A single thumb that is placed across of the palm applies pressure and while the rest fingers are on the back of the injured palm." },
+      { "type": "li", "text": "<b>Femoral Pressure Point:</b> - To apply pressure bend the knee slightly and grasp the thigh with both hands so that each of the thumb is at about the centre of the groin. Place the left thumb over the right and apply pressure directly backwards against the pelvis." }
+    ]}
+  ],
+  "hi": [
+    { "type": "h2", "text": "दबाव बिंदु" },
+    { "type": "p", "text": "138. दबाव बिंदु: - दबाव बिंदु एक ऐसा क्षेत्र है जहां एक धमनी को उसके मार्ग के साथ एक अंतर्निहित हड्डी के खिलाफ दबाया जा सकता है ताकि उस बिंदु से परे रक्त के प्रवाह को रोका जा सके। आम तौर पर, इन बिंदुओं पर धड़कन महसूस की जा सकती है। दबाव बिंदु के सटीक स्थान को जानना महत्वपूर्ण है ताकि किसी विशेष दबाव बिंदु पर दबाव डालकर किसी साइट से रक्तस्राव को रोका जा सके।" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>कैरोटिड दबाव बिंदु:</b> - संख्या में दो, श्वासनली के दोनों ओर गर्दन में। आवाज बॉक्स के नीचे खोखले में अंगूठा रखकर दबाव डाला जाता है।" },
+      { "type": "li", "text": "<b>सबक्लेवियन दबाव बिंदु:</b> - ये दो धमनियां दोनों तरफ हंसली के पीछे चलती हैं। कॉलरबोन के बीच के ऊपर और पीछे खोखले में एक अंगूठे को दूसरे के ऊपर दबाकर दबाव डाला जाता है।" },
+      { "type": "li", "text": "<b>चेहरे का दबाव बिंदु:</b> - हथेली को गर्दन के ऊपरी हिस्से में इस तरह रखा जाता है कि अंगूठा निचले जबड़े के निचले हिस्से पर हो और उंगलियां सिर और गर्दन के पिछले हिस्से पर हों।" },
+      { "type": "li", "text": "<b>टेम्पोरल दबाव बिंदु:</b> - हथेली को इस तरह रखा जाता है कि अंगूठा कान के ऊपरी किनारे के साथ एक रेखा में हो और बाकी हथेली सिर के पिछले हिस्से पर हो। टेम्पोरल हड्डी के खिलाफ दबाव डाला जाता है।" },
+      { "type": "li", "text": "<b>ब्रेकियल दबाव बिंदु:</b> - बांह के मध्य तीसरे पर, क्षेत्र पर उंगलियों को दबाकर दबाव डाला जाता है।" },
+      { "type": "li", "text": "<b>रेडियल या उल्नर दबाव बिंदु:</b> - कलाई के ठीक ऊपर हड्डी के खिलाफ अंगूठे को दबाकर संकुचित किया जा सकता है।" },
+      { "type": "li", "text": "<b>पामर आर्च दबाव बिंदु:</b> - हथेली के पार रखा गया एक अकेला अंगूठा दबाव डालता है और जबकि बाकी उंगलियां घायल हथेली के पिछले हिस्से पर होती हैं।" },
+      { "type": "li", "text": "<b>फेमोरल दबाव बिंदु:</b> - दबाव डालने के लिए घुटने को थोड़ा मोड़ें और जांघ को दोनों हाथों से पकड़ें ताकि प्रत्येक अंगूठा कमर के केंद्र के बारे में हो। बाएं अंगूठे को दाएं पर रखें और सीधे श्रोणि के खिलाफ पीछे की ओर दबाव डालें।" }
+    ]}
+  ]
 }

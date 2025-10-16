@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-5-6",
-    "questions": []
+    "questions": [
+      {
+        "question": "What is the primary purpose of pulmonary circulation?",
+        "options": [
+          "To deliver oxygen to the body tissues",
+          "To carry deoxygenated blood from the body to the heart",
+          "To oxygenate the blood in the lungs",
+          "To filter waste products from the blood"
+        ],
+        "correctAnswer": "To oxygenate the blood in the lungs"
+      },
+      {
+        "question": "Systemic circulation starts from which chamber of the heart?",
+        "options": [
+          "Right atrium",
+          "Right ventricle",
+          "Left atrium",
+          "Left ventricle"
+        ],
+        "correctAnswer": "Left ventricle"
+      },
+      {
+        "question": "Which vessels bring oxygenated blood from the lungs to the left atrium?",
+        "options": [
+          "Pulmonary arteries",
+          "Pulmonary veins",
+          "Aorta",
+          "Vena cavae"
+        ],
+        "correctAnswer": "Pulmonary veins"
+      },
+      {
+        "question": "The portal circulation directs blood from the digestive tract to which organ?",
+        "options": [
+          "Heart",
+          "Lungs",
+          "Kidney",
+          "Liver"
+        ],
+        "correctAnswer": "Liver"
+      },
+      {
+        "question": "In which part of the circulation does blood change from deoxygenated to oxygenated?",
+        "options": [
+          "Systemic circulation",
+          "Pulmonary circulation",
+          "Portal circulation",
+          "Coronary circulation"
+        ],
+        "correctAnswer": "Pulmonary circulation"
+      }
+    ]
   }
 }

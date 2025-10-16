@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-5-5",
-    "questions": []
+    "questions": [
+      {
+        "question": "The brachial artery is found in which part of the body?",
+        "options": [
+          "Forearm",
+          "Upper arm",
+          "Thigh",
+          "Lower leg"
+        ],
+        "correctAnswer": "Upper arm"
+      },
+      {
+        "question": "The pulse is commonly felt at which artery in the wrist?",
+        "options": [
+          "Ulnar artery",
+          "Brachial artery",
+          "Radial artery",
+          "Femoral artery"
+        ],
+        "correctAnswer": "Radial artery"
+      },
+      {
+        "question": "Which vein brings deoxygenated blood from the head, neck, and upper limbs to the right atrium?",
+        "options": [
+          "Inferior vena cava",
+          "Superior vena cava",
+          "Portal vein",
+          "Pulmonary vein"
+        ],
+        "correctAnswer": "Superior vena cava"
+      },
+      {
+        "question": "The femoral artery supplies blood to which part of the body?",
+        "options": [
+          "Head",
+          "Arm",
+          "Abdomen",
+          "Lower limb"
+        ],
+        "correctAnswer": "Lower limb"
+      },
+      {
+        "question": "The portal vein carries blood from the digestive organs to which organ?",
+        "options": [
+          "Heart",
+          "Lungs",
+          "Kidney",
+          "Liver"
+        ],
+        "correctAnswer": "Liver"
+      }
+    ]
   }
 }

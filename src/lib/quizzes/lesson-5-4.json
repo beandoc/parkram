@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-5-4",
-    "questions": []
+    "questions": [
+      {
+        "question": "Which vessel is the main trunk of the arterial system?",
+        "options": [
+          "Pulmonary Artery",
+          "Superior Vena Cava",
+          "Aorta",
+          "Femoral Artery"
+        ],
+        "correctAnswer": "Aorta"
+      },
+      {
+        "question": "Which of these arteries is NOT a direct branch of the Arch of Aorta?",
+        "options": [
+          "Brachio-cephalic Artery",
+          "Left common carotid Artery",
+          "Right common carotid Artery",
+          "Left Subclavian Artery"
+        ],
+        "correctAnswer": "Right common carotid Artery"
+      },
+      {
+        "question": "The abdominal aorta supplies blood to which of the following?",
+        "options": [
+          "Heart",
+          "Lungs",
+          "Kidneys",
+          "Brain"
+        ],
+        "correctAnswer": "Kidneys"
+      },
+      {
+        "question": "What do the coronary arteries supply?",
+        "options": [
+          "The brain",
+          "The lungs",
+          "The heart muscle itself",
+          "The arms"
+        ],
+        "correctAnswer": "The heart muscle itself"
+      },
+      {
+        "question": "The descending aorta is divided into the thoracic aorta and the _______ aorta.",
+        "options": [
+          "Ascending",
+          "Abdominal",
+          "Cranial",
+          "Pelvic"
+        ],
+        "correctAnswer": "Abdominal"
+      }
+    ]
   }
 }

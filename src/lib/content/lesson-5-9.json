@@ -1,4 +1,105 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    { "type": "h2", "text": "BLOOD CELLS" },
+    { "type": "p", "text": "139. The Blood: - The blood is the transport system, which plays an important role in the maintenance of life. The total volume of blood in the body is about 6 litres and constitutes about one-twentieth of the body weight. The blood is bright red thick fluid, heavier than water and has a peculiar smell." },
+    { "type": "p", "text": "140. Cells: - Blood consists of cells and plasma. When blood is examined under the microscope, it is seen to consist of cells floating in yellowish fluid, the blood plasma. Normal blood contains the following types of cells:-" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "Red blood cells (R B C) - 5 million/cubic mm" },
+      { "type": "li", "text": "White blood cells (W B C) – 8000/cubic mm" },
+      { "type": "li", "text": "Platelets – 2.5 lakh/cubic mm" }
+    ]},
+    { "type": "p", "text": "141. Red Blood Cells (RBC) or Erythrocytes: - These are the most numerous cells in the blood and contain a substance called hemoglobin, which gives them the red color. They are biconcave, non-nucleated discs having a diameter of 7.5 microns, are flexible and are therefore able to pass through the capillaries. Their function is to carry oxygen and carbon dioxide." },
+    { "type": "p", "text": "142. Hemoglobin: - This is a complex protein, which gives red color to the erythrocytes, and it consists of a protein (globin) combined with an Iron containing pigment, haem." },
+    { "type": "h3", "text": "143. Development of RBCs:" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "The RBCs are formed in the red bone marrow. In the infant the cavities of all the bones contain red marrow. In addition RBCs are also formed in liver and spleen." },
+      { "type": "li", "text": "In adults much of this is replaced by yellow marrow and the erythrocytes are mainly produced by red bone marrow of sternum, ribs, vertebrae, cranial bones and the proximal epiphysis of the femur and humerus." },
+      { "type": "li", "text": "The cells pass through various stages from proerythroblast to normoblast, reticulocyte and RBC." },
+      { "type": "li", "text": "Conversion from proerythroblast to normoblast requires the presence of Vit B12 and folic acid. Conversion of normoblast to reticulocyte entails synthesis of haemoglobin for which iron is essential. The life span of an RBC is 120 days." },
+      { "type": "li", "text": "It is destroyed by spleen thereafter." }
+    ]},
+    { "type": "p", "text": "144. White Blood Cells (WBC) or Leucocytes: -These are colorless irregular shaped cells containing nucleus and are little larger in size than red cells. There is one WBC for 500 RBCs (1:500). Two main varieties are found in blood-" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>Granulocytes (Polymorphonuclear Leucocytes)-</b> They consist of about 75% of all the white cells and have three main varieties- neutrophils, eosinophils and basophils." },
+      { "type": "li", "text": "<b>Nongranular leucocytes-</b> These comprises of 25% of all white blood cells." }
+    ]},
+    { "type": "h3", "text": "145. Granulocytes:" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>Neutrophils</b> are 60 – 70% of total WBC. Their main function is phagocytosis and destruction of bacteria." },
+      { "type": "li", "text": "<b>Eosinophils</b> are 2 – 4% of total WBC. It combats the effects of histamine in allergic reactions." },
+      { "type": "li", "text": "<b>Basophilis</b> are 0.5 – 2.5% of total WBC. They are thought to help in overall inflammatory response" }
+    ]},
+    { "type": "h3", "text": "146. Nongranular leucocytes:" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>Lymphocytes</b> are 20 – 25% of total white blood cells. They are of two types. ‘T’ cells and ‘B’ cells. They participate in immune responses." },
+      { "type": "li", "text": "<b>Monocytes</b> are 3 – 8% of total WBC and their main function is phagocytosis." }
+    ]},
+    { "type": "p", "text": "147. The Blood Platelets (Thrombocytes):-These are minute spherical structures present in the blood. They are produced by large cells (megakaryocytes) present in the bone marrow. Their main function is concerned with the clotting of blood. In certain diseases their numbers may be seriously decreased and the patient may show bleeding tendency (purpura)" },
+    { "type": "p", "text": "148. The blood plasma: - The straw coloured fluid in which the blood corpuscles float is called plasma." },
+    { "type": "table", "headers": ["S.No.", "Composition", "Normal values"], "rows": [
+      ["1.", "Proteins", "5.6 to 8.0 g/100 ml"],
+      ["2.", "Chloride", "100 – 108 mg/100 ml"],
+      ["3.", "Phosphate", "2.5-4.5 mg/100 ml"],
+      ["4.", "Potassium", "3.6-5.3 meq/l"],
+      ["5.", "Sodium", "135-145 meq/l"],
+      ["6.", "Urea", "15-40 mg/100 ml"],
+      ["7.", "Uric acid", "2-4 mg/100 ml"],
+      ["8.", "Glucose (fasting)", "60-100 mg/100 ml"],
+      ["9.", "Water", "90%"]
+    ]},
+    { "type": "p", "text": "Other substances like prothrombin, enzymes, vitamins, hormones, dissolved gases and antibodies are also present. The composition of plasma is as under: -" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig34-1/600/400", "alt": "Components of blood", "width": 600, "height": 400, "hint": "blood components diagram" }
+  ],
+  "hi": [
+    { "type": "h2", "text": "रक्त कोशिकाएं" },
+    { "type": "p", "text": "139. रक्त: - रक्त परिवहन प्रणाली है, जो जीवन के रखरखाव में एक महत्वपूर्ण भूमिका निभाती है। शरीर में रक्त की कुल मात्रा लगभग 6 लीटर होती है और यह शरीर के वजन का लगभग बीसवां हिस्सा होता है। रक्त चमकीला लाल गाढ़ा तरल पदार्थ है, जो पानी से भारी होता है और इसमें एक अजीब गंध होती है।" },
+    { "type": "p", "text": "140. कोशिकाएं: - रक्त में कोशिकाएं और प्लाज्मा होते हैं। जब रक्त की सूक्ष्मदर्शी से जांच की जाती है, तो यह पीले रंग के तरल पदार्थ, रक्त प्लाज्मा में तैरती कोशिकाओं से बना होता है। सामान्य रक्त में निम्नलिखित प्रकार की कोशिकाएं होती हैं:-" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "लाल रक्त कोशिकाएं (आरबीसी) - 5 मिलियन/घन मिमी" },
+      { "type": "li", "text": "श्वेत रक्त कोशिकाएं (डब्ल्यूबीसी) - 8000/घन मिमी" },
+      { "type": "li", "text": "प्लेटलेट्स - 2.5 लाख/घन मिमी" }
+    ]},
+    { "type": "p", "text": "141. लाल रक्त कोशिकाएं (आरबीसी) या एरिथ्रोसाइट्स: - ये रक्त में सबसे अधिक कोशिकाएं हैं और इनमें हीमोग्लोबिन नामक पदार्थ होता है, जो उन्हें लाल रंग देता है। वे उभयलिंगी, गैर-नाभिकीय डिस्क हैं जिनका व्यास 7.5 माइक्रोन है, लचीले होते हैं और इसलिए केशिकाओं से गुजरने में सक्षम होते हैं। उनका कार्य ऑक्सीजन और कार्बन डाइऑक्साइड ले जाना है।" },
+    { "type": "p", "text": "142. हीमोग्लोबिन: - यह एक जटिल प्रोटीन है, जो एरिथ्रोसाइट्स को लाल रंग देता है, और इसमें एक प्रोटीन (ग्लोबिन) होता है जो एक लौह युक्त वर्णक, हीम के साथ संयुक्त होता है।" },
+    { "type": "h3", "text": "143. आरबीसी का विकास:" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "आरबीसी का निर्माण लाल अस्थि मज्जा में होता है। शिशु में सभी हड्डियों के गुहाओं में लाल मज्जा होता है। इसके अलावा आरबीसी यकृत और प्लीहा में भी बनते हैं।" },
+      { "type": "li", "text": "वयस्कों में इसका अधिकांश भाग पीले मज्जा द्वारा प्रतिस्थापित किया जाता है और एरिथ्रोसाइट्स मुख्य रूप से उरोस्थि, पसलियों, कशेरुकाओं, कपाल की हड्डियों और फीमर और ह्यूमरस के समीपस्थ एपिफिसिस के लाल अस्थि मज्जा द्वारा निर्मित होते हैं।" },
+      { "type": "li", "text": "कोशिकाएं प्रोएरिथ्रोब्लास्ट से नॉर्मोब्लास्ट, रेटिकुलोसाइट और आरबीसी तक विभिन्न चरणों से गुजरती हैं।" },
+      { "type": "li", "text": "प्रोएरिथ्रोब्लास्ट से नॉर्मोब्लास्ट में रूपांतरण के लिए विट बी12 और फोलिक एसिड की उपस्थिति की आवश्यकता होती है। नॉर्मोब्लास्ट से रेटिकुलोसाइट में रूपांतरण के लिए हीमोग्लोबिन का संश्लेषण आवश्यक है जिसके लिए लोहा आवश्यक है। एक आरबीसी का जीवनकाल 120 दिन होता है।" },
+      { "type": "li", "text": "इसके बाद यह प्लीहा द्वारा नष्ट कर दिया जाता है।" }
+    ]},
+    { "type": "p", "text": "144. श्वेत रक्त कोशिकाएं (डब्ल्यूबीसी) या ल्यूकोसाइट्स: -ये रंगहीन अनियमित आकार की कोशिकाएं होती हैं जिनमें नाभिक होता है और लाल कोशिकाओं की तुलना में आकार में थोड़ी बड़ी होती हैं। 500 आरबीसी के लिए एक डब्ल्यूबीसी है (1:500)। रक्त में दो मुख्य किस्में पाई जाती हैं-" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>ग्रैनुलोसाइट्स (पॉलीमॉर्फोन्यूक्लियर ल्यूकोसाइट्स)-</b> वे सभी श्वेत कोशिकाओं का लगभग 75% होते हैं और इनकी तीन मुख्य किस्में होती हैं- न्यूट्रोफिल, ईोसिनोफिल और बेसोफिल।" },
+      { "type": "li", "text": "<b>नॉनग्रैनुलर ल्यूकोसाइट्स-</b> इनमें सभी श्वेत रक्त कोशिकाओं का 25% शामिल है।" }
+    ]},
+    { "type": "h3", "text": "145. ग्रैनुलोसाइट्स:" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>न्यूट्रोफिल</b> कुल डब्ल्यूबीसी का 60 - 70% हैं। उनका मुख्य कार्य फैगोसाइटोसिस और बैक्टीरिया का विनाश है।" },
+      { "type": "li", "text": "<b>ईोसिनोफिल</b> कुल डब्ल्यूबीसी का 2 - 4% हैं। यह एलर्जी प्रतिक्रियाओं में हिस्टामाइन के प्रभावों का मुकाबला करता है।" },
+      { "type": "li", "text": "<b>बेसोफिल</b> कुल डब्ल्यूबीसी का 0.5 - 2.5% हैं। ऐसा माना जाता है कि वे समग्र भड़काऊ प्रतिक्रिया में मदद करते हैं" }
+    ]},
+    { "type": "h3", "text": "146. नॉनग्रैनुलर ल्यूकोसाइट्स:" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>लिम्फोसाइट्स</b> कुल श्वेत रक्त कोशिकाओं का 20 - 25% हैं। वे दो प्रकार के होते हैं। 'टी' कोशिकाएं और 'बी' कोशिकाएं। वे प्रतिरक्षा प्रतिक्रियाओं में भाग लेते हैं।" },
+      { "type": "li", "text": "<b>मोनोसाइट्स</b> कुल डब्ल्यूबीसी का 3 - 8% हैं और उनका मुख्य कार्य फैगोसाइटोसिस है।" }
+    ]},
+    { "type": "p", "text": "147. रक्त प्लेटलेट्स (थ्रोम्बोसाइट्स):-ये रक्त में मौजूद सूक्ष्म गोलाकार संरचनाएं हैं। वे अस्थि मज्जा में मौजूद बड़ी कोशिकाओं (मेगाकारियोसाइट्स) द्वारा निर्मित होते हैं। उनका मुख्य कार्य रक्त के थक्के जमने से संबंधित है। कुछ बीमारियों में उनकी संख्या गंभीर रूप से कम हो सकती है और रोगी को रक्तस्राव की प्रवृत्ति (पुरपुरा) दिखाई दे सकती है" },
+    { "type": "p", "text": "148. रक्त प्लाज्मा: - वह पुआल के रंग का तरल पदार्थ जिसमें रक्त कणिकाएं तैरती हैं, प्लाज्मा कहलाता है।" },
+    { "type": "table", "headers": ["क्र.सं.", "संरचना", "सामान्य मान"], "rows": [
+      ["1.", "प्रोटीन", "5.6 से 8.0 ग्राम/100 मिली"],
+      ["2.", "क्लोराइड", "100 – 108 मिलीग्राम/100 मिली"],
+      ["3.", "फॉस्फेट", "2.5-4.5 मिलीग्राम/100 मिली"],
+      ["4.", "पोटेशियम", "3.6-5.3 meq/l"],
+      ["5.", "सोडियम", "135-145 meq/l"],
+      ["6.", "यूरिया", "15-40 मिलीग्राम/100 मिली"],
+      ["7.", "यूरिक एसिड", "2-4 मिलीग्राम/100 मिली"],
+      ["8.", "ग्लूकोज (उपवास)", "60-100 मिलीग्राम/100 मिली"],
+      ["9.", "पानी", "90%"]
+    ]},
+    { "type": "p", "text": "प्रोथ्रोम्बिन, एंजाइम, विटामिन, हार्मोन, घुलनशील गैसें और एंटीबॉडी जैसे अन्य पदार्थ भी मौजूद होते हैं। प्लाज्मा की संरचना इस प्रकार है: -" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig34-1/600/400", "alt": "Components of blood", "width": 600, "height": 400, "hint": "blood components diagram" }
+  ]
 }

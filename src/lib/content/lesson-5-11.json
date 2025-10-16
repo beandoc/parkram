@@ -1,4 +1,37 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    { "type": "h2", "text": "BLOOD GROUPS" },
+    { "type": "p", "text": "153. Blood groups: - Grouping of blood is important for blood transfusion and it is essential that correct type of blood is employed in each transfusion. Blood in an individual may belong to any of the four groups of the ABO system and any of the two types of the Rhesus system. If blood from an unmatched donor is injected into a recipient it causes agglutination, lysis of donated red cells and damage to the kidneys. It may be severe enough to cause death." },
+    { "type": "p", "text": "154. Human red cells possess a substance called agglutinogen, which has the power of stimulating the production of agglutinins. Blood serum contains a substance called agglutinin, substance which has the power of causing the red cells of persons belonging to another group to clump together or agglutinate if they are mixed with this serum." },
+    { "type": "h3", "text": "155. ABO Grouping: - As per ABO system an individuals blood may be grouped as A, B, AB, or O depending upon the types of agglutinogen present as shown in the under mentioned table." },
+    { "type": "table", "headers": ["Group", "Agglutinogens (On cells)", "Agglutinins (in serum)", "Can donate to", "Can receive from"], "rows": [
+      ["A", "A", "B", "A/AB", "A/O"],
+      ["B", "B", "A", "B/AB", "B/O"],
+      ["AB", "A & B", "NONE", "AB", "ALL"],
+      ["O", "NONE", "A + B", "ALL", "O ONLY"]
+    ]},
+    { "type": "p", "text": "The main point in blood transfusion is that the cell of the donor must be compatible with the serum of the recipient." },
+    { "type": "p", "text": "156. Group AB serum contains no agglutinins so the persons of this blood group can receive blood from any other group by transfusions. They are universal recipients. Group O has red cells, which contains no agglutinin so that their cells can produce no reactions in the membranes of the other groups. Persons having O group are therefore universal donors. Group A & B can only receive blood from their own groups or group O. Group O can receive blood only from group O." },
+    { "type": "h3", "text": "157. The Rhesus (Rh) factor: -" },
+    { "type": "p", "text": "An agglutinogen known as Rh factor is also present in red blood cells of 85% of human beings in our country whereas 15% human beings are without these factors. Rh incompatibility can also give rise to reaction." },
+    { "type": "p", "text": "158. Rh grouping is a mandatory requirement in pregnant women. If mother is Rh negative and her child is Rh positive, she may form antibodies (agglutinins) to the Rhesus factor in the child’s blood. This can cause Rh incompatibility in the newborn and lead to a disease called Erythroblastosis foetalis or in some cases even the death of the new born." }
+  ],
+  "hi": [
+    { "type": "h2", "text": "रक्त समूह" },
+    { "type": "p", "text": "153. रक्त समूह: - रक्त आधान के लिए रक्त का समूहीकरण महत्वपूर्ण है और यह आवश्यक है कि प्रत्येक आधान में सही प्रकार के रक्त का उपयोग किया जाए। किसी व्यक्ति का रक्त ABO प्रणाली के चार समूहों में से किसी और रीसस प्रणाली के दो प्रकारों में से किसी से संबंधित हो सकता है। यदि एक बेजोड़ दाता से रक्त एक प्राप्तकर्ता में इंजेक्ट किया जाता है तो यह एग्लूटिनेशन, दान की गई लाल कोशिकाओं के लसीका और गुर्दे को नुकसान पहुंचाता है। यह मृत्यु का कारण बनने के लिए पर्याप्त गंभीर हो सकता है।" },
+    { "type": "p", "text": "154. मानव लाल कोशिकाओं में एग्लूटिनोजेन नामक एक पदार्थ होता है, जिसमें एग्लूटिनिन के उत्पादन को प्रोत्साहित करने की शक्ति होती है। रक्त सीरम में एग्लूटिनिन नामक एक पदार्थ होता है, वह पदार्थ जिसमें किसी अन्य समूह से संबंधित व्यक्तियों की लाल कोशिकाओं को एक साथ गुच्छा बनाने या एग्लूटिनेट करने की शक्ति होती है यदि वे इस सीरम के साथ मिश्रित होते हैं।" },
+    { "type": "h3", "text": "155. ABO समूहन: - ABO प्रणाली के अनुसार किसी व्यक्ति के रक्त को A, B, AB, या O के रूप में समूहीकृत किया जा सकता है, जो नीचे दी गई तालिका में दिखाए गए अनुसार मौजूद एग्लूटिनोजेन के प्रकारों पर निर्भर करता है।" },
+    { "type": "table", "headers": ["समूह", "एग्लूटिनोजेन (कोशिकाओं पर)", "एग्लूटिनिन (सीरम में)", "को दान कर सकते हैं", "से प्राप्त कर सकते हैं"], "rows": [
+      ["A", "A", "B", "A/AB", "A/O"],
+      ["B", "B", "A", "B/AB", "B/O"],
+      ["AB", "A & B", "कोई नहीं", "AB", "सभी"],
+      ["O", "कोई नहीं", "A + B", "सभी", "केवल O"]
+    ]},
+    { "type": "p", "text": "रक्त आधान में मुख्य बात यह है कि दाता की कोशिका प्राप्तकर्ता के सीरम के अनुकूल होनी चाहिए।" },
+    { "type": "p", "text": "156. समूह AB सीरम में कोई एग्लूटिनिन नहीं होता है इसलिए इस रक्त समूह के व्यक्ति आधान द्वारा किसी अन्य समूह से रक्त प्राप्त कर सकते हैं। वे सार्वभौमिक प्राप्तकर्ता हैं। समूह O में लाल कोशिकाएं होती हैं, जिनमें कोई एग्लूटिनिन नहीं होता है ताकि उनकी कोशिकाएं अन्य समूहों की झिल्लियों में कोई प्रतिक्रिया उत्पन्न न कर सकें। इसलिए O समूह वाले व्यक्ति सार्वभौमिक दाता हैं। समूह A और B केवल अपने स्वयं के समूहों या समूह O से रक्त प्राप्त कर सकते हैं। समूह O केवल समूह O से रक्त प्राप्त कर सकता है।" },
+    { "type": "h3", "text": "157. रीसस (Rh) कारक: -" },
+    { "type": "p", "text": "हमारे देश में 85% मनुष्यों की लाल रक्त कोशिकाओं में Rh कारक के रूप में जाना जाने वाला एक एग्लूटिनोजेन भी मौजूद है जबकि 15% मनुष्यों में ये कारक नहीं होते हैं। Rh असंगति भी प्रतिक्रिया को जन्म दे सकती है।" },
+    { "type": "p", "text": "158. गर्भवती महिलाओं में Rh समूहन एक अनिवार्य आवश्यकता है। यदि मां Rh निगेटिव है और उसका बच्चा Rh पॉजिटिव है, तो वह बच्चे के रक्त में रीसस कारक के लिए एंटीबॉडी (एग्लूटिनिन) बना सकती है। यह नवजात शिशु में Rh असंगति का कारण बन सकता है और एरिथ्रोब्लास्टोसिस फेटेलिस नामक बीमारी या कुछ मामलों में नवजात की मृत्यु भी हो सकती है।" }
+  ]
 }

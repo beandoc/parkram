@@ -1,4 +1,57 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    { "type": "h2", "text": "VESSELS OF EXTREMITIES" },
+    { "type": "p", "text": "124. Arteries of Limb" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": [
+        {"type": "p", "text": "<b>Upper limbs:</b> - Subclavian artery from arch of aorta supplies each upper limb. After its origin, it passes laterally lying over the first rib. Then it passes near the neck of humerus in shoulder region and in this region it is called the axillary artery. After shoulder region the artery runs along the medial side of upper arm up to the elbow and this part of the artery is called brachial artery. In the lower part the brachial artery lies in front of the elbow. About one inch below the elbow joint brachial artery divides into two branches called radial artery and Ulnar artery."},
+        {"type": "ul", "items": [
+            { "type": "li", "text": "<b>Radial artery:</b> It runs along the outer side of forearm it is superficial in wrist region (where pulse is felt)." },
+            { "type": "li", "text": "<b>Ulnar artery:</b> It runs along the inner side of forearm. Both these arteries enter the palm and form palmar arch, which supplies blood to hand through digital arteries." }
+        ]}
+      ]},
+      { "type": "li", "text": [
+        {"type": "p", "text": "<b>Lower limbs:</b> -External iliac artery after its entry into lower limb is called femoral artery. The femoral artery runs downwards along medial side of the thigh and in the lower part of the thigh. It passes to posterior side of knee and here it is called Popliteal artery. Just below the knee joint it divides into two branches."},
+        {"type": "ul", "items": [
+            { "type": "li", "text": "<b>Anterior Tibial Artery:</b> It passes downward and lies superficial in between the ankles and anterior side before entering into the foot." },
+            { "type": "li", "text": "<b>Posterior Tibial Artery:</b> It runs down on the posterior side of the leg. In the ankle region it lies between ankle and medial side of heel. There it enters the sole of the foot where it forms planter arch, which supplies blood to the sole of foot." }
+        ]}
+      ]}
+    ]},
+    { "type": "p", "text": "125. <b>Superficial veins:</b> These veins run in the subcutaneous tissue under the skin. These can be seen in fair skinned people. They do not accompany any arteries. Finally all superficial veins end in deep veins. The superficial veins are mostly used for giving intravenous injection." },
+    { "type": "p", "text": "126. <b>Deep veins:</b> These veins lie deep and accompany the arteries. Most of the deep veins of the body bear the same names as of the artery. But there are some important venous channel with special names." },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>Superior vena cava:</b> All the veins from head, neck and upper limb join to form a big venous channel called superior vena cava, which opens into right atrium." },
+      { "type": "li", "text": "<b>Inferior vena cava:</b> It starts in lower part of the abdomen by the union of two common iliac veins and it runs along abdominal aorta. After passing through diaphragm it opens separately into the right atrium." },
+      { "type": "li", "text": "<b>Portal veins:</b> Veins of intestine, stomach, colon, pancreas and mesentery form hepato-portal vein, which carries blood to liver before it reaches the heart. This blood is rich with absorbed substances." }
+    ]}
+  ],
+  "hi": [
+    { "type": "h2", "text": "अंगों की वाहिकाएं" },
+    { "type": "p", "text": "124. अंग की धमनियां" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": [
+        {"type": "p", "text": "<b>ऊपरी अंग:</b> - महाधमनी के चाप से सबक्लेवियन धमनी प्रत्येक ऊपरी अंग को आपूर्ति करती है। इसकी उत्पत्ति के बाद, यह पहली पसली के ऊपर पार्श्व रूप से गुजरती है। फिर यह कंधे के क्षेत्र में ह्यूमरस की गर्दन के पास से गुजरती है और इस क्षेत्र में इसे एक्सिलरी धमनी कहा जाता है। कंधे के क्षेत्र के बाद धमनी ऊपरी बांह के मध्य भाग के साथ कोहनी तक चलती है और धमनी के इस हिस्से को ब्रेकियल धमनी कहा जाता है। निचले हिस्से में ब्रेकियल धमनी कोहनी के सामने होती है। कोहनी के जोड़ से लगभग एक इंच नीचे ब्रेकियल धमनी दो शाखाओं में विभाजित होती है जिन्हें रेडियल धमनी और उल्नर धमनी कहा जाता है।"},
+        {"type": "ul", "items": [
+            { "type": "li", "text": "<b>रेडियल धमनी:</b> यह प्रकोष्ठ के बाहरी तरफ चलती है यह कलाई क्षेत्र में सतही है (जहां नाड़ी महसूस होती है)।" },
+            { "type": "li", "text": "<b>उल्नर धमनी:</b> यह प्रकोष्ठ के भीतरी तरफ चलती है। ये दोनों धमनियां हथेली में प्रवेश करती हैं और पामर आर्च बनाती हैं, जो डिजिटल धमनियों के माध्यम से हाथ को रक्त की आपूर्ति करती है।" }
+        ]}
+      ]},
+      { "type": "li", "text": [
+        {"type": "p", "text": "<b>निचले अंग:</b> -बाहरी इलियाक धमनी निचले अंग में प्रवेश के बाद फेमोरल धमनी कहलाती है। फेमोरल धमनी जांघ के मध्य भाग के साथ और जांघ के निचले हिस्से में नीचे की ओर चलती है। यह घुटने के पिछले हिस्से में जाती है और यहां इसे पोप्लिटियल धमनी कहा जाता है। घुटने के जोड़ के ठीक नीचे यह दो शाखाओं में विभाजित हो जाती है।"},
+        {"type": "ul", "items": [
+            { "type": "li", "text": "<b>पूर्वकाल टिबियल धमनी:</b> यह नीचे की ओर गुजरती है और पैर में प्रवेश करने से पहले टखनों और पूर्वकाल पक्ष के बीच में सतही होती है।" },
+            { "type": "li", "text": "<b>पश्च टिबियल धमनी:</b> यह पैर के पिछले हिस्से पर नीचे की ओर चलती है। टखने के क्षेत्र में यह टखने और एड़ी के मध्य भाग के बीच स्थित होती है। वहां यह पैर के तलवे में प्रवेश करती है जहां यह प्लांटर आर्च बनाती है, जो पैर के तलवे को रक्त की आपूर्ति करती है।" }
+        ]}
+      ]}
+    ]},
+    { "type": "p", "text": "125. <b>सतही नसें:</b> ये नसें त्वचा के नीचे उपचर्म ऊतक में चलती हैं। इन्हें गोरी त्वचा वाले लोगों में देखा जा सकता है। वे किसी भी धमनी के साथ नहीं होती हैं। अंत में सभी सतही नसें गहरी नसों में समाप्त होती हैं। सतही नसों का उपयोग ज्यादातर अंतःशिरा इंजेक्शन देने के लिए किया जाता है।" },
+    { "type": "p", "text": "126. <b>गहरी नसें:</b> ये नसें गहरी होती हैं और धमनियों के साथ होती हैं। शरीर की अधिकांश गहरी नसों के नाम धमनी के समान होते हैं। लेकिन कुछ महत्वपूर्ण शिरापरक चैनल विशेष नामों के साथ हैं।" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>सुपीरियर वेना कावा:</b> सिर, गर्दन और ऊपरी अंग की सभी नसें मिलकर एक बड़ा शिरापरक चैनल बनाती हैं जिसे सुपीरियर वेना कावा कहा जाता है, जो दाएं अलिंद में खुलता है।" },
+      { "type": "li", "text": "<b>अवर वेना कावा:</b> यह पेट के निचले हिस्से में दो सामान्य इलियाक नसों के मिलन से शुरू होती है और यह उदर महाधमनी के साथ चलती है। डायाफ्राम से गुजरने के बाद यह दाएं अलिंद में अलग से खुलती है।" },
+      { "type": "li", "text": "<b>पोर्टल नसें:</b> आंत, पेट, कोलन, अग्न्याशय और मेसेंटरी की नसें हेपाटो-पोर्टल नस बनाती हैं, जो हृदय तक पहुंचने से पहले यकृत तक रक्त ले जाती है। यह रक्त अवशोषित पदार्थों से भरपूर होता है।" }
+    ]}
+  ]
 }

@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-5-10",
-    "questions": []
+    "questions": [
+      {
+        "question": "Which substance is released from damaged tissue to start the clotting process?",
+        "options": [
+          "Prothrombin",
+          "Fibrinogen",
+          "Thromboplastin",
+          "Heparin"
+        ],
+        "correctAnswer": "Thromboplastin"
+      },
+      {
+        "question": "Thromboplastin, in the presence of calcium, converts which inactive substance into an active one?",
+        "options": [
+          "Fibrinogen into Fibrin",
+          "Prothrombin into Thrombin",
+          "Thrombin into Fibrin",
+          "Fibrin into a clot"
+        ],
+        "correctAnswer": "Prothrombin into Thrombin"
+      },
+      {
+        "question": "What is the insoluble thread-like structure that forms the mesh of a blood clot?",
+        "options": [
+          "Thrombin",
+          "Fibrin",
+          "Platelet",
+          "Serum"
+        ],
+        "correctAnswer": "Fibrin"
+      },
+      {
+        "question": "Which vitamin is essential for the formation of prothrombin in the liver?",
+        "options": [
+          "Vitamin C",
+          "Vitamin D",
+          "Vitamin K",
+          "Vitamin B12"
+        ],
+        "correctAnswer": "Vitamin K"
+      },
+      {
+        "question": "What is the name of the substance that naturally prevents blood coagulation?",
+        "options": [
+          "Thrombin",
+          "Fibrinogen",
+          "Heparin",
+          "Thromboplastin"
+        ],
+        "correctAnswer": "Heparin"
+      }
+    ]
   }
 }

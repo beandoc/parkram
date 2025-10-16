@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-5-11",
-    "questions": []
+    "questions": [
+      {
+        "question": "A person with which blood group is considered a 'universal recipient'?",
+        "options": [
+          "A",
+          "B",
+          "AB",
+          "O"
+        ],
+        "correctAnswer": "AB"
+      },
+      {
+        "question": "A person with which blood group is considered a 'universal donor'?",
+        "options": [
+          "A",
+          "B",
+          "AB",
+          "O"
+        ],
+        "correctAnswer": "O"
+      },
+      {
+        "question": "What substance on the surface of red blood cells determines the blood group?",
+        "options": [
+          "Agglutinin",
+          "Agglutinogen",
+          "Fibrinogen",
+          "Hemoglobin"
+        ],
+        "correctAnswer": "Agglutinogen"
+      },
+      {
+        "question": "If a person has blood group B, what agglutinins are present in their serum?",
+        "options": [
+          "A",
+          "B",
+          "A and B",
+          "None"
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "question": "Rh incompatibility can be a problem in a pregnant woman when:",
+        "options": [
+          "Mother is Rh positive and child is Rh negative",
+          "Mother is Rh negative and child is Rh positive",
+          "Both mother and child are Rh positive",
+          "Both mother and child are Rh negative"
+        ],
+        "correctAnswer": "Mother is Rh negative and child is Rh positive"
+      }
+    ]
   }
 }

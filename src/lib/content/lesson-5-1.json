@@ -1,4 +1,77 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    { "type": "h2", "text": "STRUCTURE AND FUNCTION OF HEART" },
+    { "type": "p", "text": "111. The circulatory system consists of Heart, Blood vessels and Blood. Each time heart contracts blood is forced along the blood vessels. It is therefore kept in a state of continuous motion. By this circulation, oxygen, nutrients and other substances are brought to the tissues and the waste products and carbon dioxide formed by the tissues are constantly removed." },
+    { "type": "p", "text": "112. Heart: - It is a hollow muscular organ situated in thorax between the lungs and more to the left side. Lower part of heart rests on diaphragm. The size of the heart is equal to a closed fist and its shape resembles a cone. Apex of heart is directed downward and it is 2/3 to the left and 1/3 to the right, it is situated in the 5th inter costal space (space between 5th and 6th ribs) just below the left nipple. Base is directed upwards and to the right. Average weight of heart in males is about 300 g and in female about 250 g." },
+    { "type": "img", "src": "https://picsum.photos/seed/fig26-1/600/400", "alt": "Structure of heart", "width": 600, "height": 400, "hint": "human heart anatomy" },
+    { "type": "h3", "text": "113. Structure of heart: - Heart consists of three coats" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>Pericardium:</b> - It is a fibrous sac, which covers the heart." },
+        { "type": "li", "text": "<b>Myocardium:</b> - Main substance of heart is formed by myocardium. It consists of cardiac muscles. Thickness of this coat varies at various places of the heart." },
+        { "type": "li", "text": "<b>Endocardium:</b> - It is the inner most layer which lines the surface of heart." }
+    ]},
+    { "type": "h3", "text": "114. Gross Structure of The Heart." },
+    { "type": "h4", "text": "Chambers or Cavities of Heart" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "Heart is divided into four chambers by two partitions." },
+      { "type": "li", "text": "First it is divided into two halves right and left. There are no direct connections between right and left half." },
+      { "type": "li", "text": "Right half contains deoxygenated blood while left half contains oxygenated blood. Atrium is called the receiving chamber, ventricle is called the pumping chamber." },
+      { "type": "li", "text": "Each half is further subdivided into two chambers by a transverse partition. Upper chambers are called right and left atria. Lower chambers are called right and left ventricles." },
+      { "type": "li", "text": "Right atrium is connected with right ventricle and the opening is guarded by a valve called tricuspid valve that allows flow of blood from atrium to ventricle. Similarly, left atrium is connected with left ventricle by a valve, which is called bicuspid valve (mitral valve)." }
+    ]},
+    { "type": "h3", "text": "115. Openings of Heart: - There are eight openings, which communicate with each other and larger blood vessels. These are guarded by valves, which allow only one way flow of blood." },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>Right Atrium:</b> - There are two openings one for superior and the other for inferior vena cava. It also communicates with the right ventricle." },
+      { "type": "li", "text": "<b>Right Ventricle:</b> - There is only one opening for pulmonary artery. This opening is guarded by pulmonary valve." },
+      { "type": "li", "text": "<b>Left Atrium:</b> -There are four openings for pulmonary veins and one opening for left ventricle." },
+      { "type": "li", "text": "<b>Left ventricle:</b> -There is one opening for Aorta. This opening is guarded by aortic valve." }
+    ]},
+    { "type": "p", "text": "<b>116. Blood Supply:</b> - Heart gets its blood supply form two coronary arteries (left and right coronary artery), which take their origin from the first part of aorta." },
+    { "type": "h3", "text": "117. Conducting system of heart" },
+    { "type": "p", "text": "The heart has an intrinsic system whereby the cardiac muscle is automatically stimulated to contract without the need for external stimulation. Small groups of specialized neuromuscular cells in the myocardium initiate and conduct impulses, causing coordinated and synchronized contraction of the heart muscles." },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>Sinoatrial node (SA node):</b> This small mass of specialized cells lies in the walls of the right atrium near the opening of the superior vena cava. The SA node is the ‘pacemaker’ of the heart because it normally initiates impulses more rapidly than other groups of neuromuscular cells. Firing of the SA node causes atrial contraction." },
+      { "type": "li", "text": "<b>Atrioventricular node (AV node):</b> This small mass of neuromuscular tissue is situated in the wall of the atrial septum near atrioventricular valves. Normally, the AV node conducts impulses that arrive via the atria and that originated from the SA node. There is a delay here; the electrical signal takes 0.1 of a second to pass through into the ventricles. This allows the atria to finish contracting before the ventricles start." },
+      { "type": "li", "text": "<b>Atrioventricular bundle (AV bundle or bundle of His):</b> This is a mass of specialized fibres that originate from the AV node. The AV bundle crosses the fibrous ring that separates atria and ventricles then, at the upper end of the ventricular septum. It divides into right and left bundle branches. Within the ventricular myocardium the branches break up into fine fibres called Purkinje fibres.The AV bundle, bundle branches and Purkinje fibres convey electrical impulses from the AV node to the apex of the myocardium where the wave of ventricular contraction begins, then sweeps upwards and outwards, pumping blood into the pulmonary artery and the aorta." }
+    ]},
+    { "type": "p", "text": "<b>118. Functions:</b> - Heart acts as a pump and it maintains the circulation of blood throughout the body." }
+  ],
+  "hi": [
+    { "type": "h2", "text": "हृदय की संरचना और कार्य" },
+    { "type": "p", "text": "111. परिसंचरण तंत्र में हृदय, रक्त वाहिकाएं और रक्त होते हैं। हर बार जब हृदय सिकुड़ता है तो रक्त रक्त वाहिकाओं के साथ मजबूर होता है। इसलिए इसे निरंतर गति की स्थिति में रखा जाता है। इस परिसंचरण से, ऑक्सीजन, पोषक तत्व और अन्य पदार्थ ऊतकों तक पहुंचाए जाते हैं और ऊतकों द्वारा बनने वाले अपशिष्ट उत्पादों और कार्बन डाइऑक्साइड को लगातार हटा दिया जाता है।" },
+    { "type": "p", "text": "112. हृदय: - यह एक खोखला पेशी अंग है जो छाती में फेफड़ों के बीच और बाईं ओर अधिक स्थित होता है। हृदय का निचला हिस्सा डायाफ्राम पर टिका होता है। हृदय का आकार एक बंद मुट्ठी के बराबर होता है और इसका आकार शंकु जैसा होता है। हृदय का शीर्ष नीचे की ओर निर्देशित होता है और यह बाईं ओर 2/3 और दाईं ओर 1/3 होता है, यह 5वें इंटरकोस्टल स्पेस (5वीं और 6वीं पसलियों के बीच की जगह) में बाएं निप्पल के ठीक नीचे स्थित होता है। आधार ऊपर और दाईं ओर निर्देशित होता है। पुरुषों में हृदय का औसत वजन लगभग 300 ग्राम और महिलाओं में लगभग 250 ग्राम होता है।" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig26-1/600/400", "alt": "Structure of heart", "width": 600, "height": 400, "hint": "human heart anatomy" },
+    { "type": "h3", "text": "113. हृदय की संरचना: - हृदय में तीन परतें होती हैं" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": "<b>पेरीकार्डियम:</b> - यह एक रेशेदार थैली है, जो हृदय को ढँकती है।" },
+        { "type": "li", "text": "<b>मायोकार्डियम:</b> - हृदय का मुख्य पदार्थ मायोकार्डियम द्वारा बनता है। इसमें हृदय की मांसपेशियां होती हैं। इस परत की मोटाई हृदय के विभिन्न स्थानों पर भिन्न होती है।" },
+        { "type": "li", "text": "<b>एंडोकार्डियम:</b> - यह सबसे भीतरी परत है जो हृदय की सतह को रेखांकित करती है।" }
+    ]},
+    { "type": "h3", "text": "114. हृदय की स्थूल संरचना।" },
+    { "type": "h4", "text": "हृदय के कक्ष या गुहा" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "हृदय को दो विभाजनों द्वारा चार कक्षों में विभाजित किया गया है।" },
+      { "type": "li", "text": "पहले इसे दो हिस्सों दाएं और बाएं में बांटा गया है। दाएं और बाएं आधे के बीच कोई सीधा संबंध नहीं है।" },
+      { "type": "li", "text": "दाएं आधे हिस्से में डीऑक्सीजेनेटेड रक्त होता है जबकि बाएं आधे हिस्से में ऑक्सीजन युक्त रक्त होता है। अलिंद को प्राप्त करने वाला कक्ष कहा जाता है, निलय को पंपिंग कक्ष कहा जाता है।" },
+      { "type": "li", "text": "प्रत्येक आधे को एक अनुप्रस्थ विभाजन द्वारा आगे दो कक्षों में विभाजित किया गया है। ऊपरी कक्षों को दाएं और बाएं अलिंद कहा जाता है। निचले कक्षों को दाएं और बाएं निलय कहा जाता है।" },
+      { "type": "li", "text": "दायां अलिंद दाएं निलय से जुड़ा होता है और उद्घाटन को ट्राइकसपिड वाल्व नामक वाल्व द्वारा संरक्षित किया जाता है जो अलिंद से निलय में रक्त के प्रवाह की अनुमति देता है। इसी तरह, बायां अलिंद बाएं निलय से एक वाल्व द्वारा जुड़ा होता है, जिसे बाइकसपिड वाल्व (माइट्रल वाल्व) कहा जाता है।" }
+    ]},
+    { "type": "h3", "text": "115. हृदय के उद्घाटन: - आठ उद्घाटन हैं, जो एक दूसरे और बड़ी रक्त वाहिकाओं के साथ संचार करते हैं। ये वाल्व द्वारा संरक्षित होते हैं, जो रक्त के केवल एक तरफा प्रवाह की अनुमति देते हैं।" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>दायां अलिंद:</b> - एक सुपीरियर और दूसरा अवर वेना कावा के लिए दो उद्घाटन हैं। यह दाएं निलय के साथ भी संचार करता है।" },
+      { "type": "li", "text": "<b>दायां निलय:</b> - फुफ्फुसीय धमनी के लिए केवल एक उद्घाटन है। यह उद्घाटन फुफ्फुसीय वाल्व द्वारा संरक्षित है।" },
+      { "type": "li", "text": "<b>बायां अलिंद:</b> - फुफ्फुसीय नसों के लिए चार उद्घाटन और बाएं निलय के लिए एक उद्घाटन है।" },
+      { "type": "li", "text": "<b>बायां निलय:</b> - महाधमनी के लिए एक उद्घाटन है। यह उद्घाटन महाधमनी वाल्व द्वारा संरक्षित है।" }
+    ]},
+    { "type": "p", "text": "<b>116. रक्त की आपूर्ति:</b> - हृदय को दो कोरोनरी धमनियों (बाएं और दाएं कोरोनरी धमनी) से रक्त की आपूर्ति मिलती है, जो महाधमनी के पहले भाग से निकलती हैं।" },
+    { "type": "h3", "text": "117. हृदय की चालन प्रणाली" },
+    { "type": "p", "text": "हृदय में एक आंतरिक प्रणाली होती है जिससे हृदय की मांसपेशियों को बाहरी उत्तेजना की आवश्यकता के बिना सिकुड़ने के लिए स्वचालित रूप से उत्तेजित किया जाता है। मायोकार्डियम में विशेष न्यूरोमस्कुलर कोशिकाओं के छोटे समूह आवेगों को आरंभ और संचालित करते हैं, जिससे हृदय की मांसपेशियों का समन्वित और समकालिक संकुचन होता है।" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>साइनोआट्रियल नोड (एसए नोड):</b> विशेष कोशिकाओं का यह छोटा द्रव्यमान बेहतर वेना कावा के उद्घाटन के पास दाएं अलिंद की दीवारों में स्थित है। एसए नोड हृदय का 'पेसमेकर' है क्योंकि यह सामान्य रूप से न्यूरोमस्कुलर कोशिकाओं के अन्य समूहों की तुलना में अधिक तेजी से आवेगों को आरंभ करता है। एसए नोड की फायरिंग से अलिंद का संकुचन होता है।" },
+      { "type": "li", "text": "<b>एट्रियोवेंट्रिकुलर नोड (एवी नोड):</b> न्यूरोमस्कुलर ऊतक का यह छोटा द्रव्यमान एट्रियोवेंट्रिकुलर वाल्व के पास अलिंद सेप्टम की दीवार में स्थित है। सामान्य रूप से, एवी नोड आवेगों का संचालन करता है जो अटरिया के माध्यम से आते हैं और जो एसए नोड से उत्पन्न होते हैं। यहाँ एक देरी है; विद्युत संकेत को निलय में जाने में 0.1 सेकंड का समय लगता है। यह निलय के शुरू होने से पहले अटरिया को सिकुड़ने को समाप्त करने की अनुमति देता है।" },
+      { "type": "li", "text": "<b>एट्रियोवेंट्रिकुलर बंडल (एवी बंडल या हिस का बंडल):</b> यह विशेष तंतुओं का एक द्रव्यमान है जो एवी नोड से उत्पन्न होता है। एवी बंडल रेशेदार वलय को पार करता है जो अटरिया और निलय को अलग करता है, फिर निलय सेप्टम के ऊपरी सिरे पर। यह दाएं और बाएं बंडल शाखाओं में विभाजित होता है। निलय मायोकार्डियम के भीतर शाखाएं पर्किनजे फाइबर नामक महीन तंतुओं में टूट जाती हैं। एवी बंडल, बंडल शाखाएं और पर्किनजे फाइबर एवी नोड से मायोकार्डियम के शीर्ष तक विद्युत आवेगों को पहुंचाते हैं जहां निलय संकुचन की लहर शुरू होती है, फिर फुफ्फुसीय धमनी और महाधमनी में रक्त पंप करते हुए ऊपर और बाहर की ओर बहती है।" }
+    ]},
+    { "type": "p", "text": "<b>118. कार्य:</b> - हृदय एक पंप के रूप में कार्य करता है और यह पूरे शरीर में रक्त के परिसंचरण को बनाए रखता है।" }
+  ]
 }

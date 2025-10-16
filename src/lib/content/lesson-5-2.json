@@ -1,4 +1,25 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    { "type": "h2", "text": "CARDIAC CYCLE" },
+    { "type": "p", "text": "119. Cardiac cycle: - The cycle of the heart from the start of one beat until the start of the next is called cardiac cycle. The cycle begins with the electrical signal from special heart fibers (the sino-atrial node). The signal travels the pathways that run through the heart muscle. This causes the heart chambers, first the atria and then the ventricles, to contract. The cycle ends when the heart fibers become charged for the next contraction. The whole cycle lasts about 0.8 seconds." },
+    { "type": "h3", "text": "120. Stages of Cardiac Cycle" },
+    { "type": "p", "text": "The normal number of cardiac cycles per minute ranges from 60 to 80.Taking 74 as an average each cycle lasts 0.8 of a second and consists of:" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>Atrial systole - Contraction of atria:</b> The superior vena cava and the inferior vena cava transport deoxygenated blood into right atrium at the same time as the four pulmonary veins bring oxygenated blood into the left atrium. The Atrioventricular valves are open and blood flows passively through to the ventricles. The SA node triggers a wave of contraction that spreads over the myocardium of atria, emptying the atria and completing ventricular filling." },
+      { "type": "li", "text": "<b>Vetricular systole - Contraction of Ventricles:</b> When the electrical impulse reaches the AV node it is slowed down, delaying atrioventricular transmission. This delay allows the atria to finish empty into ventricles before the ventricles begin to contract. After the brief delay, the AV node triggers its own impulse, which quickly spreads to the ventricular muscle via the AV bundle, the bundle branches and Purkinje fibres. This results in a wave of contraction which sweeps upwards from the apex of the heart and across the walls of both ventricles pumping blood into the pulmonary artery and aorta." },
+      { "type": "li", "text": "<b>Complete cardiac diastole- Relaxation of the atria and ventricles:</b> After contraction of the ventricles, there is a complete cardiac diastole, a period of 0.4 seconds, when atria and ventricles are relaxed. During this time the myocardium recovers in preparation for the next heartbeat, and the atria refill in preparation for the next cycle." }
+    ]}
+  ],
+  "hi": [
+    { "type": "h2", "text": "हृदय चक्र" },
+    { "type": "p", "text": "119. हृदय चक्र: - एक धड़कन की शुरुआत से अगली धड़कन की शुरुआत तक हृदय के चक्र को हृदय चक्र कहा जाता है। चक्र विशेष हृदय तंतुओं (साइनो-एट्रियल नोड) से विद्युत संकेत के साथ शुरू होता है। संकेत हृदय की मांसपेशियों से होकर गुजरने वाले मार्गों की यात्रा करता है। इससे हृदय के कक्ष, पहले अटरिया और फिर निलय, सिकुड़ जाते हैं। चक्र तब समाप्त होता है जब हृदय तंतु अगले संकुचन के लिए चार्ज हो जाते हैं। पूरा चक्र लगभग 0.8 सेकंड तक चलता है।" },
+    { "type": "h3", "text": "120. हृदय चक्र के चरण" },
+    { "type": "p", "text": "प्रति मिनट हृदय चक्रों की सामान्य संख्या 60 से 80 तक होती है। औसतन 74 को लेते हुए प्रत्येक चक्र 0.8 सेकंड तक चलता है और इसमें शामिल हैं:" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>अलिंद सिस्टोल - अटरिया का संकुचन:</b> बेहतर वेना कावा और अवर वेना कावा डीऑक्सीजेनेटेड रक्त को दाएं अलिंद में पहुंचाते हैं, साथ ही चार फुफ्फुसीय नसें ऑक्सीजन युक्त रक्त को बाएं अलिंद में लाती हैं। एट्रियोवेंट्रिकुलर वाल्व खुले होते हैं और रक्त निलय में निष्क्रिय रूप से बहता है। एसए नोड संकुचन की एक लहर को ट्रिगर करता है जो अटरिया के मायोकार्डियम पर फैलती है, अटरिया को खाली करती है और निलय भरने को पूरा करती है।" },
+      { "type": "li", "text": "<b>निलय सिस्टोल - निलय का संकुचन:</b> जब विद्युत आवेग एवी नोड तक पहुंचता है तो यह धीमा हो जाता है, जिससे एट्रियोवेंट्रिकुलर संचरण में देरी होती है। यह देरी निलय के सिकुड़ने से पहले अटरिया को निलय में खाली करने की अनुमति देती है। संक्षिप्त देरी के बाद, एवी नोड अपने स्वयं के आवेग को ट्रिगर करता है, जो एवी बंडल, बंडल शाखाओं और पर्किनजे फाइबर के माध्यम से निलय की मांसपेशियों में तेजी से फैलता है। इसके परिणामस्वरूप संकुचन की एक लहर होती है जो हृदय के शीर्ष से ऊपर और दोनों निलय की दीवारों के पार फुफ्फुसीय धमनी और महाधमनी में रक्त पंप करती है।" },
+      { "type": "li", "text": "<b>पूर्ण हृदय डायस्टोल - अटरिया और निलय का विश्राम:</b> निलय के संकुचन के बाद, एक पूर्ण हृदय डायस्टोल होता है, जो 0.4 सेकंड की अवधि का होता है, जब अटरिया और निलय शिथिल होते हैं। इस दौरान मायोकार्डियम अगली धड़कन की तैयारी में ठीक हो जाता है, और अटरिया अगले चक्र की तैयारी में फिर से भर जाता है।" }
+    ]}
+  ]
 }

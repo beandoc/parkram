@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-5-3",
-    "questions": []
+    "questions": [
+      {
+        "question": "Which type of blood vessel carries blood away from the heart?",
+        "options": [
+          "Veins",
+          "Arteries",
+          "Capillaries",
+          "Venules"
+        ],
+        "correctAnswer": "Arteries"
+      },
+      {
+        "question": "What is the main function of capillaries?",
+        "options": [
+          "To carry blood at high pressure",
+          "To store large volumes of blood",
+          "To allow exchange of materials between blood and tissues",
+          "To pump blood"
+        ],
+        "correctAnswer": "To allow exchange of materials between blood and tissues"
+      },
+      {
+        "question": "Which blood vessel contains valves to prevent the backflow of blood?",
+        "options": [
+          "Aorta",
+          "Arteries",
+          "Capillaries",
+          "Veins"
+        ],
+        "correctAnswer": "Veins"
+      },
+      {
+        "question": "The pulmonary artery carries what type of blood?",
+        "options": [
+          "Oxygenated blood",
+          "Deoxygenated blood",
+          "A mix of oxygenated and deoxygenated blood",
+          "No blood"
+        ],
+        "correctAnswer": "Deoxygenated blood"
+      },
+      {
+        "question": "What is the middle layer of an artery wall called?",
+        "options": [
+          "Tunica Intima",
+          "Tunica Media",
+          "Tunica Adventitia",
+          "Endothelium"
+        ],
+        "correctAnswer": "Tunica Media"
+      }
+    ]
   }
 }

@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-5-8",
-    "questions": []
+    "questions": [
+      {
+        "question": "What is a pressure point?",
+        "options": [
+          "A point where a vein is close to the skin",
+          "An area where pain is most felt",
+          "An area where an artery can be pressed against a bone to stop bleeding",
+          "A point where a nerve is easily accessible"
+        ],
+        "correctAnswer": "An area where an artery can be pressed against a bone to stop bleeding"
+      },
+      {
+        "question": "Where would you apply pressure to control severe bleeding from the upper arm?",
+        "options": [
+          "Carotid Pressure Point",
+          "Femoral Pressure Point",
+          "Brachial Pressure Point",
+          "Temporal Pressure Point"
+        ],
+        "correctAnswer": "Brachial Pressure Point"
+      },
+      {
+        "question": "The femoral pressure point is located in the:",
+        "options": [
+          "Neck",
+          "Wrist",
+          "Groin",
+          "Behind the knee"
+        ],
+        "correctAnswer": "Groin"
+      },
+      {
+        "question": "To control bleeding in the lower part of the face, which pressure point would be most effective?",
+        "options": [
+          "Subclavian Pressure Point",
+          "Facial Pressure Point",
+          "Brachial Pressure Point",
+          "Carotid Pressure Point"
+        ],
+        "correctAnswer": "Facial Pressure Point"
+      },
+      {
+        "question": "Pressure on the subclavian artery is applied in the hollow above and behind the:",
+        "options": [
+          "Rib cage",
+          "Jawbone",
+          "Collarbone",
+          "Shoulder blade"
+        ],
+        "correctAnswer": "Collarbone"
+      }
+    ]
   }
 }

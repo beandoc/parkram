@@ -1,4 +1,55 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    { "type": "h2", "text": "SPLEEN" },
+    { "type": "p", "text": "175. Spleen: - The spleen is oval shaped and the largest lymph gland in the body. It is situated in left side of the abdomen between fundus of stomach and diaphragm." },
+    { "type": "h3", "text": "176. Structure of Spleen:" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "It is purplish in colour and varies in size in different individuals. Usually it is about 12 cm long, 7 cm wide and 2.5 cm thick. It weighs about 200 g." },
+      { "type": "li", "text": "It is slightly oval in shape with the helium on the lower medial border.The superior surface of the spleen is smooth and convex." },
+      { "type": "li", "text": "The anterior surface is covered with peritoneum. A capsule of dense fibroelastic capsule surrounds it." },
+      { "type": "li", "text": "The cellular material consisting of lymphocytes and macrophages is called splenic pulp." }
+    ]},
+    { "type": "h3", "text": "177. Functions:-" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": [
+        {"type": "p", "text":"<b>Phagocytosis:</b>"},
+        {"type": "ul", "items":[
+            {"type": "li", "text": "Old and abnormal erythrocytes are destroyed in the spleen and the breakdown products bilirubin and iron are transported to the liver via splenic and portal veins."},
+            {"type": "li", "text": "Other cellular materials like leukocytes, platelets and microbes is phagocytosed in the spleen."}
+        ]}
+      ]},
+      { "type": "li", "text": "<b>Storage of blood:</b> The spleen contains upto 350 ml of blood and in response to sympathetic stimulation can rapidly return most of this volume to the circulation.e.g. haemorrhage" },
+      { "type": "li", "text": "<b>Immune storage:</b> Spleen contains T and B lymphocytes, which are activated by presence of antigens, e.g. in infection" },
+      { "type": "li", "text": "<b>Erythropoiesis:</b> The Spleen and liver are important sites of fetal blood cell production, and the spleen can also fulfill this function in adults in times of great need." }
+    ]},
+    { "type": "img", "src": "https://picsum.photos/seed/fig38-1/600/400", "alt": "Spleen", "width": 600, "height": 400, "hint": "spleen anatomy" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig38-2/600/400", "alt": "Spleen location", "width": 600, "height": 400, "hint": "spleen location body" }
+  ],
+  "hi": [
+    { "type": "h2", "text": "प्लीहा" },
+    { "type": "p", "text": "175. प्लीहा: - प्लीहा अंडाकार आकार की और शरीर की सबसे बड़ी लसीका ग्रंथि है। यह पेट के बाईं ओर पेट और डायाफ्राम के फंडस के बीच स्थित है।" },
+    { "type": "h3", "text": "176. प्लीहा की संरचना:" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "यह बैंगनी रंग का होता है और अलग-अलग व्यक्तियों में आकार में भिन्न होता है। आमतौर पर यह लगभग 12 सेमी लंबा, 7 सेमी चौड़ा और 2.5 सेमी मोटा होता है। इसका वजन लगभग 200 ग्राम होता है।" },
+      { "type": "li", "text": "यह निचले औसत दर्जे की सीमा पर हीलियम के साथ आकार में थोड़ा अंडाकार है। प्लीहा की बेहतर सतह चिकनी और उत्तल है।" },
+      { "type": "li", "text": "पूर्वकाल की सतह पेरिटोनियम से ढकी होती है। घने फाइब्रोएलास्टिक कैप्सूल का एक कैप्सूल इसे घेरे रहता है।" },
+      { "type": "li", "text": "लिम्फोसाइटों और मैक्रोफेज से युक्त सेलुलर सामग्री को स्प्लेनिक पल्प कहा जाता है।" }
+    ]},
+    { "type": "h3", "text": "177. कार्य:-" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": [
+        {"type": "p", "text":"<b>फैगोसाइटोसिस:</b>"},
+        {"type": "ul", "items":[
+            {"type": "li", "text": "पुरानी और असामान्य एरिथ्रोसाइट्स प्लीहा में नष्ट हो जाती हैं और टूटने वाले उत्पाद बिलीरुबिन और आयरन को स्प्लेनिक और पोर्टल नसों के माध्यम से यकृत में ले जाया जाता है।"},
+            {"type": "li", "text": "ल्यूकोसाइट्स, प्लेटलेट्स और रोगाणुओं जैसे अन्य सेलुलर पदार्थों को प्लीहा में फैगोसाइटोज किया जाता है।"}
+        ]}
+      ]},
+      { "type": "li", "text": "<b>रक्त का भंडारण:</b> प्लीहा में 350 मिलीलीटर तक रक्त होता है और सहानुभूति उत्तेजना के जवाब में इस मात्रा का अधिकांश हिस्सा परिसंचरण में तेजी से वापस कर सकता है। जैसे रक्तस्राव" },
+      { "type": "li", "text": "<b>प्रतिरक्षा भंडारण:</b> प्लीहा में टी और बी लिम्फोसाइट होते हैं, जो एंटीजन की उपस्थिति से सक्रिय होते हैं, जैसे संक्रमण में" },
+      { "type": "li", "text": "<b>एरिथ्रोपोएसिस:</b> प्लीहा और यकृत भ्रूण रक्त कोशिका उत्पादन के महत्वपूर्ण स्थल हैं, और प्लीहा बड़ी जरूरत के समय वयस्कों में भी इस कार्य को पूरा कर सकती है।" }
+    ]},
+    { "type": "img", "src": "https://picsum.photos/seed/fig38-1/600/400", "alt": "Spleen", "width": 600, "height": 400, "hint": "spleen anatomy" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig38-2/600/400", "alt": "Spleen location", "width": 600, "height": 400, "hint": "spleen location body" }
+  ]
 }

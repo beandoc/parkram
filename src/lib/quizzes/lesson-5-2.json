@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-5-2",
-    "questions": []
+    "questions": [
+      {
+        "question": "How long does a complete cardiac cycle typically last?",
+        "options": [
+          "0.4 seconds",
+          "0.8 seconds",
+          "1.2 seconds",
+          "1.6 seconds"
+        ],
+        "correctAnswer": "0.8 seconds"
+      },
+      {
+        "question": "What happens during Atrial Systole?",
+        "options": [
+          "Ventricles contract",
+          "Atria relax",
+          "Atria contract",
+          "The whole heart is at rest"
+        ],
+        "correctAnswer": "Atria contract"
+      },
+      {
+        "question": "Which event causes the ventricles to start contracting?",
+        "options": [
+          "Signal from the SA node",
+          "Signal from the AV node",
+          "Passive blood flow",
+          "Closing of the aortic valve"
+        ],
+        "correctAnswer": "Signal from the AV node"
+      },
+      {
+        "question": "What is the period called when both atria and ventricles are relaxed?",
+        "options": [
+          "Atrial Systole",
+          "Ventricular Systole",
+          "Complete cardiac diastole",
+          "Isovolumetric contraction"
+        ],
+        "correctAnswer": "Complete cardiac diastole"
+      },
+      {
+        "question": "What is the purpose of the delay at the AV node?",
+        "options": [
+          "To allow the ventricles to contract first",
+          "To allow the atria to finish emptying before the ventricles contract",
+          "To increase the heart rate",
+          "To stop the electrical impulse"
+        ],
+        "correctAnswer": "To allow the atria to finish emptying before the ventricles contract"
+      }
+    ]
   }
 }

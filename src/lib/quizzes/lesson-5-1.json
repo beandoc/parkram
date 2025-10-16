@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-5-1",
-    "questions": []
+    "questions": [
+      {
+        "question": "What is the main function of the heart?",
+        "options": [
+          "To produce blood cells",
+          "To pump blood throughout the body",
+          "To digest food",
+          "To filter waste from the blood"
+        ],
+        "correctAnswer": "To pump blood throughout the body"
+      },
+      {
+        "question": "Which chamber of the heart receives deoxygenated blood from the body?",
+        "options": [
+          "Left Atrium",
+          "Left Ventricle",
+          "Right Atrium",
+          "Right Ventricle"
+        ],
+        "correctAnswer": "Right Atrium"
+      },
+      {
+        "question": "What is the name of the valve between the right atrium and the right ventricle?",
+        "options": [
+          "Mitral Valve",
+          "Aortic Valve",
+          "Pulmonary Valve",
+          "Tricuspid Valve"
+        ],
+        "correctAnswer": "Tricuspid Valve"
+      },
+      {
+        "question": "Which part of the heart's conducting system is known as the 'pacemaker'?",
+        "options": [
+          "AV node",
+          "Bundle of His",
+          "Purkinje fibres",
+          "SA node"
+        ],
+        "correctAnswer": "SA node"
+      },
+      {
+        "question": "What is the name of the innermost layer of the heart wall?",
+        "options": [
+          "Pericardium",
+          "Myocardium",
+          "Endocardium",
+          "Epicardium"
+        ],
+        "correctAnswer": "Endocardium"
+      }
+    ]
   }
 }

@@ -1,4 +1,49 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    { "type": "h2", "text": "CLOTTING FACTORS" },
+    { "type": "p", "text": "149. The clotting or coagulation of blood: - When any blood vessel is damaged blood will escape. To prevent blood loss the body reacts by a mechanism, which is termed the coagulation or clotting of blood. This is a very complex process. There are some substances, which must be present before clotting occurs. These are known as clotting factors. There are 12 clotting factors. Some of these are: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "Prothrombin" },
+      { "type": "li", "text": "Calcium" },
+      { "type": "li", "text": "Fibrinogen" },
+      { "type": "li", "text": "Thromboplastin" }
+    ]},
+    { "type": "p", "text": "150. Prothrombin, calcium and fibrinogen are all normal constituents of the blood. Thromboplastin is released only when a blood vessel and tissue cells are damaged. The release of thromboplastin starts of a series of events which will eventually produce a jelly like mass known as blood clot. Prothrombin as such is inactive but when acted upon by thromboplastin in the presence of calcium it is converted into an active substance called thrombin." },
+    { "type": "p", "text": "151. Thrombin in turn acts upon fibrinogen, which is converted into an insoluble thread like structure known as fibrin. The fibrin thread enmesh the cellular contents of the blood, that is, the erythrocytes and the leucocytes. This combination of fibrin and blood cells occludes the opening in the wall of blood vessel and stops the bleeding. After some time the clot shrinks and a clear sticky fluid is released. This is serum i.e. plasma from which fibrinogen has been removed. The mechanism of clotting can be expressed simply by the following formula: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "Serum = Plasma – Fibrinogen" },
+      { "type": "li", "text": "Prothrombin + Calcium + Thromboplastin = Thrombin" },
+      { "type": "li", "text": "Thrombin + Fibrinogen = Fibrin" },
+      { "type": "li", "text": "Fibrin + Blood cells = Clot" }
+    ]},
+    { "type": "h3", "text": "152. Factors affecting blood clotting: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>Heparin:</b> - This substance, prevents the coagulation of blood and is therefore known as an anticoagulant. Heparin prevents the conversion of prothrombin to thrombin. It occurs naturally in the body but is also administered in form of drug in certain disease conditions." },
+      { "type": "li", "text": "<b>Vit K:</b> - It is necessary for formation of prothrombin, which is made in liver. Vitamin K is some times termed as the antihemorrhagic vitamin. Deficiency of this vitamin may result in bleeding tendencies." }
+    ]}
+  ],
+  "hi": [
+    { "type": "h2", "text": "थक्के कारक" },
+    { "type": "p", "text": "149. रक्त का थक्का या जमाव: - जब कोई रक्त वाहिका क्षतिग्रस्त हो जाती है तो रक्त निकल जाएगा। रक्त की हानि को रोकने के लिए शरीर एक तंत्र द्वारा प्रतिक्रिया करता है, जिसे रक्त का जमाव या थक्का कहा जाता है। यह एक बहुत ही जटिल प्रक्रिया है। कुछ पदार्थ हैं, जो थक्का बनने से पहले मौजूद होने चाहिए। इन्हें थक्के कारक के रूप में जाना जाता है। 12 थक्के कारक हैं। इनमें से कुछ हैं: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "प्रोथ्रोम्बिन" },
+      { "type": "li", "text": "कैल्शियम" },
+      { "type": "li", "text": "फाइब्रिनोजेन" },
+      { "type": "li", "text": "थ्रोम्बोप्लास्टिन" }
+    ]},
+    { "type": "p", "text": "150. प्रोथ्रोम्बिन, कैल्शियम और फाइब्रिनोजेन सभी रक्त के सामान्य घटक हैं। थ्रोम्बोप्लास्टिन केवल तभी जारी होता है जब एक रक्त वाहिका और ऊतक कोशिकाएं क्षतिग्रस्त हो जाती हैं। थ्रोम्बोप्लास्टिन की रिहाई घटनाओं की एक श्रृंखला शुरू करती है जो अंततः रक्त का थक्का नामक जेली जैसा द्रव्यमान उत्पन्न करेगी। प्रोथ्रोम्बिन अपने आप में निष्क्रिय है लेकिन जब कैल्शियम की उपस्थिति में थ्रोम्बोप्लास्टिन द्वारा कार्य किया जाता है तो यह थ्रोम्बिन नामक एक सक्रिय पदार्थ में परिवर्तित हो जाता है।" },
+    { "type": "p", "text": "151. थ्रोम्बिन बदले में फाइब्रिनोजेन पर कार्य करता है, जो फाइब्रिन नामक अघुलनशील धागे जैसी संरचना में परिवर्तित हो जाता है। फाइब्रिन धागा रक्त की सेलुलर सामग्री, यानी एरिथ्रोसाइट्स और ल्यूकोसाइट्स को उलझा देता है। फाइब्रिन और रक्त कोशिकाओं का यह संयोजन रक्त वाहिका की दीवार में उद्घाटन को बाधित करता है और रक्तस्राव को रोकता है। कुछ समय बाद थक्का सिकुड़ जाता है और एक स्पष्ट चिपचिपा तरल निकलता है। यह सीरम यानी प्लाज्मा है जिसमें से फाइब्रिनोजेन को हटा दिया गया है। थक्के के तंत्र को निम्नलिखित सूत्र द्वारा बस व्यक्त किया जा सकता है: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "सीरम = प्लाज्मा – फाइब्रिनोजेन" },
+      { "type": "li", "text": "प्रोथ्रोम्बिन + कैल्शियम + थ्रोम्बोप्लास्टिन = थ्रोम्बिन" },
+      { "type": "li", "text": "थ्रोम्बिन + फाइब्रिनोजेन = फाइब्रिन" },
+      { "type": "li", "text": "फाइब्रिन + रक्त कोशिकाएं = थक्का" }
+    ]},
+    { "type": "h3", "text": "152. रक्त के थक्के को प्रभावित करने वाले कारक: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>हेपरिन:</b> - यह पदार्थ, रक्त के जमाव को रोकता है और इसलिए इसे एक थक्कारोधी के रूप में जाना जाता है। हेपरिन प्रोथ्रोम्बिन को थ्रोम्बिन में बदलने से रोकता है। यह शरीर में स्वाभाविक रूप से होता है लेकिन कुछ रोग स्थितियों में दवा के रूप में भी दिया जाता है।" },
+      { "type": "li", "text": "<b>विटामिन K:</b> - यह प्रोथ्रोम्बिन के निर्माण के लिए आवश्यक है, जो यकृत में बनता है। विटामिन K को कभी-कभी एंटीहेमोरेजिक विटामिन कहा जाता है। इस विटामिन की कमी से रक्तस्राव की प्रवृत्ति हो सकती है।" }
+    ]}
+  ]
 }

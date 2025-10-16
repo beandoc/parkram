@@ -1,4 +1,43 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    { "type": "h2", "text": "ARTERIES AND VEINS" },
+    { "type": "p", "text": "121. Blood Vessels: - Blood vessels are tube like structure which carry blood all over the body for circulation. There are three types of blood vessels-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text": "<b>Arteries:</b> - These blood vessels carry blood away from the heart. With the exception of pulmonary artery, all the arteries of the body carry oxygenated blood. The pulmonary artery carries deoxygenated blood. The arteries have three walls or coats – outer, middle and inner. The outer coat is called Tunica Adventitia. It is composed of fibrous tissue that gives protection and strength to the vessels. The middle coat is called Tunica Media. It consists of smooth (Unstriated) muscle fibers mixed with yellow elastic fibres. The muscles are arranged in circular manner and by their constriction and relaxation; caliber of vessels can be altered. This function of regulating the caliber of the blood vessels is under the control of autonomic nervous system and plays an important part in determining the amount of blood supply to the organ and maintenance of blood pressure. Inner coat is called Tunica Intima. It consists of flattened endothelial cells and is separated from the middle muscular coat by layer of elastic fibre. Oxygenated blood is pumped from the left ventricle to aorta. The aorta gives out many branches of arteries, which distribute the blood to all parts of body. The arteries branch further and narrow down to arterioles and these in turn lead to microscopic capillaries, which form extensive network throughout the tissues. Many arteries anastomose; this allows alternate route of blood supply to the tissues." },
+            { "type": "img", "src": "https://picsum.photos/seed/fig28-1/600/400", "alt": "Artery Structure", "width": 600, "height": 400, "hint": "artery cross-section" }
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>Capillaries:</b> - These are minute blood vessels having very thin walls. They form a very close network. At one-end capillaries arise from a small artery and at other end capillaries join to form a small vein. As the walls of capillaries are very thin, exchange of various materials between blood and tissues take place in the capillary region. The diameter of a capillary is about the same as that of a RBC. The walls of capillaries are made up single layer of cells, which are joined together but have space in between to allow passage of the WBCs or Granulocytes by amoeboid movement. It is only from the capillaries that interchange of gases and passage of nutrients to tissue take place by diffusion and osmotic pressure. The fluid between cells is called interstitial fluid. Abnormal increase in this fluid is called edema."},
+            { "type": "img", "src": "https://picsum.photos/seed/fig28-2/600/400", "alt": "Capillary Network", "width": 600, "height": 400, "hint": "capillary bed" }
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text": "<b>Veins:</b> -These blood vessels carry blood to the heart. All the veins carry deoxygenated blood except pulmonary veins, which carry oxygenated blood to the heart. The capillaries drain into Venules. Venules then unite to form veins, which convey de-oxygenated blood to right atrium by means of superior and inferior vena cava. The veins also possess three coats similar to those in the arteries, but are much thinner than artery, so the walls of vein can collapse and fall together when the veins are empty or when they are cut open. Arteries however remain open when cut/divided. The pouch-like valves are present in most of the main veins of limbs, abdomen and thorax for preventing backflow of blood and help to push the blood towards the heart."},
+            { "type": "img", "src": "https://picsum.photos/seed/fig28-3/600/400", "alt": "Vein Structure", "width": 600, "height": 400, "hint": "vein cross-section" }
+        ]}
+    ]},
+    { "type": "p", "text": "122. Pulmonary Artery:-It takes its origin from right ventricle of the heart. It carries deoxygenated blood. After its origin, it divides into two branches. One branch goes to each lung. In lung it divides and sub divides into smaller branches and ultimately into capillaries, which surround the air sacs." },
+    { "type": "img", "src": "https://picsum.photos/seed/fig28-4/600/400", "alt": "Pulmonary Artery", "width": 600, "height": 400, "hint": "pulmonary circulation" }
+  ],
+  "hi": [
+    { "type": "h2", "text": "धमनियां और नसें" },
+    { "type": "p", "text": "121. रक्त वाहिकाएं: - रक्त वाहिकाएं नली जैसी संरचना होती हैं जो परिसंचरण के लिए पूरे शरीर में रक्त ले जाती हैं। तीन प्रकार की रक्त वाहिकाएं होती हैं-" },
+    { "type": "ul", "items": [
+        { "type": "li", "text": [
+            {"type": "p", "text": "<b>धमनियां:</b> - ये रक्त वाहिकाएं हृदय से रक्त को दूर ले जाती हैं। फुफ्फुसीय धमनी को छोड़कर, शरीर की सभी धमनियां ऑक्सीजन युक्त रक्त ले जाती हैं। फुफ्फुसीय धमनी डीऑक्सीजेनेटेड रक्त ले जाती है। धमनियों में तीन दीवारें या परतें होती हैं - बाहरी, मध्य और भीतरी। बाहरी परत को ट्यूनिका एडवेंटिटिया कहा जाता है। यह रेशेदार ऊतक से बना होता है जो वाहिकाओं को सुरक्षा और शक्ति देता है। मध्य परत को ट्यूनिका मीडिया कहा जाता है। इसमें चिकनी (अरेखित) मांसपेशी फाइबर होते हैं जो पीले लोचदार फाइबर के साथ मिश्रित होते हैं। मांसपेशियां गोलाकार तरीके से व्यवस्थित होती हैं और उनके संकुचन और विश्राम से; वाहिकाओं की क्षमता को बदला जा सकता है। रक्त वाहिकाओं की क्षमता को विनियमित करने का यह कार्य स्वायत्त तंत्रिका तंत्र के नियंत्रण में है और अंग को रक्त की आपूर्ति की मात्रा और रक्तचाप के रखरखाव को निर्धारित करने में एक महत्वपूर्ण भूमिका निभाता है। भीतरी परत को ट्यूनिका इंटिमा कहा जाता है। इसमें चपटी एंडोथेलियल कोशिकाएं होती हैं और यह लोचदार फाइबर की परत द्वारा मध्य पेशी परत से अलग होती है। ऑक्सीजन युक्त रक्त बाएं निलय से महाधमनी में पंप किया जाता है। महाधमनी धमनियों की कई शाखाएं देती है, जो शरीर के सभी भागों में रक्त वितरित करती हैं। धमनियां आगे चलकर धमनिकाओं में संकीर्ण हो जाती हैं और ये बदले में सूक्ष्म केशिकाओं की ओर ले जाती हैं, जो ऊतकों में व्यापक नेटवर्क बनाती हैं। कई धमनियां एनास्टोमोस करती हैं; यह ऊतकों को रक्त की आपूर्ति का वैकल्पिक मार्ग प्रदान करता है।"},
+            { "type": "img", "src": "https://picsum.photos/seed/fig28-1/600/400", "alt": "Artery Structure", "width": 600, "height": 400, "hint": "artery cross-section" }
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text":"<b>केशिकाएं:</b> - ये बहुत पतली दीवारों वाली सूक्ष्म रक्त वाहिकाएं हैं। वे एक बहुत करीबी नेटवर्क बनाते हैं। एक छोर पर केशिकाएं एक छोटी धमनी से निकलती हैं और दूसरे छोर पर केशिकाएं एक छोटी नस बनाने के लिए जुड़ती हैं। चूंकि केशिकाओं की दीवारें बहुत पतली होती हैं, इसलिए रक्त और ऊतकों के बीच विभिन्न सामग्रियों का आदान-प्रदान केशिका क्षेत्र में होता है। एक केशिका का व्यास एक आरबीसी के समान होता है। केशिकाओं की दीवारें कोशिकाओं की एकल परत से बनी होती हैं, जो एक साथ जुड़ी होती हैं, लेकिन डब्ल्यूबीसी या ग्रैनुलोसाइट्स के अमीबिओड आंदोलन द्वारा मार्ग की अनुमति देने के लिए बीच में जगह होती है। यह केवल केशिकाओं से है कि गैसों का आदान-प्रदान और पोषक तत्वों का ऊतक तक मार्ग प्रसार और आसमाटिक दबाव द्वारा होता है। कोशिकाओं के बीच के तरल पदार्थ को अंतरालीय द्रव कहा जाता है। इस तरल पदार्थ में असामान्य वृद्धि को एडिमा कहा जाता है।"},
+            { "type": "img", "src": "https://picsum.photos/seed/fig28-2/600/400", "alt": "Capillary Network", "width": 600, "height": 400, "hint": "capillary bed" }
+        ]},
+        { "type": "li", "text": [
+            {"type": "p", "text": "<b>नसें:</b> -ये रक्त वाहिकाएं हृदय तक रक्त ले जाती हैं। फुफ्फुसीय नसों को छोड़कर सभी नसें डीऑक्सीजेनेटेड रक्त ले जाती हैं, जो हृदय तक ऑक्सीजन युक्त रक्त ले जाती हैं। केशिकाएं वेन्यूल्स में निकलती हैं। वेन्यूल्स तब नसों का निर्माण करने के लिए एकजुट होते हैं, जो बेहतर और अवर वेना कावा के माध्यम से दाएं अलिंद में डी-ऑक्सीजेनेटेड रक्त पहुंचाते हैं। नसों में धमनियों के समान तीन परतें भी होती हैं, लेकिन वे धमनी की तुलना में बहुत पतली होती हैं, इसलिए नस की दीवारें ढह सकती हैं और जब नसें खाली होती हैं या जब उन्हें काटा जाता है तो एक साथ गिर सकती हैं। हालांकि धमनियां कटने/विभाजित होने पर खुली रहती हैं। रक्त के पश्च प्रवाह को रोकने और रक्त को हृदय की ओर धकेलने में मदद करने के लिए अंगों, पेट और छाती की अधिकांश मुख्य नसों में थैली जैसे वाल्व मौजूद होते हैं।"},
+            { "type": "img", "src": "https://picsum.photos/seed/fig28-3/600/400", "alt": "Vein Structure", "width": 600, "height": 400, "hint": "vein cross-section" }
+        ]}
+    ]},
+    { "type": "p", "text": "122. फुफ्फुसीय धमनी: - यह हृदय के दाएं निलय से निकलती है। यह डीऑक्सीजेनेटेड रक्त ले जाती है। इसकी उत्पत्ति के बाद, यह दो शाखाओं में विभाजित हो जाती है। एक शाखा प्रत्येक फेफड़े में जाती है। फेफड़े में यह छोटी शाखाओं में विभाजित और उप-विभाजित होती है और अंततः केशिकाओं में, जो वायु थैली को घेरती हैं।" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig28-4/600/400", "alt": "Pulmonary Artery", "width": 600, "height": 400, "hint": "pulmonary circulation" }
+  ]
 }

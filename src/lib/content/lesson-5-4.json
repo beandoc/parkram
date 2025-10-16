@@ -1,4 +1,47 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    { "type": "h2", "text": "MAJOR VESSELS" },
+    { "type": "p", "text": "123. Aorta: - It is the main trunk of arterial system. It starts from left ventricle. After its origin it ascends through the chest cavity along the vertebral column, passes through the diaphragm into the abdomen. In the lower part of abdomen it ends into two terminal branches called the right and left common iliac arteries. During its course aorta gives off large number of branches. Its branches supply oxygenated blood to all parts of the body. Whole aorta can be divided into: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>Ascending Aorta:</b> - It is the first part after origin. From this part coronary arteries take origin, which supply blood to the heart itself." },
+      { "type": "li", "text": [
+        {"type": "p", "text": "<b>Arch of Aorta:</b> - After ascending, the aorta arches to the left. This part is called the arch of aorta. The various branches are:"},
+        {"type": "ul", "items": [
+            { "type": "li", "text": "<b>Brachio-cephalic Artery:</b> It divides into right subclavian and right common carotid. Right Subclavian supplies the right upper limb and right common carotid supplies the right half of head and neck." },
+            { "type": "li", "text": "<b>Left common carotid:</b> It supplies left side of head and neck." },
+            { "type": "li", "text": "<b>Left Subclavian:</b> It supplies left upper limb." }
+        ]}
+      ]},
+      { "type": "li", "text": [
+        {"type": "p", "text": "<b>Descending Aorta.</b> The part of aorta which passes through chest and abdomen is called descending aorta, the portion which is below the diaphragm is called abdominal aorta."},
+        {"type": "ul", "items": [
+            { "type": "li", "text": "<b>In the chest:</b> Bronchial arteries, oesophageal arteries and intercostal arteries." },
+            { "type": "li", "text": "<b>In the abdomen:</b> In order in which they leave the aorta, there are phrenic arteries, coeliac artery that branches into gastric artery, splenic artery and hepatic artery, superior mesenteric artery, renal arteries, ovarian or testicular arteries, inferior mesenteric artery and common iliac arteries which again branch into external iliac artery and internal iliac artery." }
+        ]}
+      ]}
+    ]}
+  ],
+  "hi": [
+    { "type": "h2", "text": "प्रमुख वाहिकाएं" },
+    { "type": "p", "text": "123. महाधमनी: - यह धमनी प्रणाली का मुख्य ट्रंक है। यह बाएं निलय से शुरू होती है। इसकी उत्पत्ति के बाद यह छाती गुहा के माध्यम से कशेरुका स्तंभ के साथ चढ़ती है, डायाफ्राम से होकर पेट में जाती है। पेट के निचले हिस्से में यह दो टर्मिनल शाखाओं में समाप्त होती है जिन्हें दाएं और बाएं सामान्य इलियाक धमनियां कहा जाता है। अपने पाठ्यक्रम के दौरान महाधमनी बड़ी संख्या में शाखाएं देती है। इसकी शाखाएं शरीर के सभी भागों में ऑक्सीजन युक्त रक्त की आपूर्ति करती हैं। पूरी महाधमनी को इसमें विभाजित किया जा सकता है: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "<b>आरोही महाधमनी:</b> - यह उत्पत्ति के बाद पहला भाग है। इस भाग से कोरोनरी धमनियां निकलती हैं, जो हृदय को ही रक्त की आपूर्ति करती हैं।" },
+      { "type": "li", "text": [
+        {"type": "p", "text": "<b>महाधमनी का चाप:</b> - आरोही के बाद, महाधमनी बाईं ओर झुकती है। इस भाग को महाधमनी का चाप कहा जाता है। विभिन्न शाखाएं हैं:"},
+        {"type": "ul", "items": [
+            { "type": "li", "text": "<b>ब्रैकियो-सेफेलिक धमनी:</b> यह दाएं सबक्लेवियन और दाएं सामान्य कैरोटिड में विभाजित होती है। दायां सबक्लेवियन दाएं ऊपरी अंग को और दायां सामान्य कैरोटिड सिर और गर्दन के दाएं आधे हिस्से को आपूर्ति करता है।" },
+            { "type": "li", "text": "<b>बायां सामान्य कैरोटिड:</b> यह सिर और गर्दन के बाएं हिस्से को आपूर्ति करता है।" },
+            { "type": "li", "text": "<b>बायां सबक्लेवियन:</b> यह बाएं ऊपरी अंग को आपूर्ति करता है।" }
+        ]}
+      ]},
+      { "type": "li", "text": [
+        {"type": "p", "text": "<b>अवरोही महाधमनी।</b> महाधमनी का वह भाग जो छाती और पेट से होकर गुजरता है उसे अवरोही महाधमनी कहा जाता है, जो हिस्सा डायाफ्राम के नीचे होता है उसे उदर महाधमनी कहा जाता है।"},
+        {"type": "ul", "items": [
+            { "type": "li", "text": "<b>छाती में:</b> ब्रोन्कियल धमनियां, ओसोफेजियल धमनियां और इंटरकोस्टल धमनियां।" },
+            { "type": "li", "text": "<b>पेट में:</b> जिस क्रम में वे महाधमनी को छोड़ते हैं, उसमें फ्रेनिक धमनियां, सीलिएक धमनी जो गैस्ट्रिक धमनी, स्प्लेनिक धमनी और यकृत धमनी, बेहतर मेसेंटेरिक धमनी, वृक्क धमनियां, डिम्बग्रंथि या वृषण धमनियां, अवर मेसेंटेरिक धमनी और सामान्य इलियाक धमनियों में शाखाएं होती हैं जो फिर से बाहरी इलियाक धमनी और आंतरिक इलियाक धमनी में शाखाएं होती हैं।" }
+        ]}
+      ]}
+    ]}
+  ]
 }

@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-5-9",
-    "questions": []
+    "questions": [
+      {
+        "question": "What is the primary function of Red Blood Cells (RBCs)?",
+        "options": [
+          "To fight infection",
+          "To help blood clot",
+          "To carry oxygen and carbon dioxide",
+          "To produce antibodies"
+        ],
+        "correctAnswer": "To carry oxygen and carbon dioxide"
+      },
+      {
+        "question": "Which component gives red blood cells their color?",
+        "options": [
+          "Plasma",
+          "Platelet",
+          "Leucocyte",
+          "Hemoglobin"
+        ],
+        "correctAnswer": "Hemoglobin"
+      },
+      {
+        "question": "Which type of white blood cell is most numerous and has a primary function of phagocytosis?",
+        "options": [
+          "Eosinophils",
+          "Basophils",
+          "Lymphocytes",
+          "Neutrophils"
+        ],
+        "correctAnswer": "Neutrophils"
+      },
+      {
+        "question": "What is the main function of blood platelets (thrombocytes)?",
+        "options": [
+          "Transporting oxygen",
+          "Immune response",
+          "Clotting of blood",
+          "Producing hormones"
+        ],
+        "correctAnswer": "Clotting of blood"
+      },
+      {
+        "question": "What is the approximate lifespan of a Red Blood Cell?",
+        "options": [
+          "30 days",
+          "60 days",
+          "120 days",
+          "365 days"
+        ],
+        "correctAnswer": "120 days"
+      }
+    ]
   }
 }

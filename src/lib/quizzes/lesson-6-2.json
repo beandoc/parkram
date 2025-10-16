@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-6-2",
-    "questions": []
+    "questions": [
+      {
+        "question": "What is the largest lymph gland in the body?",
+        "options": [
+          "Thymus",
+          "Tonsil",
+          "Spleen",
+          "A lymph node"
+        ],
+        "correctAnswer": "Spleen"
+      },
+      {
+        "question": "Which of the following is a primary function of the spleen?",
+        "options": [
+          "Producing bile",
+          "Digesting fats",
+          "Phagocytosis of old red blood cells",
+          "Regulating blood sugar"
+        ],
+        "correctAnswer": "Phagocytosis of old red blood cells"
+      },
+      {
+        "question": "In which part of the abdomen is the spleen located?",
+        "options": [
+          "Right upper quadrant",
+          "Left upper quadrant",
+          "Right lower quadrant",
+          "Left lower quadrant"
+        ],
+        "correctAnswer": "Left upper quadrant"
+      },
+      {
+        "question": "The spleen serves as a storage site for:",
+        "options": [
+          "Blood",
+          "Bile",
+          "Urine",
+          "Digestive enzymes"
+        ],
+        "correctAnswer": "Blood"
+      },
+      {
+        "question": "The cellular material of the spleen, consisting of lymphocytes and macrophages, is called:",
+        "options": [
+          "Splenic cortex",
+          "Splenic medulla",
+          "Splenic pulp",
+          "Splenic capsule"
+        ],
+        "correctAnswer": "Splenic pulp"
+      }
+    ]
   }
 }

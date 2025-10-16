@@ -1,4 +1,111 @@
+
 {
-  "en": [],
-  "hi": []
+  "en": [
+    { "type": "h2", "text": "LYMPHATIC SYSTEM" },
+    { "type": "p", "text": "159. The tissues of the body are bathed in tissue fluid. This interstitial fluid is an intermediary between the blood and tissues; all interchange of the nourishment and waste products between them takes place through the medium of interstitial fluid." },
+    { "type": "p", "text": "160 The lymphatic system is a subsidiary or second circulatory system, which drains the interstitial fluids. The lymphatic system comprises of" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "Lymph capillaries" },
+      { "type": "li", "text": "Lymphatic ducts" },
+      { "type": "li", "text": "Lymph nodes" }
+    ]},
+    { "type": "p", "text": "161. Lymph is the name given to the tissue fluid. Its composition is like plasma but the dissolved substances are in different concentration. It also contains material which may be damaging to the body but which is filtered by the lymph nodes and destroyed by phagocytosis." },
+    { "type": "p", "text": "162. The tissues of the body are permeated by a vast network of capillaries containing blood. The walls of the capillaries consists of a single layer of cells and except for the white cells which at certain times are able to make their way through these walls the blood does not actually come into direct contact with tissue. The tissues are bathed in tissue fluid which can be regarded as intermediary between blood and tissue." },
+    { "type": "p", "text": "163. From the tissue space, tissue fluid enters the lymphatic capillaries which join to form larger lymphatic vessels. These vessels are about the same thickness as a small vein and have same layers. Outer fibrous, middle smooth muscles and elastic tissue and innermost the endothelium. The propulsion of lymph occurs due to:-" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "Tissue fluid pressure" },
+      { "type": "li", "text": "Contraction of surrounding muscles" },
+      { "type": "li", "text": "Pulsation of adjacent arteries" },
+      { "type": "li", "text": "Negative pressure in thorax during inspiration" }
+    ]},
+    { "type": "p", "text": "164. Back flow is prevented by the presence of valves. The lymph vessels from lower limb and abdomen empty their contents into a dilated sac know as the cisterna chyli. Cisterna chyli also receives branches from the lymph vessels of the small intestine called lacteals. This gives rise to the thoracic duct." },
+    { "type": "p", "text": "165. Thoracic Duct: -It is the main lymphatic duct, which brings the lymph from the lower limbs, abdomen and thorax. It measures 38-40 cm in adults and it extends from level of second lumbar vertebra and begins as dilation called cisterna chyli. It receives lymph from the left side of the head, neck and chest, the left upper extremity and the entire body below the ribs. It opens into left subclavian vein." },
+    { "type": "p", "text": "166. Right Lymphatic Duct: -It brings lymph from the upper right side of the body. It measures about 1.25 cm in length and opens into the right innominate vein." },
+    { "type": "p", "text": "167. Chyle: -The lacteals in the small intestine receive chylomicrons (or microscopic fat globules) from the intestine. This causes the lymph of lacteals to become cloudy or milky, which differ from the clear colourless lymph from other parts of the body. This cloudy or milky lymph found in the lymphatics arising from the small intestine is known as chyle. It is from this chyle that the cisterna chyli derives its name." },
+    { "type": "p", "text": "168. Lymphatic Glands:- The lymphatic glands includes the following: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "Lymphnodes" },
+      { "type": "li", "text": "Tonsils and adenoids" },
+      { "type": "li", "text": "Payer’s Patches in intestine" },
+      { "type": "li", "text": "Collection of lymphatic tissues in vermiform appendix." },
+      { "type": "li", "text": "Thymus" }
+    ]},
+    { "type": "p", "text": "169. lymph nodes: - They are situated in the course of lymph vessels in groups. The important groups are as follows: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "Cervical" },
+      { "type": "li", "text": "Axillary" },
+      { "type": "li", "text": "Inguinal" },
+      { "type": "li", "text": "Mesenteric" },
+      { "type": "li", "text": "Tracheal" },
+      { "type": "li", "text": "Iliac" },
+      { "type": "li", "text": "Lumbar" },
+      { "type": "li", "text": "Hepatic" }
+    ]},
+    { "type": "p", "text": "170 The individual lymph nodes may be oval or kidney shaped and varies in size from a size of pinhead to that of almonds. The lymph drains usually through 8 – 10 nodes before entering blood." },
+    { "type": "p", "text": "171. The concave surface of the Lymph nodes is called hilum and it is here that the artery enters and the vein and efferent lymph vessel leave. Numerous afferent vessels may enter the Lymph nodes at its convex surface." },
+    { "type": "h3", "text": "172. Functions of the Lymph nodes are: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "Filtration and cleaning of the lymph." },
+      { "type": "li", "text": "Multiplication of lymphocytes." },
+      { "type": "li", "text": "Production of antibodies by lymphocytes." }
+    ]},
+    { "type": "p", "text": "173. Tonsils and Adenoids: - The tonsils are two, ovoid masses of lymphoid tissue embedded in the side wall of the oral cavity and tongue. Together with the adenoids they form a ring of lymphoid tissue guarding the entrance of alimentary canal and respiratory tract." },
+    { "type": "p", "text": "174. The Thymus: - This central organ of lymphoid system is situated anterior and superior to the heart, pericardium, aorta and trachea. It is relatively large at birth and increases in size till puberty after which it atrophies. It controls the lymphocyte production in both the peripheral and central lymphoid organs. It is essential for maturation of the cells responsible for cellular immunity. (T- Cells)" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig37-1/600/400", "alt": "Lymphatic system", "width": 600, "height": 400, "hint": "lymphatic system diagram" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig37-2/600/400", "alt": "Thoracic duct", "width": 600, "height": 400, "hint": "thoracic duct anatomy" }
+  ],
+  "hi": [
+    { "type": "h2", "text": "लसीका प्रणाली" },
+    { "type": "p", "text": "159. शरीर के ऊतक ऊतक द्रव में नहाए हुए होते हैं। यह अंतरालीय द्रव रक्त और ऊतकों के बीच एक मध्यस्थ है; उनके बीच पोषण और अपशिष्ट उत्पादों का सभी आदान-प्रदान अंतरालीय द्रव के माध्यम से होता है।" },
+    { "type": "p", "text": "160 लसीका प्रणाली एक सहायक या दूसरी परिसंचरण प्रणाली है, जो अंतरालीय तरल पदार्थ को निकालती है। लसीका प्रणाली में शामिल हैं" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "लसीका केशिकाएं" },
+      { "type": "li", "text": "लसीका नलिकाएं" },
+      { "type": "li", "text": "लसीकापर्व" }
+    ]},
+    { "type": "p", "text": "161. लसीका ऊतक द्रव को दिया गया नाम है। इसकी संरचना प्लाज्मा की तरह है लेकिन घुले हुए पदार्थ अलग-अलग सांद्रता में हैं। इसमें ऐसी सामग्री भी होती है जो शरीर के लिए हानिकारक हो सकती है लेकिन जिसे लिम्फ नोड्स द्वारा फ़िल्टर किया जाता है और फैगोसाइटोसिस द्वारा नष्ट कर दिया जाता है।" },
+    { "type": "p", "text": "162. शरीर के ऊतकों में रक्त युक्त केशिकाओं का एक विशाल नेटवर्क व्याप्त है। केशिकाओं की दीवारें कोशिकाओं की एक परत से बनी होती हैं और सफेद कोशिकाओं को छोड़कर जो कुछ समय में इन दीवारों के माध्यम से अपना रास्ता बनाने में सक्षम होती हैं, रक्त वास्तव में ऊतक के सीधे संपर्क में नहीं आता है। ऊतकों को ऊतक द्रव में नहलाया जाता है जिसे रक्त और ऊतक के बीच मध्यस्थ माना जा सकता है।" },
+    { "type": "p", "text": "163. ऊतक स्थान से, ऊतक द्रव लसीका केशिकाओं में प्रवेश करता है जो बड़ी लसीका वाहिकाओं को बनाने के लिए जुड़ते हैं। ये वाहिकाएं लगभग एक छोटी नस के समान मोटाई की होती हैं और समान परतें होती हैं। बाहरी रेशेदार, मध्य चिकनी मांसपेशियां और लोचदार ऊतक और अंतरतम एंडोथेलियम। लसीका का प्रणोदन निम्न के कारण होता है:-" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "ऊतक द्रव दबाव" },
+      { "type": "li", "text": "आसपास की मांसपेशियों का संकुचन" },
+      { "type": "li", "text": "आसन्न धमनियों का स्पंदन" },
+      { "type": "li", "text": "प्रेरणा के दौरान छाती में नकारात्मक दबाव" }
+    ]},
+    { "type": "p", "text": "164. वाल्व की उपस्थिति से बैक फ्लो को रोका जाता है। निचले अंग और पेट से लसीका वाहिकाएं अपनी सामग्री को एक विस्तारित थैली में खाली कर देती हैं जिसे सिस्टर्ना चाइली के रूप में जाना जाता है। सिस्टर्ना चाइली को छोटी आंत की लसीका वाहिकाओं से भी शाखाएं मिलती हैं जिन्हें लैक्टियल्स कहा जाता है। इससे वक्षीय वाहिनी का उदय होता है।" },
+    { "type": "p", "text": "165. वक्षीय वाहिनी: - यह मुख्य लसीका वाहिनी है, जो निचले अंगों, पेट और छाती से लसीका लाती है। यह वयस्कों में 38-40 सेमी मापता है और यह दूसरे काठ कशेरुका के स्तर से फैलता है और सिस्टर्ना चाइली नामक फैलाव के रूप में शुरू होता है। यह सिर, गर्दन और छाती के बाईं ओर, बाएं ऊपरी छोर और पसलियों के नीचे पूरे शरीर से लसीका प्राप्त करता है। यह बाएं सबक्लेवियन नस में खुलता है।" },
+    { "type": "p", "text": "166. दाहिनी लसीका वाहिनी: - यह शरीर के ऊपरी दाहिने हिस्से से लसीका लाती है। यह लंबाई में लगभग 1.25 सेमी मापता है और दाहिनी इनोमिनेट नस में खुलता है।" },
+    { "type": "p", "text": "167. काइल: - छोटी आंत में लैक्टियल आंत से काइलोमाइक्रोन (या सूक्ष्म वसा ग्लोब्यूल्स) प्राप्त करते हैं। इससे लैक्टियल्स का लसीका बादल या दूधिया हो जाता है, जो शरीर के अन्य भागों से स्पष्ट रंगहीन लसीका से भिन्न होता है। छोटी आंत से उत्पन्न होने वाले लसीका में पाया जाने वाला यह बादल या दूधिया लसीका काइल के रूप में जाना जाता है। इसी काइल से सिस्टर्ना चाइली का नाम पड़ा है।" },
+    { "type": "p", "text": "168. लसीका ग्रंथियां:- लसीका ग्रंथियों में निम्नलिखित शामिल हैं: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "लसीकापर्व" },
+      { "type": "li", "text": "टॉन्सिल और एडेनोइड" },
+      { "type": "li", "text": "आंत में पेयर के पैच" },
+      { "type": "li", "text": "कृमि रूप परिशेषिका में लसीका ऊतकों का संग्रह।" },
+      { "type": "li", "text": "थाइमस" }
+    ]},
+    { "type": "p", "text": "169. लिम्फ नोड्स: - वे समूहों में लसीका वाहिकाओं के दौरान स्थित होते हैं। महत्वपूर्ण समूह इस प्रकार हैं: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "ग्रीवा" },
+      { "type": "li", "text": "कांख संबंधी" },
+      { "type": "li", "text": "वंक्षण" },
+      { "type": "li", "text": "आंत्रयोजनी" },
+      { "type": "li", "text": "श्वासनलिका संबंधी" },
+      { "type": "li", "text": "श्रोणिफलक" },
+      { "type": "li", "text": "काठ" },
+      { "type": "li", "text": "यकृत" }
+    ]},
+    { "type": "p", "text": "170 व्यक्तिगत लिम्फ नोड्स अंडाकार या गुर्दे के आकार के हो सकते हैं और आकार में पिनहेड के आकार से लेकर बादाम के आकार तक भिन्न होते हैं। रक्त में प्रवेश करने से पहले लसीका आमतौर पर 8-10 नोड्स से होकर गुजरती है।" },
+    { "type": "p", "text": "171. लिम्फ नोड्स की अवतल सतह को हाइलम कहा जाता है और यह यहाँ है कि धमनी प्रवेश करती है और नस और अपवाही लसीका वाहिका निकलती है। कई अभिवाही वाहिकाएं लिम्फ नोड्स में इसकी उत्तल सतह पर प्रवेश कर सकती हैं।" },
+    { "type": "h3", "text": "172. लिम्फ नोड्स के कार्य हैं: -" },
+    { "type": "ul", "items": [
+      { "type": "li", "text": "लसीका का निस्पंदन और सफाई।" },
+      { "type": "li", "text": "लिम्फोसाइटों का गुणन।" },
+      { "type": "li", "text": "लिम्फोसाइटों द्वारा एंटीबॉडी का उत्पादन।" }
+    ]},
+    { "type": "p", "text": "173. टॉन्सिल और एडेनोइड्स: - टॉन्सिल मौखिक गुहा और जीभ की साइड की दीवार में अंतर्निहित लिम्फोइड ऊतक के दो, अंडाकार द्रव्यमान हैं। एडेनोइड्स के साथ मिलकर वे आहार नाल और श्वसन पथ के प्रवेश द्वार की रक्षा करने वाले लिम्फोइड ऊतक का एक वलय बनाते हैं।" },
+    { "type": "p", "text": "174. थाइमस: - लिम्फोइड प्रणाली का यह केंद्रीय अंग हृदय, पेरीकार्डियम, महाधमनी और श्वासनली के पूर्वकाल और बेहतर स्थित है। यह जन्म के समय अपेक्षाकृत बड़ा होता है और यौवन तक आकार में बढ़ता है जिसके बाद यह शोष करता है। यह परिधीय और केंद्रीय लिम्फोइड दोनों अंगों में लिम्फोसाइट उत्पादन को नियंत्रित करता है। यह सेलुलर प्रतिरक्षा के लिए जिम्मेदार कोशिकाओं की परिपक्वता के लिए आवश्यक है। (टी- कोशिकाएं)" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig37-1/600/400", "alt": "Lymphatic system", "width": 600, "height": 400, "hint": "lymphatic system diagram" },
+    { "type": "img", "src": "https://picsum.photos/seed/fig37-2/600/400", "alt": "Thoracic duct", "width": 600, "height": 400, "hint": "thoracic duct anatomy" }
+  ]
 }

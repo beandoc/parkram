@@ -1,6 +1,58 @@
+
 {
   "default": {
     "lessonId": "lesson-6-1",
-    "questions": []
+    "questions": [
+      {
+        "question": "What is the primary function of the lymphatic system?",
+        "options": [
+          "To pump blood",
+          "To digest food",
+          "To drain interstitial fluids",
+          "To produce hormones"
+        ],
+        "correctAnswer": "To drain interstitial fluids"
+      },
+      {
+        "question": "What is the name given to the tissue fluid once it enters the lymphatic capillaries?",
+        "options": [
+          "Plasma",
+          "Serum",
+          "Chyle",
+          "Lymph"
+        ],
+        "correctAnswer": "Lymph"
+      },
+      {
+        "question": "Which of the following is NOT a function of lymph nodes?",
+        "options": [
+          "Filtration of lymph",
+          "Production of red blood cells",
+          "Multiplication of lymphocytes",
+          "Production of antibodies"
+        ],
+        "correctAnswer": "Production of red blood cells"
+      },
+      {
+        "question": "The main lymphatic duct of the body that drains most of the body is the:",
+        "options": [
+          "Right Lymphatic Duct",
+          "Thoracic Duct",
+          "Cisterna Chyli",
+          "Lacteal"
+        ],
+        "correctAnswer": "Thoracic Duct"
+      },
+      {
+        "question": "What is chyle?",
+        "options": [
+          "Lymph from the head and neck",
+          "A type of white blood cell",
+          "Cloudy, milky lymph from the small intestine containing fat",
+          "The fluid inside lymph nodes"
+        ],
+        "correctAnswer": "Cloudy, milky lymph from the small intestine containing fat"
+      }
+    ]
   }
 }
