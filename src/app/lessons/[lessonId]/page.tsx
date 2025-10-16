@@ -1265,11 +1265,8 @@ export default function LessonPage({
 
   return (
     <div className="max-w-4xl mx-auto">
-       <div className="mb-8 flex justify-between items-center">
-        <Link href="/" className="flex items-center text-primary hover:underline">
-          <ChevronLeft className="h-4 w-4 mr-1" />
-          Back to Dashboard
-        </Link>
+      <div className="flex justify-between mb-4">
+        <div /> 
         {quiz && (
           <Button asChild>
             <Link href={`/quiz/${lesson.id}`} className="flex items-center">
