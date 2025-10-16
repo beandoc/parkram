@@ -1,0 +1,58 @@
+
+{
+  "default": {
+    "lessonId": "lesson-29-1",
+    "questions": [
+      {
+        "question": "What is the primary aim of equipment management in a hospital?",
+        "options": [
+          "To use the equipment as much as possible",
+          "To ensure optimum availability for patient care and prolong its life",
+          "To purchase the most expensive equipment",
+          "To repair equipment only when it breaks down"
+        ],
+        "correctAnswer": "To ensure optimum availability for patient care and prolong its life"
+      },
+      {
+        "question": "Which type of maintenance is carried out at pre-determined intervals to reduce the chances of breakdown?",
+        "options": [
+          "Emergency maintenance",
+          "Corrective maintenance",
+          "Preventive maintenance",
+          "Running maintenance"
+        ],
+        "correctAnswer": "Preventive maintenance"
+      },
+      {
+        "question": "Who is responsible for the 'First level' of equipment maintenance?",
+        "options": [
+          "The manufacturer",
+          "A professional bio-medical repairer",
+          "The in-house hospital engineering staff",
+          "The operator of the equipment"
+        ],
+        "correctAnswer": "The operator of the equipment"
+      },
+      {
+        "question": "In the Armed Forces Medical Services, which body has the overall repair responsibility for most electro-medical equipment?",
+        "options": [
+          "Command Repair Cells (CRCs)",
+          "The unit's EME workshop",
+          "AFMSD, Pune",
+          "The original equipment manufacturer"
+        ],
+        "correctAnswer": "AFMSD, Pune"
+      },
+      {
+        "question": "What does 'BER' stand for in the context of equipment repair?",
+        "options": [
+          "Beyond Emergency Repair",
+          "Basic Equipment Requirement",
+          "Beyond Economic Repair",
+          "Breakdown Expense Report"
+        ],
+        "correctAnswer": "Beyond Economic Repair"
+      }
+    ]
+  }
+}

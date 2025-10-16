@@ -1,104 +1,131 @@
-"use client";
+'use client';
 
-import { modules, userProgress } from "@/lib/data";
+import { useState } from 'react';
+import { generatePersonalizedStudyRecommendations } from '@/ai/flows/generate-personalized-study-recommendations';
+import type { GeneratePersonalizedStudyRecommendationsOutput } from '@/ai/flows/generate-personalized-study-recommendations.schema';
+import { modules, userProgress } from '@/lib/data';
+import { Button } from '@/components/ui/button';
 import {
   Card,
   CardContent,
   CardDescription,
+  CardFooter,
   CardHeader,
   CardTitle,
-} from "@/components/ui/card";
-import { Target, BookCheck } from "lucide-react";
-
-type Recommendation = {
-  moduleId: string;
-  moduleTitle: string;
-  reason: string;
-};
+} from '@/components/ui/card';
+import { Lightbulb, Loader2, Sparkles } from 'lucide-react';
+import { Separator } from './ui/separator';
 
 export default function StudyRecommendations() {
-  const getRecommendations = (): Recommendation[] => {
-    const recommendations: Recommendation[] = [];
-    const recommendationSet = new Set<string>();
+  const [loading, setLoading] = useState(false);
+  const [recommendations, setRecommendations] =
+    useState<GeneratePersonalizedStudyRecommendationsOutput | null>(null);
 
-    // Rule 1: Recommend modules with low quiz scores
-    for (const lessonId in userProgress.quizScores) {
-      const score = userProgress.quizScores[lessonId];
-      if (score < 70) {
-        const module = modules.find((m) =>
-          m.lessons.some((l) => l.id === lessonId)
-        );
-        if (module && !recommendationSet.has(module.id)) {
-          recommendations.push({
-            moduleId: module.id,
-            moduleTitle: module.title,
-            reason: `Your score in a quiz for this module was ${score}%.`,
-          });
-          recommendationSet.add(module.id);
-        }
-      }
+  const handleGenerate = async () => {
+    setLoading(true);
+    setRecommendations(null);
+
+    const allModuleNames = modules.map((m) => m.title);
+    const quizScoresWithModuleTitle = Object.fromEntries(
+      Object.entries(userProgress.quizScores).map(([lessonId, score]) => {
+        const module = modules.find((m) => m.lessons.some((l) => l.id === lessonId));
+        return [module ? module.title : 'Unknown Module', score];
+      })
+    );
+    const moduleCompletionWithModuleTitle = Object.fromEntries(
+      modules.map((module) => [
+        module.title,
+        module.lessons.every((l) => userProgress.completion[l.id]),
+      ])
+    );
+
+    try {
+      const result = await generatePersonalizedStudyRecommendations({
+        quizScores: quizScoresWithModuleTitle,
+        moduleCompletion: moduleCompletionWithModuleTitle,
+        allModules: allModuleNames,
+      });
+      setRecommendations(result);
+    } catch (error) {
+      console.error('Failed to generate recommendations:', error);
+      // You could add a state to show an error message to the user
+    } finally {
+      setLoading(false);
     }
-
-    // Rule 2: Recommend modules that are started but not completed
-    for (const module of modules) {
-      const lessons = module.lessons;
-      const completedLessons = lessons.filter(
-        (l) => userProgress.completion[l.id]
-      ).length;
-      const isStarted = completedLessons > 0 && completedLessons < lessons.length;
-
-      if (isStarted && !recommendationSet.has(module.id)) {
-        recommendations.push({
-          moduleId: module.id,
-          moduleTitle: module.title,
-          reason: "You've started this module but haven't completed it yet.",
-        });
-        recommendationSet.add(module.id);
-      }
-    }
-
-    return recommendations.slice(0, 3); // Limit to 3 recommendations
   };
-
-  const recommendations = getRecommendations();
 
   return (
     <Card className="h-full flex flex-col">
       <CardHeader>
         <CardTitle className="font-headline flex items-center gap-2">
-          <Target className="h-5 w-5 text-primary" />
-          Study Focus
+          <Sparkles className="h-5 w-5 text-primary" />
+          AI Study Advisor
         </CardTitle>
         <CardDescription>
-          Based on your progress, here are some areas to focus on.
+          Get personalized recommendations on what to study next based on your
+          performance.
         </CardDescription>
       </CardHeader>
       <CardContent className="flex-grow">
-        {recommendations.length > 0 ? (
+        {loading ? (
+          <div className="flex flex-col items-center justify-center h-full text-muted-foreground">
+            <Loader2 className="h-8 w-8 animate-spin mb-4" />
+            <p className="font-semibold">Analyzing your progress...</p>
+            <p className="text-sm">This may take a moment.</p>
+          </div>
+        ) : recommendations ? (
           <div className="space-y-4">
-            <h4 className="font-semibold font-headline text-sm">
-              Recommended Modules
-            </h4>
-            <ul className="space-y-3">
-              {recommendations.map((rec, index) => (
-                <li key={index}>
-                  <p className="font-semibold">{rec.moduleTitle}</p>
-                  <p className="text-sm text-muted-foreground">{rec.reason}</p>
-                </li>
-              ))}
-            </ul>
+            <div>
+              <h4 className="font-semibold font-headline text-sm">
+                Recommended Modules
+              </h4>
+              <ul className="mt-2 space-y-2">
+                {recommendations.recommendedModules.map((module, index) => (
+                  <li key={index} className="flex items-start gap-3">
+                    <div className="mt-1 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-primary-foreground text-xs font-bold">
+                      {index + 1}
+                    </div>
+                    <span className="flex-1">{module}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <Separator />
+            <div>
+              <h4 className="font-semibold font-headline text-sm">Reasoning</h4>
+              <p className="mt-2 text-sm text-muted-foreground">
+                {recommendations.explanation}
+              </p>
+            </div>
           </div>
         ) : (
           <div className="flex flex-col items-center justify-center h-full text-center text-muted-foreground p-4 bg-muted/50 rounded-lg">
-            <BookCheck className="h-10 w-10 mb-4" />
-            <p className="font-semibold">Great work!</p>
+            <Lightbulb className="h-10 w-10 mb-4" />
+            <p className="font-semibold">Ready for some guidance?</p>
             <p className="text-sm mt-1">
-              You're all caught up and your scores are looking good. Keep up the
-              momentum!
+              Click the button below to let our AI find the best areas for you
+              to focus on.
             </p>
           </div>
         )}
       </CardContent>
+      <CardFooter>
+        <Button onClick={handleGenerate} disabled={loading} className="w-full">
+          {loading ? (
+            <>
+              <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+              Generating...
+            </>
+          ) : (
+            <>
+              <Sparkles className="mr-2 h-4 w-4" />
+              {recommendations
+                ? 'Generate New Recommendations'
+                : 'Get Recommendations'}
+            </>
+          )}
+        </Button>
+      </CardFooter>
     </Card>
   );
 }

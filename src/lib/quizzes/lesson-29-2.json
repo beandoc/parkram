@@ -1,0 +1,58 @@
+
+{
+  "default": {
+    "lessonId": "lesson-29-2",
+    "questions": [
+      {
+        "question": "What is a Pulse Oximeter primarily used for?",
+        "options": [
+          "Measuring blood pressure",
+          "Measuring heart rate",
+          "Measuring Oxygen Saturation (SpO2) in tissues",
+          "Measuring body temperature"
+        ],
+        "correctAnswer": "Measuring Oxygen Saturation (SpO2) in tissues"
+      },
+      {
+        "question": "What does SpO2 represent?",
+        "options": [
+          "The ratio of deoxygenated hemoglobin to total hemoglobin",
+          "The total amount of oxygen in the blood",
+          "The ratio of oxygenated hemoglobin to deoxygenated hemoglobin",
+          "The pressure of oxygen in the arteries"
+        ],
+        "correctAnswer": "The ratio of oxygenated hemoglobin to deoxygenated hemoglobin"
+      },
+      {
+        "question": "Which of these is an indication for using a Pulse Oximeter?",
+        "options": [
+          "A simple headache",
+          "A skin rash",
+          "Respiratory Failure",
+          "A broken bone"
+        ],
+        "correctAnswer": "Respiratory Failure"
+      },
+      {
+        "question": "On the front panel of the pulse oximeter described, what does the 'Pulse Trak Light Bar' indicate?",
+        "options": [
+          "The remaining battery life",
+          "The patient's body temperature",
+          "The variation in pulse and signal strength",
+          "The alarm volume"
+        ],
+        "correctAnswer": "The variation in pulse and signal strength"
+      },
+      {
+        "question": "What is the function of the 'Cancel Control' button?",
+        "options": [
+          "To turn the device off",
+          "To print the current readings",
+          "To return the System Status to normal mode and silence the alarm for 1 minute",
+          "To change the display brightness"
+        ],
+        "correctAnswer": "To return the System Status to normal mode and silence the alarm for 1 minute"
+      }
+    ]
+  }
+}

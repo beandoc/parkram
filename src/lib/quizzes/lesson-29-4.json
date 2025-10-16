@@ -1,0 +1,58 @@
+
+{
+  "default": {
+    "lessonId": "lesson-29-4",
+    "questions": [
+      {
+        "question": "What is the primary function of a glucometer?",
+        "options": [
+          "To measure blood pressure",
+          "To detect the blood sugar (glucose) level",
+          "To measure body temperature",
+          "To analyze urine"
+        ],
+        "correctAnswer": "To detect the blood sugar (glucose) level"
+      },
+      {
+        "question": "A glucometer is most useful for patients suffering from which condition?",
+        "options": [
+          "Asthma",
+          "Hypertension",
+          "Diabetes mellitus",
+          "Kidney failure"
+        ],
+        "correctAnswer": "Diabetes mellitus"
+      },
+      {
+        "question": "How does a glucometer measure the glucose level?",
+        "options": [
+          "By analyzing the color of the blood",
+          "By measuring the temperature of the blood",
+          "By converting a chemical reaction into an electrical current",
+          "By using a laser to scan the blood sample"
+        ],
+        "correctAnswer": "By converting a chemical reaction into an electrical current"
+      },
+      {
+        "question": "Which of the following is a critical safety precaution when using a glucometer?",
+        "options": [
+          "Reuse the test strip multiple times to save money",
+          "Use a new lancet for every prick",
+          "Share your pricking pen with others",
+          "Perform the test in direct sunlight"
+        ],
+        "correctAnswer": "Use a new lancet for every prick"
+      },
+      {
+        "question": "Before using a glucometer for the first time in a day, what should you do with the check strip?",
+        "options": [
+          "Discard it immediately",
+          "Insert it to check the program, then remove it",
+          "Wash it with soap and water",
+          "Use it for the blood test"
+        ],
+        "correctAnswer": "Insert it to check the program, then remove it"
+      }
+    ]
+  }
+}

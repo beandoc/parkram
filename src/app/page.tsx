@@ -1,4 +1,3 @@
-
 'use client';
 
 import Image from "next/image";
@@ -27,10 +26,16 @@ import {
   Video,
   BrainCircuit,
   ClipboardCheck,
+  CheckCircle,
+  PlayCircle,
 } from "lucide-react";
-import { modules, userProgress } from "@/lib/data";
+import { modules, userProgress, user } from "@/lib/data";
 import PerformanceChart from "@/components/performance-chart";
 import StudyRecommendations from "@/components/study-recommendations";
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+
+const avatar = PlaceHolderImages.find((img) => img.id === "user-avatar");
 
 export default function DashboardPage() {
   const completedLessons = Object.values(userProgress.completion).filter(
@@ -54,6 +59,11 @@ export default function DashboardPage() {
 
   return (
     <>
+      <div className="mb-6">
+        <h1 className="text-3xl font-bold font-headline">Welcome back, {user.name.split(' ')[1]}!</h1>
+        <p className="text-muted-foreground mt-1">Let's continue your learning journey.</p>
+      </div>
+
       <div className="grid gap-4 md:grid-cols-2 md:gap-8 lg:grid-cols-4">
         <Card>
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
@@ -163,21 +173,28 @@ export default function DashboardPage() {
                       const quizScore = userProgress.quizScores[lesson.id as keyof typeof userProgress.quizScores];
 
                       return (
-                        <li key={lesson.id} className="flex items-center justify-between p-2 rounded-md hover:bg-muted/50">
+                        <li key={lesson.id} className="flex items-center justify-between p-2 rounded-md hover:bg-muted/50 transition-colors">
                           <div className="flex items-center gap-3">
-                            {lesson.type === 'video' ? <Video className="h-5 w-5 text-muted-foreground" /> : <FileText className="h-5 w-5 text-muted-foreground" />}
-                            <span className="font-medium">{lesson.title}</span>
-                            <span className="text-xs text-muted-foreground">({lesson.duration} mins)</span>
+                            {isCompleted ? (
+                              <CheckCircle className="h-5 w-5 text-green-500" />
+                            ) : (
+                              <PlayCircle className="h-5 w-5 text-muted-foreground" />
+                            )}
+                            <div>
+                                <span className="font-medium">{lesson.title}</span>
+                                <p className="text-xs text-muted-foreground">
+                                    {lesson.type === 'video' ? <Video className="inline-block h-3 w-3 mr-1"/> : <FileText className="inline-block h-3 w-3 mr-1" />}
+                                    {lesson.duration} mins
+                                </p>
+                            </div>
                           </div>
                           <div className="flex items-center gap-4">
-                          {isCompleted && (
+                          {isCompleted && quizScore !== undefined && (
                               <Badge variant={quizScore >= 70 ? "default" : "destructive"} className="bg-accent text-accent-foreground">
                                   Score: {quizScore}%
                               </Badge>
                           )}
-                            <Badge variant={isCompleted ? "default" : "secondary"}>
-                              {isCompleted ? "Completed" : "Not Started"}
-                            </Badge>
+                            
                             <Button variant="outline" size="sm" asChild>
                               <Link href={`/lessons/${lesson.id}`}>
                                 {isCompleted ? "Review" : "Start"}

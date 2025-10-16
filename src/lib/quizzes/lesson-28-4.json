@@ -1,0 +1,58 @@
+
+{
+  "default": {
+    "lessonId": "lesson-28-4",
+    "questions": [
+      {
+        "question": "Which of the following is a primary purpose of a therapeutic diet?",
+        "options": [
+          "To provide the most expensive food available",
+          "To increase body weight regardless of the condition",
+          "To regulate the amount of food and assist body organs to regain normal function",
+          "To include as many food groups as possible without restriction"
+        ],
+        "correctAnswer": "To regulate the amount of food and assist body organs to regain normal function"
+      },
+      {
+        "question": "A low-sodium diet would likely be recommended for a person who has difficulty getting rid of excess:",
+        "options": [
+          "Sugar and carbohydrates",
+          "Fat and cholesterol",
+          "Sodium and fluids",
+          "Protein and calories"
+        ],
+        "correctAnswer": "Sodium and fluids"
+      },
+      {
+        "question": "For a patient with diabetes, what is the main goal of a 'Carbohydrate Counting Diet'?",
+        "options": [
+          "To eliminate all carbohydrates from the diet",
+          "To help control blood sugar levels",
+          "To increase protein intake",
+          "To reduce fluid intake"
+        ],
+        "correctAnswer": "To help control blood sugar levels"
+      },
+      {
+        "question": "A 'Bland diet' is a type of therapeutic diet. What does this likely imply?",
+        "options": [
+          "A diet high in spices and flavor",
+          "A diet consisting only of liquids",
+          "A diet that is soft, low in fiber, and not irritating to the digestive tract",
+          "A diet with no restrictions"
+        ],
+        "correctAnswer": "A diet that is soft, low in fiber, and not irritating to the digestive tract"
+      },
+      {
+        "question": "Why are salt substitutes often discouraged on a low-sodium diet?",
+        "options": [
+          "They are too expensive.",
+          "They have a bad taste.",
+          "They can interfere with medication.",
+          "They do not contain any sodium."
+        ],
+        "correctAnswer": "They can interfere with medication."
+      }
+    ]
+  }
+}

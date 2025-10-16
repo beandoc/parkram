@@ -1,0 +1,58 @@
+
+{
+  "default": {
+    "lessonId": "lesson-28-2",
+    "questions": [
+      {
+        "question": "Which of the following does NOT directly determine the caloric value of food?",
+        "options": [
+          "Fat content",
+          "Protein content",
+          "Method of cooking",
+          "Time of day it is eaten"
+        ],
+        "correctAnswer": "Time of day it is eaten"
+      },
+      {
+        "question": "The daily dietary energy allowance for the 'Indian Reference Man' engaged in moderate activity is approximately:",
+        "options": [
+          "2225 Kcal",
+          "2875 Kcal",
+          "3500 Kcal",
+          "4200 Kcal"
+        ],
+        "correctAnswer": "2875 Kcal"
+      },
+      {
+        "question": "The daily dietary energy allowance for the 'Indian Reference Woman' engaged in moderate activity is approximately:",
+        "options": [
+          "2225 Kcal",
+          "2875 Kcal",
+          "3500 Kcal",
+          "4200 Kcal"
+        ],
+        "correctAnswer": "2225 Kcal"
+      },
+      {
+        "question": "For service personnel in training, why is a surplus consumption of calories considered essential?",
+        "options": [
+          "To increase body temperature",
+          "To build nutritional reserves for future strain",
+          "To improve the taste of food",
+          "To reduce the need for water"
+        ],
+        "correctAnswer": "To build nutritional reserves for future strain"
+      },
+      {
+        "question": "The field service or training ration scale for service personnel provides a minimum of how many kilocalories (Kcal)?",
+        "options": [
+          "2225 Kcal",
+          "2875 Kcal",
+          "3500 Kcal",
+          "4200 Kcal"
+        ],
+        "correctAnswer": "4200 Kcal"
+      }
+    ]
+  }
+}

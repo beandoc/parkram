@@ -1,0 +1,58 @@
+
+{
+  "default": {
+    "lessonId": "lesson-28-1",
+    "questions": [
+      {
+        "question": "What is the primary purpose of energy obtained from food?",
+        "options": [
+          "Only for growth",
+          "Only for mechanical work",
+          "Maintaining body temperature, vital activity, work, and growth",
+          "Only for maintaining body temperature"
+        ],
+        "correctAnswer": "Maintaining body temperature, vital activity, work, and growth"
+      },
+      {
+        "question": "What does BMR (Basal Metabolic Rate) measure?",
+        "options": [
+          "Energy used during heavy exercise",
+          "Energy required for digestion",
+          "Energy metabolism at complete physical and mental rest",
+          "The total calories in food"
+        ],
+        "correctAnswer": "Energy metabolism at complete physical and mental rest"
+      },
+      {
+        "question": "Which of the following factors INCREASES the Basal Metabolic Rate (BMR)?",
+        "options": [
+          "Sleep",
+          "Older age",
+          "Fever",
+          "Under nutrition"
+        ],
+        "correctAnswer": "Fever"
+      },
+      {
+        "question": "What is the internationally accepted unit of energy?",
+        "options": [
+          "Kilocalorie (Kcal)",
+          "Newton (N)",
+          "Joule (J)",
+          "Watt (W)"
+        ],
+        "correctAnswer": "Joule (J)"
+      },
+      {
+        "question": "The thermogenic effect of food refers to:",
+        "options": [
+          "The cooling effect of certain foods",
+          "The increase in heat production after food intake",
+          "The energy required to store food",
+          "The calories burned during sleep"
+        ],
+        "correctAnswer": "The increase in heat production after food intake"
+      }
+    ]
+  }
+}

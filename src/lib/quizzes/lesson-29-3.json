@@ -1,0 +1,58 @@
+
+{
+  "default": {
+    "lessonId": "lesson-29-3",
+    "questions": [
+      {
+        "question": "What is the primary function of a nebulizer?",
+        "options": [
+          "To measure blood oxygen levels",
+          "To administer medicine in the form of an aerosol for inhalation",
+          "To monitor heart rate",
+          "To provide steam for facial cleaning"
+        ],
+        "correctAnswer": "To administer medicine in the form of an aerosol for inhalation"
+      },
+      {
+        "question": "For which condition is a nebulizer commonly indicated?",
+        "options": [
+          "Broken bones",
+          "Skin rashes",
+          "Bronchial asthma",
+          "Stomach ache"
+        ],
+        "correctAnswer": "Bronchial asthma"
+      },
+      {
+        "question": "What is a key safety precaution when using a nebulizer?",
+        "options": [
+          "Place the device on an unstable surface",
+          "Block the air openings for better concentration",
+          "Do not touch the device with wet hands",
+          "Leave the unit plugged in when not in use"
+        ],
+        "correctAnswer": "Do not touch the device with wet hands"
+      },
+      {
+        "question": "How should the nebulizer and its accessories be cleaned after each treatment?",
+        "options": [
+          "Boiled in water",
+          "Washed under warm water and disinfected with a cold disinfectant",
+          "Cleaned with a dry cloth only",
+          "They do not need to be cleaned"
+        ],
+        "correctAnswer": "Washed under warm water and disinfected with a cold disinfectant"
+      },
+      {
+        "question": "What should you do if the nebulizer overheats?",
+        "options": [
+          "Continue using it",
+          "Pour cold water on it",
+          "Switch it off and let it rest for at least 30 minutes",
+          "Immediately open the device to check the motor"
+        ],
+        "correctAnswer": "Switch it off and let it rest for at least 30 minutes"
+      }
+    ]
+  }
+}

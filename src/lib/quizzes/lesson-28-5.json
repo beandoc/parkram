@@ -1,0 +1,58 @@
+
+{
+  "default": {
+    "lessonId": "lesson-28-5",
+    "questions": [
+      {
+        "question": "Which nutritional disease is caused by a deficiency of Vitamin C?",
+        "options": [
+          "Rickets",
+          "Pellagra",
+          "Scurvy",
+          "Beriberi"
+        ],
+        "correctAnswer": "Scurvy"
+      },
+      {
+        "question": "Kwashiorkor, a form of protein-energy malnutrition, is often characterized by the presence of:",
+        "options": [
+          "Good appetite",
+          "Absence of subcutaneous fat",
+          "Oedema",
+          "Monkey-like face"
+        ],
+        "correctAnswer": "Oedema"
+      },
+      {
+        "question": "A deficiency in which vitamin leads to night blindness and Bitot's spots?",
+        "options": [
+          "Vitamin A",
+          "Vitamin B12",
+          "Vitamin C",
+          "Vitamin D"
+        ],
+        "correctAnswer": "Vitamin A"
+      },
+      {
+        "question": "Rickets in children and osteomalacia in adults are caused by a deficiency of:",
+        "options": [
+          "Iron",
+          "Calcium",
+          "Vitamin C",
+          "Vitamin D"
+        ],
+        "correctAnswer": "Vitamin D"
+      },
+      {
+        "question": "Pellagra, characterized by diarrhoea, dermatitis, and dementia, is caused by a severe deficiency of which vitamin?",
+        "options": [
+          "Thiamine (Vitamin B1)",
+          "Riboflavin (Vitamin B2)",
+          "Niacin (Vitamin B3)",
+          "Folic Acid"
+        ],
+        "correctAnswer": "Niacin (Vitamin B3)"
+      }
+    ]
+  }
+}

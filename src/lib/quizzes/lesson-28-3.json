@@ -1,0 +1,58 @@
+
+{
+  "default": {
+    "lessonId": "lesson-28-3",
+    "questions": [
+      {
+        "question": "What is the primary purpose of a Convalescent diet (C diet)?",
+        "options": [
+          "To restrict salt intake",
+          "To provide a high-energy, high-protein diet for tissue growth and repair",
+          "To provide only liquid foods",
+          "To act as a subsistence diet for late admissions"
+        ],
+        "correctAnswer": "To provide a high-energy, high-protein diet for tissue growth and repair"
+      },
+      {
+        "question": "Which diet is given to patients who are unable to take solid food?",
+        "options": [
+          "Ordinary diet (O diet)",
+          "Subsistence diet (S diet)",
+          "Convalescent diet (C diet)",
+          "Fluid diet (F diet)"
+        ],
+        "correctAnswer": "Fluid diet (F diet)"
+      },
+      {
+        "question": "An 'N diet' with extras would typically be given to which type of patient?",
+        "options": [
+          "A routine patient with no dietary restrictions",
+          "A patient recovering from a major illness",
+          "A patient admitted late at night (after 10 pm)",
+          "A patient needing to restrict sodium"
+        ],
+        "correctAnswer": "A patient admitted late at night (after 10 pm)"
+      },
+      {
+        "question": "What is the main difference between an Ordinary diet (O diet) and a Subsistence diet (S diet)?",
+        "options": [
+          "The O diet is liquid and the S diet is solid.",
+          "The S diet has a lower scale of items than the O diet.",
+          "The O diet is for children and the S diet is for adults.",
+          "The S diet is high-protein and the O diet is low-fat."
+        ],
+        "correctAnswer": "The S diet has a lower scale of items than the O diet."
+      },
+      {
+        "question": "Therapeutic diets are primarily formulated to:",
+        "options": [
+          "Be the cheapest option available",
+          "Be the same for every patient",
+          "Optimize nutritional needs to treat specific diseases or disorders",
+          "Provide food only for patients admitted between 6 AM and 12 noon"
+        ],
+        "correctAnswer": "Optimize nutritional needs to treat specific diseases or disorders"
+      }
+    ]
+  }
+}
